@@ -1,0 +1,274 @@
+<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>HuggingFace Papers 2026-12-21 | 37.2° Blog</title><meta name="author" content="Firefly"><meta name="copyright" content="Firefly"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="数据来源：HuggingFace Papers  Latest Papers1. LQ-Molecule: Modeling all-atom biomolecular dynamicsAbstract:Advances in biomolecular structure prediction have transformed structural biology, yet understand">
+<meta property="og:type" content="article">
+<meta property="og:title" content="HuggingFace Papers 2026-12-21">
+<meta property="og:url" content="https://wdndev.github.io/daily/hf/202612/2026-12-21/index.html">
+<meta property="og:site_name" content="37.2° Blog">
+<meta property="og:description" content="数据来源：HuggingFace Papers  Latest Papers1. LQ-Molecule: Modeling all-atom biomolecular dynamicsAbstract:Advances in biomolecular structure prediction have transformed structural biology, yet understand">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://wdndev.github.io/img/wdn_icon.png">
+<meta property="article:published_time" content="2019-06-17T16:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-26T03:20:46.276Z">
+<meta property="article:author" content="Firefly">
+<meta property="article:tag" content="AI">
+<meta property="article:tag" content="HuggingFace">
+<meta property="article:tag" content="Papers">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://wdndev.github.io/img/wdn_icon.png"><link rel="shortcut icon" href="/img/wdn_icon.png"><link rel="canonical" href="https://wdndev.github.io/daily/hf/202612/2026-12-21/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox/fancybox.min.css" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search/.xml","preload":false,"top_n_per_article":1,"unescape":false,"languages":{"hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found"}},
+  translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"簡"},
+  noticeOutdate: undefined,
+  highlight: {"plugin":"highlighjs","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":400},
+  copy: {
+    success: 'Copy successfully',
+    error: 'Copy error',
+    noSupport: 'The browser does not support'
+  },
+  relativeDate: {
+    homepage: true,
+    post: true
+  },
+  runtime: 'days',
+  dateSuffix: {
+    just: 'Just',
+    min: 'minutes ago',
+    hour: 'hours ago',
+    day: 'days ago',
+    month: 'months ago'
+  },
+  copyright: {"limitCount":100,"languages":{"author":"Author: Firefly","link":"Link: ","source":"Source: 37.2° Blog","info":"Copyright is owned by the author. For commercial reprints, please contact the author for authorization. For non-commercial reprints, please indicate the source."}},
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  source: {
+    justifiedGallery: {
+      js: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.js',
+      css: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.css'
+    }
+  },
+  isPhotoFigcaption: false,
+  islazyload: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: true,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: 'HuggingFace Papers 2026-12-21',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2026-12-26 11:20:46'
+}</script><noscript><style type="text/css">
+  #nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
+
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }
+</style></noscript><script>(win=>{
+    win.saveToLocal = {
+      set: function setWithExpiry(key, value, ttl) {
+        if (ttl === 0) return
+        const now = new Date()
+        const expiryDay = ttl * 86400000
+        const item = {
+          value: value,
+          expiry: now.getTime() + expiryDay,
+        }
+        localStorage.setItem(key, JSON.stringify(item))
+      },
+
+      get: function getWithExpiry(key) {
+        const itemStr = localStorage.getItem(key)
+
+        if (!itemStr) {
+          return undefined
+        }
+        const item = JSON.parse(itemStr)
+        const now = new Date()
+
+        if (now.getTime() > item.expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return item.value
+      }
+    }
+  
+    win.getScript = url => new Promise((resolve, reject) => {
+      const script = document.createElement('script')
+      script.src = url
+      script.async = true
+      script.onerror = reject
+      script.onload = script.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        script.onload = script.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(script)
+    })
+  
+    win.getCSS = (url,id = false) => new Promise((resolve, reject) => {
+      const link = document.createElement('link')
+      link.rel = 'stylesheet'
+      link.href = url
+      if (id) link.id = id
+      link.onerror = reject
+      link.onload = link.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        link.onload = link.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(link)
+    })
+  
+      win.activateDarkMode = function () {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      win.activateLightMode = function () {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+          if (t === 'dark') activateDarkMode()
+          else if (t === 'light') activateLightMode()
+        
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+    const detectApple = () => {
+      if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+    })(window)</script><link rel="stylesheet" href="/css/background.css"><meta name="generator" content="Hexo 7.3.0"></head><body><div id="web_bg"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src="/img/wdn_icon.png" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"/></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">Articles</div><div class="length-num">431</div></a><a href="/tags/"><div class="headline">Tags</div><div class="length-num">23</div></a><a href="/categories/"><div class="headline">Categories</div><div class="length-num">15</div></a></div><hr/><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> Content</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/paper_reading/pr_content"><i class="fa-fw fas fa-newspaper"></i><span> Paper</span></a></li><li><a class="site-page child" href="/llms/llms_idx"><i class="fa-fw fa-regular fa-bookmark"></i><span> LLMs</span></a></li><li><a class="site-page child" href="/jupyter"><i class="fa-fw fa-solid fa-file"></i><span> Jupyter</span></a></li><li><a class="site-page child" href="/dsa/dsa_idx"><i class="fa-fw fas fa-tree"></i><span> Algorithm</span></a></li><li><a class="site-page child" href="/program_language/pl_idx"><i class="fa-fw fas fa-code"></i><span> PLs</span></a></li></ul></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-calendar-days"></i><span> Daily</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/daily/github/index"><i class="fa-fw fas fa-arrow-trend-up"></i><span> Github</span></a></li><li><a class="site-page child" href="/daily/hot_news/index"><i class="fa-fw fas fa-brands fa-message"></i><span> HotNews</span></a></li><li><a class="site-page child" href="/daily/hf/index"><i class="fa-fw fas fa-face-smile"></i><span> HF</span></a></li><li><a class="site-page child" href="/daily/domain/index"><i class="fa-fw fas fa-book-open"></i><span> Arxiv</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="not-top-img fixed" id="page-header"><nav id="nav"><span id="blog-info"><a href="/" title="37.2° Blog"><span class="site-name">37.2° Blog</span></a></span><div id="menus"><div id="search-button"><a class="site-page social-icon search" href="javascript:void(0);"><i class="fas fa-search fa-fw"></i><span> Search</span></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> Content</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/paper_reading/pr_content"><i class="fa-fw fas fa-newspaper"></i><span> Paper</span></a></li><li><a class="site-page child" href="/llms/llms_idx"><i class="fa-fw fa-regular fa-bookmark"></i><span> LLMs</span></a></li><li><a class="site-page child" href="/jupyter"><i class="fa-fw fa-solid fa-file"></i><span> Jupyter</span></a></li><li><a class="site-page child" href="/dsa/dsa_idx"><i class="fa-fw fas fa-tree"></i><span> Algorithm</span></a></li><li><a class="site-page child" href="/program_language/pl_idx"><i class="fa-fw fas fa-code"></i><span> PLs</span></a></li></ul></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-calendar-days"></i><span> Daily</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/daily/github/index"><i class="fa-fw fas fa-arrow-trend-up"></i><span> Github</span></a></li><li><a class="site-page child" href="/daily/hot_news/index"><i class="fa-fw fas fa-brands fa-message"></i><span> HotNews</span></a></li><li><a class="site-page child" href="/daily/hf/index"><i class="fa-fw fas fa-face-smile"></i><span> HF</span></a></li><li><a class="site-page child" href="/daily/domain/index"><i class="fa-fw fas fa-book-open"></i><span> Arxiv</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div><div id="toggle-menu"><a class="site-page" href="javascript:void(0);"><i class="fas fa-bars fa-fw"></i></a></div></div></nav></header><main class="layout" id="content-inner"><div id="post"><div id="post-info"><h1 class="post-title">HuggingFace Papers 2026-12-21</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">Created</span><time class="post-meta-date-created" datetime="2019-06-17T16:00:00.000Z" title="Created 2019-06-18 00:00:00">2019-06-18</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">Updated</span><time class="post-meta-date-updated" datetime="2026-12-26T03:20:46.276Z" title="Updated 2026-12-26 11:20:46">2026-12-26</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/AI/">AI</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">Word count:</span><span class="word-count">10.5k</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">Reading time:</span><span>35min</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title="HuggingFace Papers 2026-12-21"><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">Post View:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div><article class="post-content" id="article-container"><blockquote>
+<p>数据来源：<a target="_blank" rel="noopener" href="https://huggingface.co/papers">HuggingFace Papers</a></p>
+</blockquote>
+<h2 id="Latest-Papers"><a href="#Latest-Papers" class="headerlink" title="Latest Papers"></a>Latest Papers</h2><h3 id="1-LQ-Molecule-Modeling-all-atom-biomolecular-dynamics"><a href="#1-LQ-Molecule-Modeling-all-atom-biomolecular-dynamics" class="headerlink" title="1. LQ-Molecule: Modeling all-atom biomolecular dynamics"></a>1. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.11317">LQ-Molecule: Modeling all-atom biomolecular dynamics</a></h3><p>Abstract:Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and biological function remains a central challenge. Here we introduce LQ-Molecule, a non-Markovian generative model of all-atom dynamics for proteins, non-covalent protein-ligand complexes and nucleic acids. Inspired by the history dependence arising from integrating out solvent degrees of freedom, LQ-Molecule incorporates a multiscale memory mechanism into a dual-track spatiotemporal diffusion architecture. Trained on explicit-solvent solute trajectories, LQ-Molecule generates multi-hundred-nanosecond trajectories from a single structure (without external equilibration or user-supplied multiple sequence alignments) or from multi-lag conformations. Across five matched benchmarks (262 systems), LQ-Molecule achieves state-of-the-art overall performance in conformational distributions, temporal correlations and local geometry relative to leading trajectory, sampling and structure-prediction models. In a single-GPU benchmark spanning 22 models, LQ-Molecule achieves over 100-fold acceleration relative to explicit-solvent enhanced sampling. Generated ensembles also improve agreement with experimental observables over static structures. Beyond forward simulation, unified temporal conditioning enables collective-variable-free transition-pathway generation, sparse trajectory reconstruction and velocity-free retrodiction. Applications to cryptic pockets, transient intermediates, binding kinetics and mutation-dependent functional responses connect biomolecular dynamics with biological function.</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p style="background-color: rgba(135, 206, 235, 0.3);border-radius: 0.4rem;padding: 10px;margin: 10px 0;margin-left: -10px;font-weight: bold;">
+Q: 这篇论文试图解决什么问题？ 这篇论文试图解决的核心问题是：\*\*如何从一个静态生物分子结构出发，高效、统一地预测其在有限温度下随时间发生的全原子运动，并进一步推断构象转变路径、未观测中间态和功能响应。\*\* 具体而言，论文针对以下几方面缺口： - \*\*静态结构无法描述功能动态\*\*：现有结构预测与共折叠模型能够给出蛋白质、蛋白–配体复合物及核酸的三维结构，但难以回答分子如何运动、如何在功能状态之间转变，以及隐秘口袋、瞬态中间体和变构效应如何产生。 - \*\*显式溶剂分子动力学成本过高\*\*：全原子显式水 MD 能解析原子级转变，但飞秒积分步长使数百纳秒乃至更长时间的轨迹计算十分昂贵；增强采样和 steered MD 又常依赖预设集合变量或拉动坐标。 - \*\*独立构象采样缺少时间信息\*\*：AlphaFlow、BioEmu 等平衡采样方法可以生成构象集合，但独立样本之间通常没有可校准的物理时间顺序，不能直接提供连续转变路径或时间相关性。 - \*\*已有轨迹模型的体系与任务覆盖有限\*\*：既有学习式轨迹模型往往主要面向蛋白质单体、特定配体体系或单一前向预测任务，尚未统一覆盖蛋白质、非共价蛋白–配体复合物和核酸，也难以同时完成长时间前向模拟、端点桥接、稀疏轨迹重建和过去状态推断。 - \*\*去除显式溶剂后需要处理历史依赖\*\*：仅保留溶质坐标时，被积出的溶剂自由度会引入记忆和涨落力。论文据此采用受 Mori–Zwanzig 形式体系启发的多尺度记忆机制，而非简单假设单步马尔可夫动力学。 为此，论文提出 \*\*LQ-Molecule\*\*：一个非马尔可夫、时空扩散式的全原子生成模型，目标是仅凭单个结构、无需用户提供 MSA 或外部 MD 平衡，即可生成数百纳秒尺度的轨迹；有历史构象时还可利用多时间滞后信息。除前向模拟外，同一冻结主干还用于： 1. 不依赖预定义集合变量的两端点转变路径生成； 2. 稀疏轨迹的时间插值与重建； 3. 不输入原子速度的过去构象回溯； 4. 隐秘口袋发现、配体进入、动力学与突变功能响应等应用分析。 因此，论文并非仅追求“更快地生成更多结构”，而是试图把\*\*结构预测、构象集合采样和时间分辨的原子动力学\*\*连接到一个统一框架中。同时，论文也明确限定了其适用范围：模型主要作为显式溶剂 MD 的快速探索与假设生成工具，而非全面替代品；涉及离散水桥、水分子嵌入驱动的口袋开放及绝对动力学速率等问题时，仍需显式溶剂模拟验证。 Q2: 有哪些相关研究？ 论文涉及的相关研究大致可以分为以下七个方向： ## 1. 静态结构预测与共折叠 这类研究为生物分子提供高精度三维结构，是 LQ-Molecule 的重要基础，但通常不直接描述连续时间动力学。 - \*\*AlphaFold\*\*（Jumper 等，2021）
+</p>
+
+<p>1<br>：实现高精度蛋白质单体结构预测。 - **AlphaFold 3**（Abramson 等，2024）<br>2<br>：将结构预测扩展到蛋白质、核酸和小分子等组成的复合物。 - **Chai-1**（2024）<br>3<br>、**Boltz-2**（2025）<br>4<br>、**OpenDDE**（2026）<br>5<br>：分别涉及生物分子共折叠、结合亲和力预测和开源药物发现。 - **Protenix、Mol-1**：论文将其作为重复结构预测和静态构象集合的比较基线。 这些模型可以通过重复预测产生多个结构，但各结构通常相互独立，**没有可校准的物理时间顺序**。 ## 2. 显式溶剂分子动力学与增强采样 这是研究全原子生物分子动力学的传统物理路线，也是论文的主要参照和互补方法。 - **全原子分子动力学**：Shaw、Dror、Lindorff-Larsen 等开展了一系列蛋白质折叠、构象交换和长时间尺度模拟研究 </p>
+<p>17–19<br>，其中 DESRES 轨迹也被用于 LQ-Molecule 的训练。 - **Particle-Mesh Ewald，PME**（Darden 等，1993）<br>20<br>：加速长程静电相互作用计算，是显式溶剂模拟的重要基础。 - **Gaussian accelerated MD，GaMD**（Miao 等，2015）<br>21<br>：通过平滑能量景观增强稀有构象事件的采样。 - **Steered MD**（Lu 等，1998）<br>22<br>：沿用户指定的反应坐标或拉动方向研究转变，但结果可能依赖集合变量的选择。 - **Transition Path Sampling**（Dellago 等，2002）<br>24<br>：通过迭代 shooting 搜索连接两个状态的转变路径。 - **溶剂参与的配体解离坐标**：Tiwary 和 Berne（2016）<br>23<br>指出，当水直接参与配体解离时，反应坐标的选取尤其复杂。 这类方法物理刻画较强，但长时间全原子模拟计算成本高，是 LQ-Molecule 试图加速的主要环节。 ## 3. 利用结构预测寻找替代构象和隐秘口袋 - **Del Alamo 等（2022）**</p>
+<p>25<br>：通过改变 AlphaFold2 的输入和预测过程，采样转运蛋白与受体的替代构象状态。 - **Meller 等（2023）**<br>26<br>：利用 AlphaFold 加速隐秘口袋发现。 这些工作说明结构预测模型并非只能输出单一结构，但生成的替代构象仍缺乏连续路径和时间标定。 ## 4. 生成式平衡构象集合采样 - **AlphaFlow**（Jing 等，ICML 2024）</p>
+<p>27<br>：将 AlphaFold 与 flow matching 结合，用于生成蛋白质构象集合。 - **BioEmu**（Lewis 等，Science 2025）<br>28<br>：利用生成式深度学习模拟蛋白质平衡集合。 - **BioEmu2**（Gastegger 等，2026）<br>29,35<br>：支持平衡构象生成，也提供按指定时间间隔传播的传播模式。 - **OriDynamics**（Yang 等，2026）<br>30<br>：面向生物分子动力学的生成式模型。 其中，平衡采样主要回答“可能出现哪些构象及其分布”，而连续轨迹模型还需要回答“构象如何按时间演化”。论文将 BioEmu2 propagation 视为主要的校准轨迹比较对象，将 BioEmu2 equilibrium 和 OriDynamics 作为独立构象采样基线。 ## 5. 学习式轨迹生成模型 这是与 LQ-Molecule 最直接相关的一类研究。 - **MDGen**（Jing 等，NeurIPS 2024）</p>
+<p>31<br>：展示条件轨迹生成、转变路径生成和轨迹时间增采样，主要在四肽体系上验证。 - **ConfRover**（Shen 等，NeurIPS 2025）<br>32<br>：以自回归方式联合建模蛋白质构象和动力学，论文主要评估其蛋白质单体能力。 - **BioKinema**（Feng 等，2026）<br>33<br>：面向物理约束的全原子生物分子轨迹生成，覆盖蛋白质及蛋白–配体体系，是论文的重要竞争基线。 - **PVB**（Yu 等，ICLR 2026）<br>34<br>：通过预训练变分桥统一生物分子轨迹生成。 - **BioEmu2 propagation**<br>29,35<br>：利用上一步预测结果条件化下一步传播，属于可指定时间间隔的轨迹生成路线。 相较这些工作，LQ-Molecule 的主要定位是：在同一框架中覆盖**蛋白质、非共价蛋白–配体复合物和结构化 RNA**，并统一前向模拟、双端点桥接、稀疏轨迹重建和条件回溯，同时通过多时间滞后历史显式建模非马尔可夫记忆。 ## 6. 非马尔可夫动力学与记忆核理论 这是 LQ-Molecule 多尺度记忆机制的理论来源。 - **Mori（1965）和 Zwanzig（1973）**</p>
+<p>36,37<br>：Mori–Zwanzig 形式体系说明，在消去部分自由度后，保留变量的约化动力学一般包含记忆项和涨落力。对本文而言，被消去的主要是显式溶剂自由度。 - **Baczewski 和 Bond（2013）**<br>44<br>：研究具有正 Prony 可表示记忆核的广义 Langevin 方程数值积分，为多指数记忆建模提供参考。 - **Dalton 等（PNAS 2023）**<br>38<br>：实验和模拟研究表明，快速蛋白质折叠受记忆依赖摩擦控制，说明单步马尔可夫近似并不总是充分。 LQ-Molecule 据此使用六个历史坐标槽位和 Prony 式多尺度指数松弛偏置，而不是仅依赖上一帧预测下一帧。 ## 7. 动态实验观测与功能研究 相关工作还提供模型验证和功能应用所需的实验参照： - **时间分辨晶体学**（Tenboer 等，2014）</p>
+<p>15<br>：捕捉反应中间体，但通常只能提供离散结构快照。 - **cryoDRGN**（Zhong 等，2021）<br>16<br>：从冷冻电镜数据中解析异质构象。 - **溶液 NMR、氢交换和晶体学替代构象**：论文利用 Lipari–Szabo 序参数<br>59<br>、Start2Fold 氢交换数据<br>48<br>、MBP 的 PRE/RDC 研究<br>50,51<br> 等评价生成集合。 - **功能动态与药物研究**：包括能量景观和蛋白质运动<br>6,7<br>、隐秘口袋<br>8,9<br>、药物结合路径与滞留时间<br>10,11<br>、集合变构<br>12<br>、KRAS 抑制剂耐药<br>13<br>、PETase 工程<br>14<br> 和 MBP 突变亲和力<br>52<br>。 **总体而言，LQ-Molecule 位于三条研究路线的交叉点：显式溶剂 MD 的时间分辨物理建模、生成式模型的高效构象采样，以及 Mori–Zwanzig 非马尔可夫记忆理论。**其差异不只是生成速度，而是尝试让同一个模型同时支持连续轨迹、路径重建、过去状态推断和功能动态分析。 Q3: 论文如何解决这个问题？ 论文的总体思路是：**用大规模显式溶剂 MD 轨迹训练一个全原子生成模型，把昂贵的逐步物理积分转化为快速的条件轨迹生成；同时通过多尺度历史记忆、连续时间条件和任务插件，统一处理前向模拟、路径生成、轨迹重建与过去状态推断。** ## 1. 从显式水 MD 中学习溶质动力学 训练监督仅使用显式溶剂模拟中的**溶质重原子坐标**，覆盖蛋白质、非共价蛋白–配体复合物和结构化 RNA，数据来源包括： - mdCATH、ATLAS、MISATO、DESRES 和 RNADynBench； - 8,796 个 PDBbind 蛋白–配体复合物的自建轨迹，每条长 100–500 ns，累计约 2.31 ms； - 从 80 ps 到数百纳秒的不同采样间隔，使模型同时学习局部快速涨落和较慢的构象变化。 推理时不再显式积分水分子和溶质的运动方程，而是直接生成后续全原子构象，从而获得显著加速。 ## 2. 用多尺度历史记忆建模非马尔可夫动力学 仅保留溶质坐标、消去溶剂自由度后，动力学通常具有历史依赖性。论文据此引入受 Mori–Zwanzig 理论启发的记忆机制，而不是只根据上一帧预测下一帧。 - 条件历史通常包含  1,2,4,8,16,24Delta t  六个非均匀滞后构象。 - 快速历史槽用于提取局部位移、速度样有限差分、曲率和距离变化；慢速槽用于锚定长寿命构象盆地。 - Prony 式多指数松弛基覆盖约 0.08–240 ns，使不同时间尺度的历史信息能够影响当前生成。 - 连续物理时间通过目标时间、采样间隔、结构参考年龄和时间间隔注意力偏置注入网络。 这使模型能够区分“具有相同当前结构、但历史运动不同”的状态，也为后续无速度输入的过去构象推断提供方向信息。 ## 3. 用缓存双轨架构降低全原子生成成本 模型采用约 568M 参数的双轨设计： - **静态拓扑轨道**：以 SE(3) 等变图编码化学结构，并通过 Pairformer 表示序列、共价连接和成对关系。序列与拓扑在轨迹中不变，因此只计算一次并跨窗口、跨去噪步骤复用。 - **动态时空轨道**：由 24 个空间块和 8 个时间块组成，对当前锚点、历史构象及待生成帧进行联合时空去噪；时间注意力是非因果的，因此可以同时利用窗口内的条件帧。 - **全原子表示**：氨基酸和核苷酸通常各为一个 token，内部保留最多 24 个重原子；小分子配体则每个重原子一个 token，保留元素、电荷、芳香性、立体化学和键级信息。 窗口条件缓存使每个 21 帧窗口的去噪 FLOPs 降低约 4.7 倍。输出端还结合局部刚体和扭转更新，减少扩散过程对键长、肽平面和糖环几何的破坏。 ## 4. 通过连续时间窗口生成长轨迹 每个生成窗口包含一个起始锚点和 20 个未来帧，用户可指定  Delta t=0.08 – 10  ns： - 固定间隔模式用于与参考 MD 对齐的基准评估； - 长轨迹模式依次采用 80 ps、1 ns 和 10 ns 间隔，先从快速热波动过渡到较慢构象运动； - 通过滑动参考点连续迭代多个窗口，将生成扩展至 200–500 ns。 模型可以直接从单个实验结构冷启动，无需用户提供 MSA、结构模板、原子速度或外部 MD 平衡。历史上下文通过短辅助反向生成获得；失败时则使用 0.02–0.48 ns 的合成微滞后，并以重复初始结构实现零初始有限差分速度。 ## 5. 用力场引导的局部松弛维持立体化学 神经采样与两级局部几何处理结合： - 去噪后期利用可微力场和几何梯度，缓解键应变、不合理接触、环平面和肽键问题； - 窗口末端依据键长、键角、空间碰撞、Lennard–Jones 排斥、手性和肽平面性进行投影与审计，必要时执行限制性全原子能量最小化； - 无法通过审计的帧被标记为占位帧，不进入后续历史条件。 纯神经采样生成 20 帧约需 2.6 s，加入局部松弛约需 18.9 s。其作用主要是提高局部几何可靠性，而非替代显式溶剂热力学计算。 ## 6. 用冻结主干和轻量插件统一不同时间推断任务 不同任务共享同一个冻结的时空动力学主干，仅挂载独立训练的零初始化残差插件，因此不会改变原始前向生成结果。 - **前向模拟**：由当前结构和历史条件生成未来轨迹。 - **双端点状态桥接**：固定窗口两端的  x<em>A  与对齐后的  x_B ，生成中间 19 帧，近似无需集合变量的 Doob  h -transform，从而避免 steered MD 对拉动坐标的依赖。 - **稀疏轨迹重建**：在相邻粗粒度锚点之间连续执行桥接，将轨迹增采样至更密时间网格，支持最高 50 倍稀疏观测重建。 - **条件回溯**：将晚于参考时刻的坐标映射到镜像历史槽，通过多滞后坐标差提供方向信息，在不输入原子速度的情况下估计较早的前驱构象。单帧时位移差分设为零，因此不会虚构速度信息。 ## 7. 通过多层评估确认模型不仅“生成得像”，还具有动态与功能信息 论文从四个层次验证这一方案： 1. **集合与几何**：在 262 个匹配测试体系上比较 RMSF、配体构象分布、结合状态占据、RNA 主成分分布及局部几何异常。 2. **时间相关性**：使用多滞后均方位移和主成分自相关误差，而不仅是独立结构的 RMSD。 3. **实验可观测值**：比较 NMR 序参数、标量耦合、晶体 B-factor、替代构象和氢交换保护，并检验生成中间体的 PRE/RDC 一致性。 4. **功能应用**：用于隐秘口袋开放、盲对接、配体入口门控、解离速率关联、耐药突变、远端响应定位和酶活性分析。 因此，论文提出的并非单纯的“快速 MD 替代品”，而是一个**快速构象探索、路径与历史重建、功能假设生成框架**。显式水 MD 仍承担关键验证作用，尤其是在离散水桥、水嵌入驱动的口袋开放、绝对动力学速率以及反应或共价键变化等超出模型范围的问题上。 Q4: 论文做了哪些实验？ 论文的实验以**计算实验、与参考 MD 的对照，以及与已发表实验观测值的比较**为主，并未报告新开展的湿实验。整体可分为以下几组。 ## 1. 五个匹配测试集上的系统基准实验 这是论文最核心的定量评估，共覆盖 **262 个体系**： - mdCATH：86 个蛋白质； - ATLAS：82 个蛋白质； - MISATO：32 个蛋白–配体复合物； - PDBbind：32 个蛋白–配体复合物； - RNADynBench：30 个结构化 RNA。 比较对象包括轨迹生成模型、平衡构象采样模型和静态结构预测模型，如 BioEmu2、BioKinema、ConfRover、MDGen、PVB、AlphaFlow、OriDynamics、AlphaFold 3、Boltz-2、Protenix 等。 实验分为三类： ### 构象集合与局部几何 - 用跨蛋白质的平均 Cα RMSF 排名相关性评估蛋白质柔性； - 用配体重原子 RMWD、联合 PCA 的  W_2  距离和结合状态占据误差评估配体系综； - 用 C1′ RMSF 误差和参考主成分空间的  W_2  距离评估 RNA 动态； - 检查键长、键角、分子内与分子间重原子碰撞、手性及肽平面性。 LQ-Molecule 在表 1 的十项指标上均取得最佳点估计。不过，其在蛋白质单体上相对 BioKinema 的优势较小，且配对 bootstrap 置信区间包含零，不能据此认定具有显著统计优势。局部几何方面，其总体异常率为 **5.32%**，参考 MD 为 **3.67%**，异常主要来自手性，尤其是 RNA 核糖手性。 ### 时间动力学 - 比较多时间滞后的均方位移误差； - 比较前三个参考 MD 主成分的自相关函数衰减误差； - 对独立采样模型使用保存输出顺序，对轨迹模型使用物理时间，以区分“构象分布相似”和“时间演化相似”。 LQ-Molecule 的 pooled MSD 和 ACF 误差整体较低，但并非在所有子数据集都优于 BioEmu2 propagation，例如 PDBbind 的 MSD 和 ATLAS 的 ACF 并非最佳。 ### 长轨迹案例 - 在 calpain domain VI 上比较整体与局部 EF5 motif 动态，说明全局指标可能掩盖局部运动幅度误差； - 在 daunomycin 结合的 LmrR 上检查口袋扩张，模型与 MD 均捕捉到两个时间段之间的口袋张口增宽。 ## 2. 单 GPU 速度、精度和长轨迹实验 论文在单张 NVIDIA GPU 上比较了 **22 个模型及显式水 MD** 的吞吐量与骨架柔性相关性： - 纯神经采样每 20 帧约需 **2.6 s**，吞吐量为 1,385 rollouts/h，Cα RMSF 与参考 MD 的 Pearson 相关系数为 0.85； - 加入局部松弛后约需 **18.9 s**，吞吐量为 190 rollouts/h，相关系数为 0.86； - 相对 18–100 ns 的显式水 OpenMM GaMD，吞吐量提高约 **132–585 倍**。 此外，从闭合的 KRAS G12D 结构出发进行了 **500 ns rollout**：Switch-II 口袋体积由 339 Å³ 增至 473 ns 时的 462 Å³，超过 holo 晶体结构中的 385 Å³，用于展示模型发现配体可及构象的能力。 ## 3. 构象探索效率及其动力学边界实验 在 16 个复合物上，将 LQ-Molecule 与显式水 PME MD 比较： - 16 个模型种子生成 320 个构象，中位耗时 3.25 min，覆盖 60.94% 的留出 MD 网格； - 三条显式水 PME 轨迹合计 70 ns、600 个构象，耗时 144.72 min，覆盖 61.14%； - 两者覆盖率基本相同，中位运行时间比约为 43.47，但硬件和准备流程并不完全一致。 论文还做了重要的阴性或限制性实验： - 在 15 个复合物中，只有 6 个具有足够的双向口袋状态转变； - 在这 6 个体系上，模型有序轨迹的口袋闭合误差**没有优于段内打乱对照**，说明其多步转变动力学尚未得到充分验证； - 在 13 个复合物上，口袋波动与显式水 MD 的相关系数为 0.78，而两个参考 MD 窗口之间为 0.83。 ## 4. 蛋白–配体界面、水桥与实验观测值验证 ### 界面几何和水桥 - 在 23 个复合物的 471 对化学匹配极性原子对上，比较生成系综与固定起始构象的端点距离； - 在 31 个复合物上，将种子数由 1 增加至 8，联合口袋半径–配体位移动分布的 TV 距离由 0.719 降至 0.656； - 在 1IK4 中专门检查晶体水 W177 的水桥，发现显式水 PME 中几乎没有持续的规范水桥，说明**溶质端点距离合理并不能证明模型恢复了真实水网络**。 ### 溶液 NMR - 在 24 个蛋白质、30 组数据上比较骨架 N–H 序参数：LQ-Molecule 的 MAE 为 0.125，优于隐式溶剂 OBC2 的 0.146，但弱于显式水 PME 的 0.102； - 在 22 个蛋白质的 1,159 个  ^(3)J</em>(HN)α  标量耦合上，生成系综显著降低静态结构误差，整体接近 PME。 ### 晶体学与氢交换 - 从 60 个晶体结构的 Alt A 出发，测试能否找回被保留的 Alt B：在 689 个位点中，命中 1 Å 范围的位点比例中位数为 63.64%； - 比较生成波动与晶体 B-factor； - 在 6 个 BMRB 蛋白质和 Start2Fold 的 7 个蛋白质上评估氢交换保护。强、弱保护区分能力与静态结构接近，但未达到 PME 水平。 ## 5. 状态桥接、稀疏轨迹重建与显式水验证 ### 双端点转变路径生成 在 10 个双状态蛋白质和 36 个蛋白–配体桥接案例上，与 BioKinema、ConfRover 插值、几何插值和 steered MD 等比较： - 97.4% 的生成帧无碰撞； - 平均口袋路径误差为 0.95 Å，BioKinema 为 1.10 Å； - 配体协同运动误差为 1.66 Å，优于 BioKinema 和 Cα-steered MD； - 找回了留出的 AdK 1E4Y 和 MBP 9PGN 中间体，RMSD 分别为 0.95 Å和 1.83 Å。 进一步案例包括： - 在独立的 OpenMM 势能面上检查 AdK 开放到闭合路径，生成路径沿低能量区域通过，并呈现 LID 闭合、盐桥形成和 NMP 闭合的异步顺序； - 在 ABL1 DFG flip 中，生成路径使 Phe382 绕过 Thr315 门控区域，避免直接插值造成的空间冲突。 ### 稀疏轨迹重建 - 进行 5、20 Q5: 有什么可以进一步探索的点？ 最值得进一步探索的方向，不只是继续扩大静态构象指标上的优势，而是验证：**生成轨迹是否具有可校准的动力学意义、能否在严格分布外体系上可靠泛化，以及能否产生可被前瞻实验证伪的预测。** ## 1. 从“轨迹看起来像 MD”推进到“转变动力学正确” 这是最关键的科学问题。论文中小型口袋转变实验没有优于段内打乱对照，说明模型能够恢复构象分布，并不必然意味着多步转变顺序、等待时间和速率正确。 可进一步开展： - 在具有充分双向转变的体系上评估平均首通时间、驻留时间、转移矩阵、转变态集合和 committor，而不只评估 MSD、ACF 与路径 RMSD。 - 将生成轨迹构建为 Markov state model，与长时间 MD、增强采样及实验速率比较。 - 检验不同采样间隔、随机种子和多窗口调度下，转变路径与速率是否保持一致。 - 区分三类目标：**平衡分布正确、路径集合正确、绝对速率正确**。尤其需要检验消去显式溶剂后，摩擦与随机力是否足以支持绝对动力学预测。 若能证明模型不仅生成合理路径，还能预测可重复的相对或绝对速率，将显著增强其动力学模型的定位。 ## 2. 建立不确定性驱动的生成模型—显式 MD 闭环 论文已经显示两者具有互补性，可进一步发展为自适应采样系统： 1. LQ-Molecule 快速提出新盆地、候选路径和中间体； 2. 根据历史分歧、多种子差异、几何审计和模型集成估计不确定性； 3. 仅对高不确定性或高价值区域启动显式水 PME、增强采样或自由能计算； 4. 将新模拟结果回灌训练集，并重新评估未参与更新的留出体系。 评价重点应是达到相同自由能、覆盖率或速率精度所需的**总模拟成本和 wall-clock time**，而不仅是单次 rollout 的加速倍数。还需防止自适应训练造成测试集信息泄漏。 ## 3. 显式建模水、离子、膜与复杂溶剂环境 当前模型主要学习溶质坐标，无法直接解析水占据、桥寿命和离子特异性效应。可优先探索： - 引入粗粒度或可伸缩的共扩散水、离子 token，预测水桥占据率、寿命和水化自由能； - 加入显式 Mg²⁺ 等离子，扩大 RNA 验证范围； - 支持膜蛋白–脂质双层、蛋白–核酸复合物、糖基化和其他翻译后修饰； - 将 TEM-1 等“水楔入驱动”的隐秘裂隙作为专门测试，而不是仅作为失败案例。 关键是比较显式溶剂表示带来的精度提升是否值得其计算成本，以及能否保留当前的高速优势。 ## 4. 扩展至反应动力学与共价化学 当前模型使用固定共价图，不能处理成键、断键、质子转移和酶催化。进一步可将非马尔可夫轨迹生成与反应型机器学习势结合，支持： - 酶促反应及反应前复合物到过渡态的连接； - 共价抑制剂的结合与反应过程； - 质子化状态和互变异构体变化； - 配体解离与化学反应的耦合。 这一方向需要同时学习电子结构能垒和长时构象门控，不能简单依靠坐标扩散外推实现。 ## 5. 更严格地审计泛化、数据泄漏与参考 MD 偏差 现有 Clean-OOD 主要依据动力学训练序列同一性，不能完全排除口袋、配体骨架或静态预训练结构的重叠。后续可采用： - 按时间、蛋白家族、完整靶点、结合口袋和配体骨架分别进行嵌套留出； - 对静态预训练数据与测试晶体结构进行专门归因审计； - 使用不同力场和水模型生成参考轨迹，检验模型是否只学习了某一力场的偏差； - 报告每个体系的失败率、HELD 占位率及最差案例，而非只报告均值和最佳点估计； - 公开自建轨迹、划分、配置和评估脚本，降低私有训练语料对可复现性的影响。 ## 6. 校准不确定性并研究长 rollout 的漂移 可建立“何时不应相信模型”的定量标准： - 为每帧、每窗口和每条路径提供经校准的不确定性； - 用多种子分歧预测手性错误、局部失真、轨迹漂移和功能评分失准； - 在数百纳秒至微秒尺度监测分布漂移、温度响应、慢松弛和窗口接缝； - 将目前两步 semigroup 一致性扩展到更长组合，并检验不同时间离散化是否产生同一平衡分布。 这类研究可形成选择性预测机制：只在误差可接受时输出动力学结论，否则自动转入显式 MD。 ## 7. 验证多尺度记忆是否学到了真实的非马尔可夫机制 历史条件有效，并不自动等价于恢复了物理记忆核。可在参数和训练预算匹配的条件下，系统比较： - 单帧马尔可夫模型、固定多帧历史和 Prony 记忆； - 不同历史长度、松弛时间数量及时间偏置； - 学习到的记忆衰减与广义 Langevin 方程拟合的记忆核、溶剂摩擦之间的关系； - 回溯任务中的方向信息究竟来自真实历史依赖，还是训练集中的路径先验。 这有助于把架构上的成功转化为对约化溶质动力学的机制理解。 ## 8. 从实验后验比较推进到联合系综推断 NMR、氢交换和晶体学实验目前主要用于事后验证。可进一步把实验正演模型纳入训练或贝叶斯重加权，联合使用 PRE、RDC、SAXS、HDX-MS、cryo-EM 和单分子 FRET。 需要特别防止“从大量候选中挑选最优帧”造成过拟合：应采用预注册选择规则、交叉验证，并保留完全未参与筛选的实验观测量进行最终测试。 ## 9. 开展前瞻性功能与药物研发验证 KRAS、PETase 和 MBP 结果具有吸引力，但功能评分仍较体系特异，远端位点 AUROC 也仅为中等水平。更有说服力的后续实验包括： - 在模型分析前锁定突变体、配体和评分阈值，再开展盲法 SPR、酶活或细胞耐药实验； - 检验模型能否预测未见的配体–突变组合，而非只拟合同一系列； - 将远端响应预测交给定点突变或变构实验进行因果验证； - 评估跨靶点统一评分是否可行，以及何时必须重新校准。 ## 可优先形成后续研究的三条路线 - **动力学可信度**：以转变速率、committor 和路径集合为核心，解决“分布正确但顺序未必正确”的问题。 - **可靠混合模拟**：以不确定性为开关，将快速生成与显式 MD/FEP 结合，量化端到端收益。 - **前瞻盲测**：在严格无泄漏划分下预测新中间体、新突变效应或新配体动力学，并用实验一次性验证。 其中，第一条最关系到模型能否被称为真正的动力学模型；后两条则最可能决定其在实际药物发现和生物物理研究中的价值。 Q6: 总结一下论文的主要内容 这篇论文提出了 **LQ-Molecule**，一个用于蛋白质、非共价蛋白–配体复合物和核酸的**全原子非马尔可夫生成式动力学模型**。其核心目标是把静态结构预测、构象集合采样和时间分辨的分子动力学连接起来：从单个结构快速生成数百纳秒轨迹，并进一步完成转变路径生成、稀疏轨迹重建和过去构象推断。 ## 1. 核心方法 - **从显式水 MD 中学习溶质运动**：训练数据包括 mdCATH、ATLAS、MISATO、DESRES、RNADynBench，以及 8,796 个自建蛋白–配体复合物轨迹；推理时仅生成溶质重原子坐标。 - **显式引入历史记忆**：针对消去溶剂自由度后产生的历史依赖，模型利用  1,2,4,8,16,24Delta t  六个非均匀历史构象，并结合覆盖约 0.08–240 ns 的 Prony 多尺度指数松弛机制，而非仅根据上一帧预测下一帧。 - **双轨时空扩散架构**：约 568M 参数，其中静态拓扑编码器只计算一次并缓存，动态主干联合处理空间与时间信息；窗口缓存使去噪 FLOPs 降低约 4.7 倍。 - **灵活初始化与长时间生成**：可从单个实验结构启动，无需用户提供 MSA、模板、原子速度或外部 MD 平衡；也可使用已有历史轨迹。每个窗口生成 20 个未来帧，通过 80 ps、1 ns 和 10 ns 的多尺度调度迭代至数百纳秒。 - **局部几何校正**：结合力场引导、立体化学审计和限制性松弛，降低键长、键角、碰撞、手性和肽平面异常。 ## 2. 基准性能 论文在五个匹配测试集、共 **262 个体系**上，与轨迹模型、平衡采样模型和静态结构预测模型进行了比较： - 在蛋白质柔性、配体构象分布、结合状态占据和 RNA 运动等十项集合指标上，LQ-Molecule 均取得最佳点估计。 - 蛋白质单体上相对 BioKinema 的提升较小，且配对置信区间包含零，因此不能认定具有显著统计优势。 - 总体局部几何异常率为 **5.32%**，接近参考 MD 的 **3.67%**，明显低于多数生成基线；其异常主要来自手性，尤其是 RNA 核糖手性。 - 多滞后均方位移和主成分自相关评估表明，模型总体能较好恢复运动幅度与时间相关性，但并非在所有子数据集和指标上都优于 BioEmu2 propagation。 - 单 GPU 上，纯神经生成 20 帧约需 **2.6 s**，加入局部松弛约需 **18.9 s**；相对显式水 GaMD，吞吐量提高约 **132–585 倍**。 ## 3. 统一的时间条件推断 通过冻结主干并挂载轻量任务插件，同一模型支持： - **前向模拟**：生成未来全原子轨迹； - **双端点状态桥接**：无需预定义集合变量，连接两个已知状态并生成中间路径； - **稀疏轨迹重建**：在粗时间锚点之间补全轨迹，支持最高 50 倍时间增采样； - **无速度输入的条件回溯**：利用多个滞后坐标提供方向信息，推断较早的前驱构象。 相关实验找回了 AdK 和 MBP 的留出晶体中间体，重建了 ABL1 DFG flip 等路径。200 ns 回溯任务中，多历史条件将前驱体误差降至 **1.66 Å**，优于平衡先验、单步马尔可夫、前向显式 MD 和反向 Langevin 基线。LIV 体系重建的瞬态中间体还通过了后续显式水 PME 模拟验证。 ## 4. 生物物理与功能应用 论文进一步展示了以下用途： - 从闭合 apo 结构发现隐秘口袋，并改善盲对接； - 模拟 KRAS、HSP90 和 HIV-1 蛋白酶中的口袋门控与配体进入； - 用生成系综改善对 NMR 标量耦合、晶体替代构象等实验观测的解释； - 找到一个与 apo MBP 的 RDC/PRE 数据更相容的中间体，其跨域 PRE RMSE 相比已发表中间体 9PGN 降低 **29.2%**； - 将轨迹评分用于 KRAS 耐药、PETase 活性、MBP 突变亲和力和 HSP90 解离速率关联。其中，KRAS 评分与耐药性量级的 Spearman 相关系数为 **0.849**，16 个药物–突变组合中有 14 个分类一致。 ## 5. 主要局限 论文明确表明，LQ-Molecule 尚不能全面替代显式溶剂 MD： - 小型口袋多步转变实验未优于轨迹打乱对照，说明**构象分布合理不等于转变动力学和速率正确**。 - 单窗口位移存在约 1.44 Å 的上限，大幅结构域运动通常需要多窗口生成或双端点桥接。 - 不显式表示水，无法直接恢复水占据、水桥寿命及水楔入驱动的口袋开放。 - 核酸验证主要限于 30 个中等规模结构化 RNA，且未显式处理 Mg²⁺；大型组装体和膜双层不在当前范围内。 - 使用固定共价图，不能处理成键、断键、质子转移和酶催化。 - 功能评分仍具有体系特异性，绝对结合与解离速率也未得到普遍校准。 **总体而言，论文的主要贡献是建立了一个快速、多模态、带历史记忆的全原子动力学生成框架，并将前向探索、路径重建、过去状态推断和功能分析统一起来。其最合适的定位是显式 MD 的补充：用于快速提出构象、中间体和机制假设，再由显式溶剂模拟或实验进行关键验证。** Q7: 想要进一步了解论文 以上只是了解一篇论文的几个基本FAQ。如果你还想与Kimi进一步讨论该论文，请点击 <a target="_blank" rel="noopener" href="http://kimi.com/_prefill_chat?prefill_prompt=我们要讨论的论文是LQ-Molecule%3A%20Modeling%20all-atom%20biomolecular%20dynamics，链接是https://arxiv.org/pdf/2612.11317，已有的FAQ链接是https://papers.cool/arxiv/kimi?paper=2612.11317。请以此为基础，继续回答我后面的问题。&amp;system_prompt=你是一个学术助手，后面的对话将围绕着以下论文内容进行，已经通过链接给出了论文的PDF和论文已有的FAQ。用户将继续向你咨询论文的相关问题，请你作出专业的回答，不要出现第一人称，当涉及到分点回答时，鼓励你以markdown格式输出。&amp;send_immediately=false"><strong>这里</strong></a> 为你跳转Kimi AI网页版，并启动一个与该论文相关的新会话。</p>
+</div></details>
+<p><strong>Authors</strong>: Yi Wang,Xincheng Zeng,Sihao Yuan,Shimian Li,Tianyu Zhao,Yilin Han,Zhixiang Ren</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.11317.pdf">https://arxiv.org/pdf/2612.11317.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.11317">https://arxiv.org/abs/2612.11317</a></p>
+<p><strong>Arxiv ID</strong>: 2612.11317</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.11317">https://papers.cool/arxiv/2612.11317</a></p>
+<p><strong>Published</strong>: 2026-12-21T02:39:20.102Z</p>
+<p><strong>Updated</strong>: 2026-12-21T02:39:20.102Z</p>
+<hr>
+<h3 id="2-TwinEnv-Bench-Beyond-Greenhouse-Sandboxes-via-Counterfactual-Evaluation-of-Reactive-and-Proactive-Environment-Adaptation-in-Software-Agents"><a href="#2-TwinEnv-Bench-Beyond-Greenhouse-Sandboxes-via-Counterfactual-Evaluation-of-Reactive-and-Proactive-Environment-Adaptation-in-Software-Agents" class="headerlink" title="2. TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents"></a>2. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.28863">TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents</a></h3><p>Abstract:Modern software and terminal agents are post-trained and evaluated inside uniform “greenhouse” containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet host-discoverable deployment-latent shifts. Across nine frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run reliability with zero reverse transitions, as failing latent runs exit prematurely at baseline effort while 57.0% of probed failures still fail to translate observed host constraints into boundary-safe code. Crucially, while task-agnostic pre-flight system prompts lift latent accuracy by up to 29.5 percentage points across all nine models, our causal controls and external-scaffold evaluations show that harness-level prompting is a brittle workaround rather than a solution: it imposes +62% to +149% blanket token overhead, degrades strong models on exposed shifts by -11.7 points, breaks under scaffold-induced probe suppression in external harnesses, and still leaves a wide post-saturation capability gap at 72.8% full-suite mean with 47 of 93 tasks below 80% even at 100% probing. These results establish unprompted evaluation as the canonical yardstick and show that proactive environment exploration and boundary-safe synthesis must be internalized into agent policies—such as through OS-level domain randomization during post-training—rather than outsourced to static harness prompts.</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p>LLM Analysis Failed: Error: Kimi内容未就绪或抓取失败: 2612.28863 (HTTP 429)</p>
+</div></details>
+<p><strong>Authors</strong>: Hengjie Zhu,Yongxin Wang,Dayan Wu,Jingxuan Yu,Sijia Yao,Siyuan Liu,Peng Fu,Zheng Lin,Weiping Wang,Ruqian Shi,Sicheng Zhou,Zhiyong Cao</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.28863.pdf">https://arxiv.org/pdf/2612.28863.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.28863">https://arxiv.org/abs/2612.28863</a></p>
+<p><strong>Arxiv ID</strong>: 2612.28863</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.28863">https://papers.cool/arxiv/2612.28863</a></p>
+<p><strong>Published</strong>: 2026-12-21T02:39:20.050Z</p>
+<p><strong>Updated</strong>: 2026-12-21T02:39:20.050Z</p>
+<hr>
+<h3 id="3-WorldWalker-Embodied-Navigation-as-a-Subtask-for-General-Purpose-Agents"><a href="#3-WorldWalker-Embodied-Navigation-as-a-Subtask-for-General-Purpose-Agents" class="headerlink" title="3. WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents"></a>3. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.30215">WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents</a></h3><p>Abstract:Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation tasks, frontier VLMs still exhibit failures such as losing their bearings during extended exploration or stopping prematurely after mistaking a visually similar candidate for the intended target. We introduce WorldWalker, an approach for equipping general-purpose agents with embodied navigation capabilities. We build WorldWalker-Harness (WWH) by extending a general coding agent with navigation capabilities to support interaction with both the physical and digital worlds. We use supervised fine-tuning (SFT) on interleaved image-text navigation trajectories and general-purpose agent data, then apply large-scale closed-loop reinforcement learning (RL) in simulation. Across four navigation benchmarks, WorldWalker-122B achieves an average success rate (SR) of 83.4%, up from 42.7% for its Qwen3.5-122B-A10B base model and surpassing GPT-6 Astra (79.2%). The more efficient WorldWalker-35B achieves 81.7% mean SR after on-policy distillation (OPD) from WorldWalker-122B followed by closed-loop RL.</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p>LLM Analysis Failed: Error: Kimi内容未就绪或抓取失败: 2612.30215</p>
+</div></details>
+<p><strong>Authors</strong>: Yang Zhou,Zixuan Huang,Sunzhu Li,Guiyong Zheng,Zhimin Yang,Zhengyang Cai,Yongqiang He,Shunyu Liu,Peiliang Li,Kaixuan Wang,Xiaozhi Chen,Yuxiang Cai</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.30215.pdf">https://arxiv.org/pdf/2612.30215.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.30215">https://arxiv.org/abs/2612.30215</a></p>
+<p><strong>Arxiv ID</strong>: 2612.30215</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.30215">https://papers.cool/arxiv/2612.30215</a></p>
+<p><strong>Published</strong>: 2026-12-21T02:39:20.128Z</p>
+<p><strong>Updated</strong>: 2026-12-21T02:39:20.128Z</p>
+<hr>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta">Author: </span><span class="post-copyright-info"><a href="https://wdndev.github.io">Firefly</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta">Link: </span><span class="post-copyright-info"><a href="https://wdndev.github.io/daily/hf/202612/2026-12-21/">https://wdndev.github.io/daily/hf/202612/2026-12-21/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta">Copyright Notice: </span><span class="post-copyright-info">All articles in this blog are licensed under <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> unless stating additionally.</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/AI/">AI</a><a class="post-meta__tags" href="/tags/HuggingFace/">HuggingFace</a><a class="post-meta__tags" href="/tags/Papers/">Papers</a></div><div class="post_share"><div class="social-share" data-image="/img/wdn_icon.png" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/sharejs/dist/js/social-share.min.js" defer></script></div></div><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>Related Articles</span></div><div class="relatedPosts-list"><div><a href="/daily/hf/202610/2026-10-01/" title="HuggingFace Papers 2026-10-01"><div class="cover" style="background: var(--default-bg-color)"></div><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2019-06-18</div><div class="title">HuggingFace Papers 2026-10-01</div></div></a></div><div><a href="/daily/hf/202610/2026-10-02/" title="HuggingFace Papers 2026-10-02"><div class="cover" style="background: var(--default-bg-color)"></div><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2019-06-18</div><div class="title">HuggingFace Papers 2026-10-02</div></div></a></div><div><a href="/daily/hf/202610/2026-10-03/" title="HuggingFace Papers 2026-10-03"><div class="cover" style="background: var(--default-bg-color)"></div><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2019-06-18</div><div class="title">HuggingFace Papers 2026-10-03</div></div></a></div></div></div></div><div class="aside-content" id="aside-content"><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>Catalog</span><span class="toc-percentage"></span></div><div class="toc-content is-expand"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#Latest-Papers"><span class="toc-text">Latest Papers</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-LQ-Molecule-Modeling-all-atom-biomolecular-dynamics"><span class="toc-text">1. LQ-Molecule: Modeling all-atom biomolecular dynamics</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-TwinEnv-Bench-Beyond-Greenhouse-Sandboxes-via-Counterfactual-Evaluation-of-Reactive-and-Proactive-Environment-Adaptation-in-Software-Agents"><span class="toc-text">2. TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-WorldWalker-Embodied-Navigation-as-a-Subtask-for-General-Purpose-Agents"><span class="toc-text">3. WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents</span></a></li></ol></li></ol></div></div></div></div></main><footer id="footer"><div id="footer-wrap"><div class="copyright">&copy;2023 - 2026 By Firefly</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="Read Mode"><i class="fas fa-book-open"></i></button><button id="translateLink" type="button" title="Switch Between Traditional Chinese And Simplified Chinese">簡</button><button id="darkmode" type="button" title="Switch Between Light And Dark Mode"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="Toggle between single-column and double-column"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside_config" type="button" title="Setting"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="Table Of Contents"><i class="fas fa-list-ul"></i></button><button id="go-up" type="button" title="Back To Top"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/tw_cn.js"></script><script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox/fancybox.umd.min.js"></script><div class="js-pjax"><script>if (!window.MathJax) {
+  window.MathJax = {
+    tex: {
+      inlineMath: [ ['$','$'], ["\\(","\\)"]],
+      tags: 'ams'
+    },
+    chtml: {
+      scale: 1.1
+    },
+    options: {
+      renderActions: {
+        findScript: [10, doc => {
+          for (const node of document.querySelectorAll('script[type^="math/tex"]')) {
+            const display = !!node.type.match(/; *mode=display/)
+            const math = new doc.options.MathItem(node.textContent, doc.inputJax[0], display)
+            const text = document.createTextNode('')
+            node.parentNode.replaceChild(text, node)
+            math.start = {node: text, delim: '', n: 0}
+            math.end = {node: text, delim: '', n: 0}
+            doc.math.push(math)
+          }
+        }, ''],
+        insertScript: [200, () => {
+          document.querySelectorAll('mjx-container').forEach(node => {
+            if (node.hasAttribute('display')) {
+              btf.wrap(node, 'div', { class: 'mathjax-overflow' })
+            } else {
+              btf.wrap(node, 'span', { class: 'mathjax-overflow' })
+            }
+          });
+        }, '', false]
+      }
+    }
+  }
+  
+  const script = document.createElement('script')
+  script.src = 'https://cdn.jsdelivr.net/npm/mathjax/es5/tex-mml-chtml.min.js'
+  script.id = 'MathJax-script'
+  script.async = true
+  document.head.appendChild(script)
+} else {
+  MathJax.startup.document.state(0)
+  MathJax.texReset()
+  MathJax.typesetPromise()
+}</script><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/katex/dist/katex.min.css"><script src="https://cdn.jsdelivr.net/npm/katex/dist/contrib/copy-tex.min.js"></script><script>(() => {
+  document.querySelectorAll('#article-container span.katex-display').forEach(item => {
+    btf.wrap(item, 'div', { class: 'katex-wrap'})
+  })
+})()</script></div><script async src="/js/title.js"></script><script defer="defer" id="ribbon" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/canvas-ribbon.min.js" size="150" alpha="0.6" zIndex="-1" mobile="false" data-click="true"></script><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+POWERMODE.shake = false;
+POWERMODE.mobile = false;
+document.body.addEventListener('input', POWERMODE);
+</script><script id="click-heart" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/click-heart.min.js" async="async" mobile="false"></script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">Search</span><span id="loading-status"></span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="is-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  Loading the Database</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="Search for Posts" type="text"/></div></div><hr/><div class="no-result" id="local-search-results"></div><div id="local-search-stats-wrap"></div></div></div><div id="search-mask"></div><script src="/js/search/local-search.js"></script></div></div><script src="/live2dw/lib/L2Dwidget.min.js?094cbace49a39548bed64abff5988b05"></script><script>L2Dwidget.init({"pluginRootPath":"live2dw/","pluginJsPath":"lib/","pluginModelPath":"assets/","tagMode":false,"debug":false,"model":{"jsonPath":"/live2dw/assets/wanko.model.json"},"display":{"position":"left","width":180,"height":360,"hOffset":0,"vOffset":-100},"mobile":{"show":true},"react":{"opacity":0.85},"log":false});</script></body></html>

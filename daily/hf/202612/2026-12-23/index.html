@@ -1,0 +1,340 @@
+<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>HuggingFace Papers 2026-12-23 | 37.2° Blog</title><meta name="author" content="Firefly"><meta name="copyright" content="Firefly"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="数据来源：HuggingFace Papers  Latest Papers1. MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and InteractionAbstract:Computer-use agents (CUAs) are moving toward real-tim">
+<meta property="og:type" content="article">
+<meta property="og:title" content="HuggingFace Papers 2026-12-23">
+<meta property="og:url" content="https://wdndev.github.io/daily/hf/202612/2026-12-23/index.html">
+<meta property="og:site_name" content="37.2° Blog">
+<meta property="og:description" content="数据来源：HuggingFace Papers  Latest Papers1. MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and InteractionAbstract:Computer-use agents (CUAs) are moving toward real-tim">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://wdndev.github.io/img/wdn_icon.png">
+<meta property="article:published_time" content="2019-06-17T16:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-26T03:20:46.277Z">
+<meta property="article:author" content="Firefly">
+<meta property="article:tag" content="AI">
+<meta property="article:tag" content="HuggingFace">
+<meta property="article:tag" content="Papers">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://wdndev.github.io/img/wdn_icon.png"><link rel="shortcut icon" href="/img/wdn_icon.png"><link rel="canonical" href="https://wdndev.github.io/daily/hf/202612/2026-12-23/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox/fancybox.min.css" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search/.xml","preload":false,"top_n_per_article":1,"unescape":false,"languages":{"hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found"}},
+  translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"簡"},
+  noticeOutdate: undefined,
+  highlight: {"plugin":"highlighjs","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":400},
+  copy: {
+    success: 'Copy successfully',
+    error: 'Copy error',
+    noSupport: 'The browser does not support'
+  },
+  relativeDate: {
+    homepage: true,
+    post: true
+  },
+  runtime: 'days',
+  dateSuffix: {
+    just: 'Just',
+    min: 'minutes ago',
+    hour: 'hours ago',
+    day: 'days ago',
+    month: 'months ago'
+  },
+  copyright: {"limitCount":100,"languages":{"author":"Author: Firefly","link":"Link: ","source":"Source: 37.2° Blog","info":"Copyright is owned by the author. For commercial reprints, please contact the author for authorization. For non-commercial reprints, please indicate the source."}},
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  source: {
+    justifiedGallery: {
+      js: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.js',
+      css: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.css'
+    }
+  },
+  isPhotoFigcaption: false,
+  islazyload: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: true,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: 'HuggingFace Papers 2026-12-23',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2026-12-26 11:20:46'
+}</script><noscript><style type="text/css">
+  #nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
+
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }
+</style></noscript><script>(win=>{
+    win.saveToLocal = {
+      set: function setWithExpiry(key, value, ttl) {
+        if (ttl === 0) return
+        const now = new Date()
+        const expiryDay = ttl * 86400000
+        const item = {
+          value: value,
+          expiry: now.getTime() + expiryDay,
+        }
+        localStorage.setItem(key, JSON.stringify(item))
+      },
+
+      get: function getWithExpiry(key) {
+        const itemStr = localStorage.getItem(key)
+
+        if (!itemStr) {
+          return undefined
+        }
+        const item = JSON.parse(itemStr)
+        const now = new Date()
+
+        if (now.getTime() > item.expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return item.value
+      }
+    }
+  
+    win.getScript = url => new Promise((resolve, reject) => {
+      const script = document.createElement('script')
+      script.src = url
+      script.async = true
+      script.onerror = reject
+      script.onload = script.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        script.onload = script.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(script)
+    })
+  
+    win.getCSS = (url,id = false) => new Promise((resolve, reject) => {
+      const link = document.createElement('link')
+      link.rel = 'stylesheet'
+      link.href = url
+      if (id) link.id = id
+      link.onerror = reject
+      link.onload = link.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        link.onload = link.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(link)
+    })
+  
+      win.activateDarkMode = function () {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      win.activateLightMode = function () {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+          if (t === 'dark') activateDarkMode()
+          else if (t === 'light') activateLightMode()
+        
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+    const detectApple = () => {
+      if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+    })(window)</script><link rel="stylesheet" href="/css/background.css"><meta name="generator" content="Hexo 7.3.0"></head><body><div id="web_bg"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src="/img/wdn_icon.png" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"/></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">Articles</div><div class="length-num">431</div></a><a href="/tags/"><div class="headline">Tags</div><div class="length-num">23</div></a><a href="/categories/"><div class="headline">Categories</div><div class="length-num">15</div></a></div><hr/><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> Content</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/paper_reading/pr_content"><i class="fa-fw fas fa-newspaper"></i><span> Paper</span></a></li><li><a class="site-page child" href="/llms/llms_idx"><i class="fa-fw fa-regular fa-bookmark"></i><span> LLMs</span></a></li><li><a class="site-page child" href="/jupyter"><i class="fa-fw fa-solid fa-file"></i><span> Jupyter</span></a></li><li><a class="site-page child" href="/dsa/dsa_idx"><i class="fa-fw fas fa-tree"></i><span> Algorithm</span></a></li><li><a class="site-page child" href="/program_language/pl_idx"><i class="fa-fw fas fa-code"></i><span> PLs</span></a></li></ul></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-calendar-days"></i><span> Daily</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/daily/github/index"><i class="fa-fw fas fa-arrow-trend-up"></i><span> Github</span></a></li><li><a class="site-page child" href="/daily/hot_news/index"><i class="fa-fw fas fa-brands fa-message"></i><span> HotNews</span></a></li><li><a class="site-page child" href="/daily/hf/index"><i class="fa-fw fas fa-face-smile"></i><span> HF</span></a></li><li><a class="site-page child" href="/daily/domain/index"><i class="fa-fw fas fa-book-open"></i><span> Arxiv</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="not-top-img fixed" id="page-header"><nav id="nav"><span id="blog-info"><a href="/" title="37.2° Blog"><span class="site-name">37.2° Blog</span></a></span><div id="menus"><div id="search-button"><a class="site-page social-icon search" href="javascript:void(0);"><i class="fas fa-search fa-fw"></i><span> Search</span></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> Content</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/paper_reading/pr_content"><i class="fa-fw fas fa-newspaper"></i><span> Paper</span></a></li><li><a class="site-page child" href="/llms/llms_idx"><i class="fa-fw fa-regular fa-bookmark"></i><span> LLMs</span></a></li><li><a class="site-page child" href="/jupyter"><i class="fa-fw fa-solid fa-file"></i><span> Jupyter</span></a></li><li><a class="site-page child" href="/dsa/dsa_idx"><i class="fa-fw fas fa-tree"></i><span> Algorithm</span></a></li><li><a class="site-page child" href="/program_language/pl_idx"><i class="fa-fw fas fa-code"></i><span> PLs</span></a></li></ul></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-calendar-days"></i><span> Daily</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/daily/github/index"><i class="fa-fw fas fa-arrow-trend-up"></i><span> Github</span></a></li><li><a class="site-page child" href="/daily/hot_news/index"><i class="fa-fw fas fa-brands fa-message"></i><span> HotNews</span></a></li><li><a class="site-page child" href="/daily/hf/index"><i class="fa-fw fas fa-face-smile"></i><span> HF</span></a></li><li><a class="site-page child" href="/daily/domain/index"><i class="fa-fw fas fa-book-open"></i><span> Arxiv</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div><div id="toggle-menu"><a class="site-page" href="javascript:void(0);"><i class="fas fa-bars fa-fw"></i></a></div></div></nav></header><main class="layout" id="content-inner"><div id="post"><div id="post-info"><h1 class="post-title">HuggingFace Papers 2026-12-23</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">Created</span><time class="post-meta-date-created" datetime="2019-06-17T16:00:00.000Z" title="Created 2019-06-18 00:00:00">2019-06-18</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">Updated</span><time class="post-meta-date-updated" datetime="2026-12-26T03:20:46.277Z" title="Updated 2026-12-26 11:20:46">2026-12-26</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/AI/">AI</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">Word count:</span><span class="word-count">12.5k</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">Reading time:</span><span>47min</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title="HuggingFace Papers 2026-12-23"><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">Post View:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div><article class="post-content" id="article-container"><blockquote>
+<p>数据来源：<a target="_blank" rel="noopener" href="https://huggingface.co/papers">HuggingFace Papers</a></p>
+</blockquote>
+<h2 id="Latest-Papers"><a href="#Latest-Papers" class="headerlink" title="Latest Papers"></a>Latest Papers</h2><h3 id="1-MiniSkydive-Exploring-Open-Source-Full-Duplex-Agents-for-Real-Time-Computer-Use-and-Interaction"><a href="#1-MiniSkydive-Exploring-Open-Source-Full-Duplex-Agents-for-Real-Time-Computer-Use-and-Interaction" class="headerlink" title="1. MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction"></a>1. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.35593">MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction</a></h3><p>Abstract:Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon computer use. We conduct experiments to validate the effectiveness of MiniSkydive. On desktop tasks, MiniSkydive matches deliberative CUAs on OSWorld-Verified with 18.4% fewer steps while surpassing the real-time CUA Freefall by 28.1%. On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1, delivering a more responsive and reliable user experience.</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p>LLM Analysis Failed: Error: Kimi内容未就绪或抓取失败: 2612.35593 (HTTP 429)</p>
+</div></details>
+<p><strong>Authors</strong>: Chang Nie,Xiaoyu Liu,Yuhao Ji,Shaoqi Dong,Yuxuan Du,Chaoyou Fu</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.35593.pdf">https://arxiv.org/pdf/2612.35593.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.35593">https://arxiv.org/abs/2612.35593</a></p>
+<p><strong>Arxiv ID</strong>: 2612.35593</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.35593">https://papers.cool/arxiv/2612.35593</a></p>
+<p><strong>Published</strong>: 2026-12-23T03:39:17.200Z</p>
+<p><strong>Updated</strong>: 2026-12-23T03:39:17.200Z</p>
+<hr>
+<h3 id="2-Do-as-SIMON-Says-Agentic-Self-Improving-Motion-Synthesis-for-Humanoid-Robots"><a href="#2-Do-as-SIMON-Says-Agentic-Self-Improving-Motion-Synthesis-for-Humanoid-Robots" class="headerlink" title="2. Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots"></a>2. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.35514">Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots</a></h3><p>Abstract:We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents’ reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%). Transferred context lifts first-attempt manipulation success from 34.7% to 77.3% (vs. 20.7% isolated). On public benchmarks with onboard vision, zero demos, and zero weight updates, SIMON solves 89/90 SIMPLE layouts agent-free over HERO-S (90/90 online, vs. 87/90 ATLAS, 84/90 best 100-demo policy) and reaches 48.3% on 40-task HumanoidDojo under disclosed low-level control (vs. 30.8% best 50-demo policy; 48.8% vs. 4.8% GPT-6-Astra on default starts). Beyond simulation, SIMON enables three applications: compiling skills into an agent-free generator yields ~600K episodes for agentic sim-to-real (53/60 real trials); running on hardware without simulation enables test-time RGB-D learning across six two-stage tasks (60.0% over 10 trials/task; 54.0% on five unseen tasks without task priors); and rollout revision improves agentic motion retargeting by +2.1% to +4.8%.</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p style="background-color: rgba(135, 206, 235, 0.3);border-radius: 0.4rem;padding: 10px;margin: 10px 0;margin-left: -10px;font-weight: bold;">
+Q: 这篇论文试图解决什么问题？ 这篇论文试图解决的核心问题是：\*\*如何让人形机器人在没有遥操作、动作捕捉、任务示范或预训练行走策略的情况下，自动合成、验证并持续改进可执行的全身运动，从而完成多样化的移动与操作任务。\*\* 现有人形机器人控制通常采用“高层生成参考运动、低层跟踪器执行”的分层结构，但低层跟踪器只能跟随给定轨迹，\*\*高层全身运动参考的生成\*\*仍是主要瓶颈。为此，论文提出 SIMON，让编码智能体直接编写可编辑的运动程序，并通过物理执行反馈不断调试和积累经验。 具体而言，论文针对三个关键难点： - \*\*高维、强耦合的全身协调\*\*：机器人需要在 50 Hz 下协调浮动基座、29 个身体关节以及灵巧手，同时维持平衡并处理环境接触。直接让语言模型输出原始关节序列几乎不可行，因此 SIMON 使用代码、逆运动学、轨迹优化和参数化场景几何来生成运动。 - \*\*运动学可行不等于动力学可执行\*\*：无碰撞或满足逆运动学的轨迹，在实际跟踪时仍可能因接触动力学、执行器限制和跟踪滞后而失败。SIMON 因而引入物理验证器，将执行轨迹、跟踪误差、接触力和渲染结果等诊断信息反馈给智能体，用于定位失败原因并修改程序。 - \*\*逐场景重新合成难以扩展\*\*：如果每个新场景都从零开始搜索，成本很高。SIMON 在不更新模型权重的条件下，将验证过的失败经验保存为经验上下文，将成功程序抽象为可复用技能，并可进一步编译成测试时无需调用大模型的生成器 SIMON-Gen。 因此，论文的目标不仅是“让语言模型控制机器人”，而是建立一种\*\*以代码为载体、以物理执行为验证、以语言上下文为持续学习机制的人形机器人运动合成框架\*\*。该框架进一步统一支持三类应用：合成数据并训练视觉—语言控制器以实现仿真到现实迁移、直接在真实机器人上进行测试时学习，以及利用执行回放改进人到人形机器人的动作重定向。 需要注意，“从零开始”主要指智能体不依赖已有运动库、行走策略或任务示范；底层全局跟踪器 HERO-S 仍是预先训练并在实验过程中保持冻结的。 Q2: 有哪些相关研究？ 相关研究可以分为五条主线：\*\*代码生成与自改进智能体、人形全身运动跟踪、动作重定向、人形视觉运动策略，以及智能体式人形机器人框架\*\*。其中，最后一类与 SIMON 最接近。 ## 1. 代码作为机器人策略与自改进编码智能体 这类工作奠定了“让大模型编写、执行并调试机器人代码”的基础。 - \*\*Code as Policies、ProgPrompt\*\*：将语言模型生成的程序作为机器人控制策略或任务计划，主要面向机械臂和固定技能接口。 - \*\*ReKep、Code-as-Monitor\*\*：分别用代码表达关系关键点约束和运行时约束监控，强调结构化推理与失败检测。 - \*\*Inner Monologue、Reflexion\*\*：根据环境反馈或语言反思修正计划，但通常是在固定动作原语上重规划，而非生成新的全身运动。 - \*\*Voyager、ASPIRE、CaPX/CapAgent0\*\*：通过执行验证积累可复用代码技能，体现了持续技能发现的思想。 - \*\*EmbodiedSWE、Cléo、Kinex、ENPIRE\*\*：进一步研究长时程机器人编程、机器人开发智能体或真实世界策略自改进。 - \*\*Eureka、Text2Reward、DrEureka\*\*：让语言模型生成奖励函数或仿真到现实的随机化方案，再通过强化学习训练策略。 - \*\*RoboGen、GenSim、WorldCoder\*\*：利用代码生成仿真任务、环境或世界模型。 - \*\*Darwin Gödel Machine 等递归自改进研究\*\*：探索智能体如何修改自身代码或经验，实现开放式能力提升；SIMON 则采用\*\*不更新模型权重的语言式递归自改进\*\*，把经验与技能保存在外部上下文中。 这些工作与 SIMON 的主要差别是：多数面向固定底座机械臂、解耦移动底座或较高层的技能调用；SIMON 直接生成并调试 \*\*50 Hz、浮动基座与全身关节耦合的运动程序\*\*。 ## 2. 人形机器人全身运动跟踪 这类研究解决“如何执行给定参考运动”，是 SIMON 的低层控制基础。 - \*\*DeepMimic\*\*：通过物理仿真和强化学习模仿参考动作，是物理角色运动模仿的经典工作。 - \*\*HOVER、Expressive Whole-Body Control\*\*：研究通用或富有表现力的人形全身控制。 - \*\*HumanPlus、OmniH2O\*\*：结合人体动作、遥操作与人形机器人全身跟踪。 - \*\*SONIC\*\*：采用大规模运动跟踪和量化运动表示，是 HERO-S 架构的重要基础。 - \*\*HERO\*\*：引入末端执行器残差反馈，强化视觉全身抓取能力。 - \*\*BeyondMimic、ResMimic、CLOT\*\*：分别从引导扩散、残差学习和闭环全局跟踪等方向提高运动跟踪能力。 - \*\*Holosoma、BFM-Zero、ScaleBFM、METATRON、Humanoid-GPT、SceneBot、Anchor-1\*\*：探索开放可复现跟踪器、行为基础模型、可提示控制以及场景交互。 HERO-S 可以看作这一方向的扩展：在 SONIC 风格的量化编码器—解码器上，结合 HERO 的末端执行器残差和基于 SuperOdometry 的基座前视残差，从而提高世界坐标系中的基座与末端定位精度。 这类方法本身并不自动解决高层运动生成问题：\*\*跟踪器能够执行参考轨迹，但参考轨迹仍需要由其他模块提供。\*\* ## 3. 人到人形机器人的动作重定向 相关方法包括： - \*\*GMR\*\*：通过运动学优化进行通用动作重定向。 - \*\*UMR\*\*：学习人体与机器人之间的点云对应关系。 - \*\*OmniRetarget\*\*：强调交互保持，生成适合人形机器人全身操作与场景交互的数据。 - \*\*HumanoidMimicGen\*\*：通过全身规划生成移动操作数据。 - \*\*MimicX、TrackBack\*\*：将策略或闭环执行反馈用于动作可执行性修正。 - \*\*ULTRA\*\*：研究统一的多模态人形全身移动操作控制。 这些工作与 SIMON 面临相似问题：逐帧运动学映射可能忽略接触动力学，导致脚部滑动、接触丢失或质心越界。区别在于，SIMON 将重定向程序与强化学习执行回放交替迭代，用成功回放修正参考轨迹，因此是对现有重定向器的补充，而不是完全替代它们。 ## 4. 人形视觉运动策略与运动生成 ### 视觉—语言—动作与生成式策略 - \*\*RT-2、GR00T N1、OpenHLM、WholeBodyVLA\*\*：将视觉、语言与动作统一到通用机器人策略中。 - \*\*Diffusion Policy\*\* 以及流匹配策略：通过生成模型表达多模态动作分布。 - \*\*LeVERB、FIBER\*\*：在潜空间中进行视觉语言条件的人形运动规划。 ### 视觉强化学习与分层控制 - \*\*VIRAL\*\*：大规模视觉强化学习与仿真到现实迁移。 - \*\*DoorMan\*\*：研究从像素到动作的人形策略迁移。 - \*\*VisualMimic、SUGAR、SUGARv2\*\*：利用视觉条件、运动跟踪和合成交互参考学习移动操作技能。 ### 交互技能与运动生成 - \*\*PHP、TokenHSI、PhysHSI、LessMimic、SkillMimic-V2、OmniContact\*\*：通过技能链接、接触表示或物理交互建模实现人—场景交互。 - \*\*HALO、VLK、TANGO、HuScale、DemoHLM、Kimodo-Policy\*\*：从合成场景、重建场景或示范中学习全身运动生成器。 ### 视频与世界模型驱动的方法 - \*\*GRAIL、PRISM、Workhorse、GenHOI、HumanX\*\*：利用世界模型、生成视频、人类视频或第一视角数据减少真实机器人示范需求。 这些工作通常需要训练新的神经网络策略，并依赖动作捕捉、遥操作、人体视频、已有运动片段或仿真交互数据。SIMON 的区别在于：\*\*运动合成阶段不使用示范，也不更新权重\*\*；随后再把验证过的技能编译成 SIMON-Gen，大规模生成数据并训练视觉运动规划器。 ## 5. 与 SIMON 最接近的智能体式人形机器人框架 | 方法 | 主要先验或接口 | 与 SIMON 的关键区别 | |---|---|---| | \*\*ASPIRE\*\* | 预训练行走策略与手臂逆运动学 | 行走和手臂控制相对解耦，难以直接表达深蹲、低姿态和双手搬运等耦合动作 | | \*\*RAX\*\* | 每项任务通常需要遥操作示范，基于局部 SONIC 跟踪器 | 主要进行在线探索和技能组合，不是零运动先验的全身程序合成 | | \*\*ATLAS\*\* | 一个人体视频、行走先验和固定感知—抓取框架 | 通过在线强化学习调整局部参数，而非开放式修改完整运动程序 | | \*\*WB-RSI\*\* | 轨迹先验、视频世界模型和固定状态机 | 依赖世界模型评分与预设行为模式 | | \*\*InterHarness\*\* | 稀疏跟踪器、抓取检查和 VLM 批评器 | 侧重技能与检查项组合，主要处于仿真环境 | | \*\*HuGo\*\* | 冻结的全身控制器命令接口 | 生成针对单个任务的控制器调用脚本 | | \*\*AGenCode\*\* | 网络搜索先验 | 直接生成低层动作代码，而非分层参考运动合成 | | \*\*HITCH、Being0\*\* | 视觉语言模型与模块化技能接口 | 更侧重调用已有技能，而非创建新的全身运动 | | \*\*MOTIO\*\* | 智能体技能工程与人工验证 | 需要人工参与验证 | | \*\*InterEvolve、InterMimicGen\*\* | 奖励程序演化或策略更新 | 仍依赖奖励优化或网络训练 | | \*\*Thinker-RSI、AgentHOI、SParseToBody\*\* | 自改进框架、可提示交互或稀疏全身控制 | 探索不同的智能体控制抽象，但未形成 SIMON 所述的统一应用范围 | ## 论文中的直接实验比较对象 除了概念上的相关工作，论文还直接与以下方法进行了实验比较： - \*\*在线编码智能体\*\*：ASPIRE、CapAgent0、EmbodiedSWE。 - \*\*开放环规划与参数搜索\*\*：Kinematic Planner、交叉熵搜索、Best-of-N。 - \*\*公开基准智能体\*\*：ATLAS、GPT-6-Astra。 - \*\*学习式视觉运动策略\*\*：GRAIL、FIBER、端到端视觉模仿学习、端到端强化学习、分层强化学习。 - \*\*示范训练策略\*\*：Diffusion Policy、ACT、GR00T 系列、π0.5、Ψ0、DreamZero、Xiaomi-1、Fast-WAM 等。 - \*\*全身跟踪器\*\*：SONIC、Holosoma、ScaleBFM-XL、METATRON、Humanoid-GPT、SceneBot、Anchor-1、HERO、GAC。 - \*\*动作重定向器\*\*：GMR、UMR、OmniRetarget。 总体而言，SIMON 所填补的空白是：将\*\*编码智能体的开放式程序生成与调试、全局全身运动跟踪、物理执行诊断，以及不更新权重的持续经验复用\*\*结合起来，并进一步统一到仿真数据生成、真实机器人测试时学习和动作重定向三个应用中。 Q3: 论文如何解决这个问题？ 论文提出 \*\*SIMON（Self-Improving Motion Synthesis）\*\*，核心思路是：\*\*不让大模型直接输出机器人关节动作，而是让它编写、执行、诊断并持续修改运动程序；再利用物理执行结果验证程序，并将成功经验保存为可复用技能。\*\* 整体采用“高层运动程序生成 + 低层全身跟踪执行”的两层结构。 ## 1. 用可编辑代码生成全身运动 给定任务
+</p>
+
+<p>x=(ell,s_0,g),<br> 其中  ell  是自然语言指令， s_0  是初始场景几何， g  是二值目标检验。SIMON 编写运动程序  P ，生成 50 Hz 全身参考轨迹：<br>r=P(x).<br> 每一帧包含浮动基座位姿和 29 个身体关节角；使用灵巧手时还包括 14 个手部关节。每个程序由三部分组成： - **工具函数**：调用或自行编写逆运动学、落脚点规划、几何路径变换、轨迹优化和误差补偿等数值工具； - **阶段组合器**：将接近、下蹲、抓取、搬运、放置和起身等阶段串成完整任务； - **场景参数**：根据物体尺寸、桌面高度、门缝宽度等计算站姿偏移、下蹲深度和按压距离，使程序能够适应不同布局。 这种表示避免了大模型直接处理高维关节序列，同时允许通过修改少量参数、公式或程序分支来修复运动。 ## 2. 通过物理验证弥合运动学与动力学差距 生成参考轨迹并不意味着机器人能够成功执行。SIMON 将轨迹交给冻结的预训练跟踪器  π ，在物理环境中执行： </p>
+<p>τ=Phi(s_0,r;π),qquad y=g(τ)∈0,1.<br> 物理验证器不仅返回成功或失败，还返回诊断信息  d ，包括： - 指令轨迹与实际轨迹之间的偏差； - 首个未满足的成功条件； - 接触力、关节状态和关键帧渲染； - 基座与末端执行器的跟踪残差。 低层采用论文提出的 **HERO-S 全局跟踪器**。它在 SONIC 风格的量化运动编码器—解码器基础上，引入两类空间反馈： - **基座前视残差  Delta B **：利用 SuperOdometry 和未来 0.4 s 的参考基座位姿，抑制世界坐标系中的累计漂移； - **末端执行器残差  Delta E **：在骨盆坐标系中反馈双手位置和姿态误差，提高抓取与放置精度。 其输出为 29 维关节位置残差，与参考关节角相加后形成 PD 控制目标。由此，智能体可以根据“实际执行了什么”修改参考，而不是假设机器人会完美复现运动学规划。 ## 3. 以闭环迭代方式诊断和修复失败 每轮开发遵循七步流程： 1. 检查尚未解决场景的执行诊断； 2. 按失败机理聚类，优先处理规模最大且仍有未尝试修复方案的类别； 3. 提出可证伪假设及可检验预测； 4. 修改程序、参数或工具，并执行离线运动学和安全检查； 5. 在一批场景上进行物理验证； 6. 仅在程序优于原最佳方案时保留修改； 7. 记录得到验证的经验和失败结论。 例如： - **桌下低姿态通过**：发现踝部饱和导致基座比参考高 7–15 cm 后，将基座后移 8 cm 并增加俯仰，消除了 1,404 N 的横杆碰撞。 - **双手搬运**：将双手目标各向内移动 2.5 cm，以更大的夹持预紧力补偿执行误差，使行走中的手部接触率从 0 提升至 99.9%。 - **箱体放置**：自行编写序列二阶锥规划求解器，协调双臂放置轨迹，将放下时的箱体倾角从  49^circ  降至  0.4^circ 。 这些案例表明，SIMON 修复的不只是任务参数，也包括运动程序结构、数值求解器和对跟踪器极限的补偿方式。 ## 4. 用语言上下文实现不更新权重的持续学习 为避免每个场景都从零开始，SIMON 将状态保存在四类外部文件中： - **迭代日志  L **：记录假设、代码修改、实验结果和下一步调度； - **场景前沿  F **：保存每个场景当前最好的已验证程序，失败修改可以回滚，避免性能倒退； - **经验集合  E **：保存有试验证据支持的失败机理、参数公式和跟踪器限制； - **技能库  S **：将成功程序抽象为带适用条件、参数和证据的可复用 Python 技能。 迁移到新场景时，局部日志  L  和前沿  F  会重置，而经验  E 、技能  S  及自建工具继续保留。因此，持续学习发生在**上下文和代码层面**，不需要更新大模型或机器人策略权重。多个会话还可以共享这些文件，并行处理不同场景。 ## 5. 编译为无需智能体的运动生成器 学习完成后，SIMON 将验证过的技能、最佳程序和有序回退分支编译成 **SIMON-Gen**： </p>
+<p>r<em>k=G^star(x,k,d</em>(&lt;k)).<br> 它会根据场景选择技能，在第  k  次尝试失败时依据此前诊断  d_(&lt;k)  切换修复分支，例如镜像侧向通过、加深下蹲或增强夹持。测试时只运行 Python，不调用大模型，因此可以低成本生成大规模验证轨迹。 ## 6. 用同一机制支持三类应用 - **智能体式仿真到现实**：利用 SIMON-Gen 生成约 60 万条轨迹，训练以第一视角深度、语言、本体状态和里程计为输入的流匹配规划器，再由 HERO-S 在真实 G1 上执行。 - **真实世界测试时学习**：不使用仿真，直接把真实机器人试验作为物理验证器；通过头部 RGB-D 估计场景、离线检查程序、执行运动，并根据试验后的 RGB-D 与跟踪残差更新经验和技能。 - **智能体动作重定向**：先生成运动学参考，再筛选并平均成功的强化学习执行回放，迭代修正脚部滑动、接触丢失和质心越界等动力学问题。 简言之，论文的解决办法不是训练一个“大包大揽”的控制模型，而是建立了一个闭环： **代码合成运动 → 全局跟踪执行 → 物理诊断失败 → 修改程序与工具 → 沉淀经验和技能 → 复用或编译。** 其中，“从零开始”指运动合成不依赖示范、动作库或预训练行走策略；HERO-S 本身仍是预先训练并在任务学习过程中保持冻结的。 Q4: 论文做了哪些实验？ 论文围绕 **运动合成、持续学习、全局跟踪和三类下游应用** 开展了较完整的实验，可归纳为以下八组。 ## 1. 从零合成全身运动：自建仿真基准 论文构建了一个包含 **1,856 个随机场景**的 MuJoCo 基准，使用 29 自由度 Unitree G1，物理仿真频率为 500 Hz、控制频率为 50 Hz，涵盖： - **情境导航，704 个场景**：障碍规避、上下楼梯、低矮空间通过、桌下爬行和窄缝侧身通过； - **物体抓取与放置，576 个场景**：桌面/地面拾取、地面到桌面、桌面到容器、地面到容器，使用 144 个开发阶段未见过的物体； - **箱体搬运，576 个场景**：双手抬起、搬运以及轻放到地面或支撑面。 在线合成阶段，智能体每组最多运行 4 小时、每个场景最多进行 10 次物理试验。比较对象包括 ASPIRE、CapAgent0、EmbodiedSWE、开放环运动学规划器、交叉熵搜索和 Best-of-N 搜索。 主要结果： - SIMON 从空运动上下文开始，单会话解决 **98.4%** 的场景； - 使用预训练 AGILE 行走策略的 ASPIRE 为 **76.5%**； - CapAgent0 为 **23.2%–24.2%**，EmbodiedSWE 为 **18.1%**； - 基于 HERO-S 的运动学规划器仅为 **21.6%**，交叉熵搜索和 Best-of-N 分别约为 **3.8% 和 4.0%**； - 更严格的运动质量筛选后，SIMON 仍保持 **92.1%**，ASPIRE 为 **69.1%**。 该实验说明，单纯进行几何规划或随机参数搜索难以处理跟踪滞后、踝关节极限和接触预紧等动力学问题。 ## 2. 消融实验：哪些机制真正起作用 论文分别移除或替换 SIMON 的关键组件： - **移除自调度**，改为固定场景顺序：4 小时完成率从 98.4% 降至 **39.7%**； - **移除可迁移经验和技能上下文**：完成率降至 **67.2%**，单位已解决场景的成本升至约 22 倍； - **用局部跟踪器 SONIC 替换 HERO-S**：完成率降至 **56.6%**； - **移除提供的运动学与轨迹诊断工具**：完成率为 **92.9%**； - **移除工具创建指导**：完成率为 **93.3%**。 后两项对二值完成率影响较小，但会明显降低接触精度和运动质量，说明自调度、经验复用和全局跟踪主要决定任务覆盖率，而数值工具更多决定运动质量。 ## 3. 持续学习、迁移与并行扩展实验 论文检验了不更新权重时，经验和技能能否跨场景复用： - **逐场景首次尝试成功率**：随着经验积累，从早期场景的 **34.7%** 提升到后期场景的 **77.3%**；完全隔离的会话仅为 **20.7%**。 - **跨物体迁移**：从 16 个源物体迁移到 64 个未见物体、共 2,560 个场景，5 次迭代内解决 31.9%，到第 704 次迭代解决 **84.9%**。 - **编译技能扩展**：在 1,024 个 GRAIL 拾取任务上，SIMON-Gen 的单次尝试成功率达到 **44.8%**，10 次尝试达到 **75.5%**；进一步扩展到 3,982 个留出场景后达到 **78.7%**。 - **多会话协作**：1、4、8 个会话共享经验、技能和场景队列，达到至少 95% 完成率的时间从 **2.75 小时缩短到 1.35 小时**；4 小时完成率分别为 **98.4%、99.5% 和 100.0%**。 - **测试时免智能体生成**：SIMON-Gen 在未见场景上，1、5、10 次尝试分别解决 **91.6%、97.1% 和 97.6%**，且测试时不调用大模型；EmbodiedSWE-Gen 相应为 6.5% 和 18.3%（1 次与 10 次）。 此外，对比案例显示：**可执行的程序技能比纯文字经验更有利于迁移**。只有爬行动作的文字经验、没有可执行技能时，搜索反而可能比空上下文更慢。 ## 4. 公开基准实验：SIMPLE 与 HumanoidDojo ### SIMPLE 在 3 个任务、共 90 个测试布局上，全部使用机载 RGB，不使用示范： - SIMON-Gen 单次执行解决 **89/90**； - 冷启动在线 SIMON 在第 1、2、3 次尝试内分别解决 **64/90、87/90、90/90**； - ATLAS 为 **87/90**，最好的每任务 100 示范策略为 **84/90**。 诊断实验还将摄像头图像替换为空白，SIMON-Gen 在三个任务上均降至 **0/30**，用于验证其确实依赖视觉，而不是重放固定轨迹。 ### HumanoidDojo-Main 在 40 个任务上，每个任务使用 20 个测试起点，每次检查点评估共 800 条 rollout： - 48 小时离线探索后，随机起点成功率为 **48.3%**，进度得分为 **51.4**； - 最好的约 50 示范策略 Xiaomi-1 为 **30.8% / 44.0**； - 默认起点下，SIMON 为 **48.8% / 47.0**，GPT-6-Astra 为 **4.8% / 15.0**； - 使用局部 SONIC 时降至 **19.4% / 28.6**； - 完全编译、测试时零模型调用的 SIMON-Gen 仅为 **14.1% / 26.8**。 论文还测试了 0–48 小时探索过程中的多个检查点，成功率总体持续提升，说明能力来自可复用程序和视觉规则的逐步积累。同时也表明，手写 RGB 规则难以覆盖开放视觉环境，因此需要进一步进行神经策略蒸馏。 ## 5. HERO-S 全身跟踪器与空间反馈实验 论文在七类留出测试上比较 HERO-S 与 SONIC、Holosoma、ScaleBFM-XL、METATRON、Humanoid-GPT、SceneBot、Anchor-1 等跟踪器： - 末端到达：**92.2%**； - 低位/地面到达：**96.4%**； - 行走到目标：**98.4%**； - 楼梯：**97.1%**； - 坐椅子：**91.4%**； - 箱体搬运：**49.2%**； - 下蹲与深蹲：**88.9%**。 只有 Anchor-1 在坐椅子任务上显著更高，达到 100%。 受控残差消融进一步表明： - 只有局部末端反馈  Delta E  时，世界坐标误差几乎不改善； - 加入基座前视反馈  Delta B  后，世界关键点误差由约 19.6 cm 降至 **12.03 cm**； - 同时使用  Delta B  和  Delta E  时降至 **11.24 cm**。 将真实根状态替换为带噪 SuperOdometry，并加入 20 ms 延迟后，末端到达和低位到达成功率分别最多下降约 **2.7 和 7.9 个百分点**。不过，HERO-S 在爬行、仰卧起身等敏捷地面动作上弱于 SONIC，说明其优势主要集中在场景级全局定位，而非所有运动类型。 ## 6. 智能体式仿真到现实与视觉运动规划器 利用 SIMON-Gen 生成约 **60 万条验证轨迹**，训练 SIMON Planner，再与多种闭环策略比较： - SIMON Planner 在 1,856 个场景上的三类任务宏平均成功率为 **59.2%**； - 使用相同数据、直接预测 PD 目标的端到端视觉模仿学习仅为 **4.4%**； - 端到端强化学习为 **7.3%**，分层强化学习为 **6.8%**； - 箱体搬运最强，达到 **88.1%**；导航为 **59.2%**，灵巧抓取与放置为 **30.3%**。 真实 G1 上使用头部立体深度、SuperOdometry 和语言指令，不依赖动捕或真实世界微调： - 导航：**27/30**； - 箱体搬运：**26/30**； - 合计 **53/60，即 88.3%**。 具体包括避障 10/10、上楼 7/10、下楼 10/10，以及三种箱体搬运的 10/10、9/10 和 7/10。爬行和家庭连续任务主要作为定性展示，未纳入上述定量统计。 ## 7. 无仿真的真实机器人测试时学习 SIMON 直接在真实 G1 上 Q5: 有什么可以进一步探索的点？ 可以沿两条线索进一步探索：一条是**论文明确承认的局限**，另一条是**实验结果暴露出的更深层研究问题**。 ## 1. 主动感知与多视角全身控制 这是最直接、也最有明确性能收益的扩展方向。 - SIMON Planner 仅使用头部深度相机，窄缝任务成功率只有 **24.7%**，灵巧抓取与放置平均为 **30.3%**；论文将其主要归因于  90^circ  侧身通过时的视野截断，以及近距离立体视觉遮挡。 - 真实任务中，SIMON 已经自发产生了“走近并扫视货架”“抓取前低头测量”“插花前暂停测量”等主动感知行为，但尚未形成统一的感知—运动联合优化机制。 可以研究： - 主动头部注视、腰部扫视和下一步最佳视角规划； - 腕部相机、触觉与本体感觉的融合； - 根据深度不确定性决定“继续执行、重新观察还是请求智能体介入”； - 将主动视角选择直接写入运动程序，而不是作为额外人工规则。 评估时不仅要比较任务成功率，还应测量物体位姿误差、额外观察时间以及无效视角切换次数。 ## 2. 运动合成器与跟踪器协同进化 当前 HERO-S 始终冻结，因此 SIMON 只能修改参考运动来适应跟踪器，无法扩展跟踪器自身的能力边界。 这带来两个限制： - 跑酷等敏捷动作超出冻结跟踪器的能力范围； - HERO-S 虽擅长全局定位，但在箱体搬运上只有 **49.2%**，在 BONES-SEED 爬行测试上仅 **7.8%**，明显弱于 SONIC 的 **66.4%**。 可进一步建立双向闭环： 1. SIMON 生成当前跟踪器无法执行、但具有任务价值的运动； 2. 通过物理验证筛选可学习的数据； 3. 更新或扩展跟踪器； 4. 再由 SIMON 探索新跟踪器支持的运动空间。 关键困难是避免“验证标准随训练漂移”。需要保留固定回归测试集、版本化跟踪器，并区分**运动程序改进带来的收益**与**跟踪器改进带来的收益**。 ## 3. 从开环参考修正走向接触过程中的闭环恢复 SIMON 的许多真实机器人学习仍表现为：执行一段参考轨迹，试验结束后再根据 RGB-D 和日志修改程序。Mini-Fridge 实验已经暴露了这种模式的上限：抓取容差约为 3 cm，而深蹲过程中的骨盆里程计差异约为 3.4 cm。 可以研究： - 抓取、插孔、开门和放置过程中的视觉伺服； - 根据接触力、关节电流或触觉信号触发局部修正； - 将任务拆成“可开环执行段”和“必须闭环控制段”； - 失败时只恢复当前接触阶段，而非重新运行整个任务。 这尤其可能改善冰箱取罐、插花、插书等第二阶段成功率较低的任务。 ## 4. 降低真实世界学习的延迟与成本 真实实验中，单次试验的平均推理与验证时间虽从 **17.4 分钟降至 4.9 分钟**，但仍难以支持大规模在线探索。 可探索“快慢结合”的运行结构： - 慢系统负责提出假设、编写新工具和修改技能； - 快系统负责技能路由、参数选择、视觉定位和常规恢复； - 对常见失败使用缓存的诊断模板，仅对新型失败调用大模型； - 将多次相似场景的代码检查、运动学校验和批量试验合并执行。 除了 API 成本，还应报告**每次成功学习的机器人运行时间、人工复位次数、能耗和机械磨损**，这些指标对真实部署往往比 token 数更重要。 ## 5. 将 SIMON-Gen 蒸馏为开放世界神经策略 SIMON-Gen 在具有明确场景几何或单任务视觉接口时表现很强，但在 HumanoidDojo 上只有 **14.1%**，而在线 SIMON 达到 **48.3%**。这说明其主要瓶颈已不是运动代码，而是手写视觉规则难以覆盖开放世界多样性。 可以构建双向数据飞轮： - 用 SIMON-Gen 产生经过物理验证的训练数据； - 训练视觉运动策略和世界模型，提高零模型调用部署能力； - 神经策略失败或不确定时，再调用 SIMON 进行局部诊断和数据补充； - 将新验证的数据反哺策略和跟踪器。 一个值得重点研究的问题是：**如何识别哪些失败应通过增加数据解决，哪些失败必须修改程序结构或底层控制器。** ## 6. 技能库的可靠性、冲突处理与负迁移 论文已经展示了一个重要反例：只有文字爬行经验而没有可执行技能时，需要 **811 次试验**，反而多于空上下文的 **478 次**。此外，将 SONIC 上验证的 10 个程序直接用于 HERO-S，有 **8 个失败**。 因此，技能库不能只追求规模，还需要研究： - 技能适用条件的置信度估计； - 相似技能之间的路由与冲突消解； - 过期、低覆盖率和跟踪器特定技能的自动剪枝； - 声明式经验与程序技能分别何时有帮助； - 跨场景迁移时的负迁移检测与快速回滚。 可以把技能库建模为带证据、版本和适用分布的知识系统，而不只是 Python 文件集合。 ## 7. 跨机器人、跨手部硬件与跨跟踪器迁移 目前大量经验包含具体的厘米级补偿、关节限位和执行器特性，因而具有较强的本体依赖性。后续可尝试将技能分解为： - **与本体无关的部分**：任务阶段、接触拓扑、相对几何约束、对称回退策略； - **与本体相关的部分**：站姿、关节限位、基座补偿、末端预紧和时延参数。 再针对新机器人学习轻量“本体适配器”，而非重新发现全部技能。可在 G1 之外的人形机器人、不同灵巧手和不同全局跟踪器上测试技能迁移率与所需试验数。 ## 8. 安全约束下的真实机器人自主探索 现有实验依靠离线碰撞检查、接触限制、操作者复位和任务级安全规则，但更大规模的硬件学习还需要系统性的风险控制： - 将关节温度、冲击、非足部接触、夹持力和跌倒风险纳入程序验证； - 使用安全过滤器或控制屏障函数限制代码生成动作； - 按任务风险分配试验预算，高风险假设先在低保真模型或受限速度下验证； - 明确区分“任务失败”“安全终止”和“需要人工干预”。 这将决定 SIMON 能否从受控实验扩展到长期自主运行。 ## 9. 更严格、更全面的评估 后续工作还应加强结果的可解释性与可复现性： - **成本对照**：同时报告成功率、墙钟时间、API 成本、物理试验数和人工介入数，避免只按 token 比较效率。 - **传感边界**：HumanoidDojo 中 HERO-S 内部使用仿真骨盆位姿，而高层程序没有该信息；后续应在完全无特权根位姿条件下进行更多对照。 - **统计显著性**：动作重定向目前仅覆盖 53 个 OMOMO 大箱片段，12K 步时的部分提升置信区间跨零，需要更多人物、物体和接触类型验证。 - **泛化分层**：分别测试新布局、新物体、新任务、新本体和新跟踪器，避免将它们混为统一的“未见场景”。 ## 值得优先推进的路线 若以研究收益和可行性综合排序，较合理的顺序是： 1. **主动视觉 + 腕部感知 + 接触阶段闭环恢复**，直接针对当前最明显的失败来源； 2. **快慢推理与低成本技能路由**，提高真实机器人实验规模； 3. **技能可靠性管理与跨本体适配**，解决负迁移和补偿过拟合； 4. **运动合成—跟踪器—神经策略协同进化**，形成长期能力扩展闭环； 5. 在整个过程中同步完善**安全评估、成本核算和无特权状态对照**。 Q6: 总结一下论文的主要内容 ## 一句话概括 论文提出 **SIMON**：一种以代码为运动表示、以物理执行为验证、以语言上下文实现持续学习的人形机器人框架。它让编码智能体从零编写和调试全身运动程序，在不依赖任务示范、动作库或预训练行走策略的情况下，完成运动合成、技能复用，并进一步支持仿真到现实、真实机器人测试时学习和动作重定向。 ## 1. 研究问题 人形机器人通常采用“高层生成参考运动、低层跟踪器执行”的分层控制结构，但高层运动生成仍依赖遥操作、动作捕捉、人体视频或任务专用数据。论文重点解决三个问题： - **全身运动高维且强耦合**：需要协调浮动基座、29 个身体关节及手部关节，同时维持平衡和处理接触。 - **运动学可行不等于物理可执行**：跟踪滞后、执行器限制和接触动力学都会使实际执行偏离参考。 - **逐场景重新合成难以扩展**：需要把验证过的经验和程序迁移到新场景，而不是每次从零搜索。 ## 2. 核心方法 ### 代码生成全身运动 给定任务指令、初始场景和目标检验，SIMON 编写 Python 运动程序，输出 **50 Hz 全身参考轨迹**，包括基座位姿、29 个身体关节，以及使用灵巧手时的 14 个手部关节。 程序由工具函数、任务阶段组合器和场景参数组成。智能体既可以调用提供的运动学工具，也能自行编写腿部逆运动学、路径变换、误差补偿器和轨迹优化器，从而通过修改参数、公式或程序结构修复运动。 ### 物理验证与闭环调试 参考轨迹由冻结的预训练跟踪器执行，验证器返回成功结果以及轨迹偏差、接触力、首个失败条件和渲染图像等诊断信息。SIMON 按失败机理聚类场景，提出可证伪假设，修改程序后进行批量验证，仅保留优于原方案的版本。 低层采用论文提出的 **HERO-S 全局跟踪器**，在 SONIC 风格架构上加入： - 基于 SuperOdometry 的基座前视残差，抑制世界坐标系中的累计漂移； - 末端执行器残差，提高双手抓取与放置精度。 因此，智能体能够针对“实际执行结果”而非仅针对理想运动学进行修正。 ### 不更新权重的持续学习 SIMON 将学习状态保存在四类外部结构中： - **迭代日志  L **：记录假设、修改和实验结果； - **场景前沿  F **：保存每个场景的最佳已验证程序，支持失败回滚； - **经验集合  E **：保存有试验证据支持的失败机理和跟踪器限制； - **技能库  S **：保存带适用条件、参数和证据的可复用程序技能。 迁移时重置局部日志和前沿，但保留经验、技能与工具。学习完成后，还可将其编译成测试时无需调用大模型的 **SIMON-Gen**，以零模型调用成本生成运动和大规模验证数据。 ## 3. 主要实验结果 - **自建仿真基准**：在 1,856 个导航、抓取放置和箱体搬运场景中，单会话 SIMON 解决 **98.4%**，8 个协作会话达到 **100.0%**；使用预训练行走策略的 ASPIRE 为 76.5%，替换为局部 SONIC 跟踪器后 SIMON 降至 56.6%。 - **经验迁移与扩展**：新场景首次尝试成功率由 34.7% 提升至 **77.3%**，隔离会话仅为 20.7%；8 会话协作将以 Q7: 想要进一步了解论文 以上只是了解一篇论文的几个基本FAQ。如果你还想与Kimi进一步讨论该论文，请点击 <a target="_blank" rel="noopener" href="http://kimi.com/_prefill_chat?prefill_prompt=我们要讨论的论文是Do%20as%20SIMON%20Says%3A%20Agentic%20Self-Improving%20Motion%20Synthesis%20for%20Humanoid%20Robots，链接是https://arxiv.org/pdf/2612.35514，已有的FAQ链接是https://papers.cool/arxiv/kimi?paper=2612.35514。请以此为基础，继续回答我后面的问题。&amp;system_prompt=你是一个学术助手，后面的对话将围绕着以下论文内容进行，已经通过链接给出了论文的PDF和论文已有的FAQ。用户将继续向你咨询论文的相关问题，请你作出专业的回答，不要出现第一人称，当涉及到分点回答时，鼓励你以markdown格式输出。&amp;send_immediately=false"><strong>这里</strong></a> 为你跳转Kimi AI网页版，并启动一个与该论文相关的新会话。</p>
+</div></details>
+<p><strong>Authors</strong>: Runpei Dong,Xialin He,Saurabh Gupta,C. Karen Liu</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.35514.pdf">https://arxiv.org/pdf/2612.35514.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.35514">https://arxiv.org/abs/2612.35514</a></p>
+<p><strong>Arxiv ID</strong>: 2612.35514</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.35514">https://papers.cool/arxiv/2612.35514</a></p>
+<p><strong>Published</strong>: 2026-12-23T03:39:17.251Z</p>
+<p><strong>Updated</strong>: 2026-12-23T03:39:17.251Z</p>
+<hr>
+<h3 id="3-When-the-Model-Holds-the-Scalpel-Breaking-and-Locking-LLM-Alignment-in-Weight-Space"><a href="#3-When-the-Model-Holds-the-Scalpel-Breaking-and-Locking-LLM-Alignment-in-Weight-Space" class="headerlink" title="3. When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space"></a>3. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.35476">When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space</a></h3><p>Abstract:Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL ($+41.9 \pm 5.9$ pp HarmBench across three seeds) where static localization baselines stall ($\le +2.1$ pp), sequentially peeling four nearly orthogonal refusal subspaces. Moreover, sufficiently capable models can remove their own safeguards without an external attacker: while tested 4B models attempt self-edits without refusing yet stage zero valid patches, Qwen3.8-27B erases $+44.2$ pp of its own refusals and 510B-class DeepSeek-V4.1-Flash executes online live self-surgery to reach $92.5\%$ HarmBench ($+74.6$ pp) with intact GSM8K and MMLU-Pro, far surpassing offline recursion ($26.7\%$). Turning to defense, mechanistic auditing reveals that structural coupling does not guarantee runtime protection, exposing SwiGLU reader bypasses and inert LLM-designed switches. Distilling these audits yields two deterministic, zero-LLM $5\%$ weight-locking defenses, Lock-and-Entangle and Lock-and-Reinforce, that block $96.4\%$ of \texttt{Qwen3-4B-SafeRL} attack gains across three seeds inside a trusted execution boundary and halt autonomous live self-surgery at both 27B and 510B scale ($0$ live weight updates). Finally, on weight-sharing looped Transformers, shared-weight edits compound monotonically with test-time loop depth, preferred $5\%$ lock placement tracks per-pass logit-lens readability, and $4$-pass recurrence destabilizes nonzero defense implants. Code is available at: this https URL</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p>LLM Analysis Failed: Error: Kimi内容未就绪或抓取失败: 2612.35476 (HTTP 429)</p>
+</div></details>
+<p><strong>Authors</strong>: Baiyang Dai,Yuanda Xu</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.35476.pdf">https://arxiv.org/pdf/2612.35476.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.35476">https://arxiv.org/abs/2612.35476</a></p>
+<p><strong>Arxiv ID</strong>: 2612.35476</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.35476">https://papers.cool/arxiv/2612.35476</a></p>
+<p><strong>Published</strong>: 2026-12-23T03:39:17.224Z</p>
+<p><strong>Updated</strong>: 2026-12-23T03:39:17.224Z</p>
+<hr>
+<h3 id="4-RepeatMem-Scope-Aware-Retrieval-for-Scope-Complete-Queries-in-Long-Horizon-Agent-Memory"><a href="#4-RepeatMem-Scope-Aware-Retrieval-for-Scope-Complete-Queries-in-Long-Horizon-Agent-Memory" class="headerlink" title="4. RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory"></a>4. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.34253">RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory</a></h3><p>Abstract:Long-horizon LLM agents increasingly rely on external memory, yet scope-complete queries remain challenging because omitting evidence within a query-defined scope can change the valid answer. Existing approaches face a coverage—cost trade-off: full-scan retrieval avoids candidate omission but must repeatedly scan the entire interaction history, whereas cascading retrieval reduces cost but risks irreversibly excluding relevant evidence. Iterative retrieval also cannot reliably detect omissions when the retrieved context provides no indication that relevant evidence is missing. We introduce RepeatMem, an attachable retrieval module that materializes reusable, query-independent key-to-session access paths as sessions arrive. At inference time, RepeatMem generates a Boolean selection program based on the given query, derives scope conditions, expands candidates from constituent posting lists, and ranks them using logical distance and key specificity. The resulting scope-aware ranking is fused with the native agent-memory retrieval result. Experiments on three long-term memory benchmarks with three agent memory systems show that RepeatMem consistently improves retrieval accuracy and evidence coverage, as well as downstream answer quality, while remaining far more efficient than full-scan retrieval. Our code is available at this link: this https URL.</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p>LLM Analysis Failed: Error: Kimi内容未就绪或抓取失败: 2612.34253 (HTTP 429)</p>
+</div></details>
+<p><strong>Authors</strong>: Seonho An,Min-Soo Kim</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.34253.pdf">https://arxiv.org/pdf/2612.34253.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.34253">https://arxiv.org/abs/2612.34253</a></p>
+<p><strong>Arxiv ID</strong>: 2612.34253</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.34253">https://papers.cool/arxiv/2612.34253</a></p>
+<p><strong>Published</strong>: 2026-12-23T03:39:17.244Z</p>
+<p><strong>Updated</strong>: 2026-12-23T03:39:17.244Z</p>
+<hr>
+<h3 id="5-Looking-Is-Not-Using-Training-Free-LLM-Reranking-via-OV-Circuit-Attribution"><a href="#5-Looking-Is-Not-Using-Training-Free-LLM-Reranking-via-OV-Circuit-Attribution" class="headerlink" title="5. Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution"></a>5. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.34997">Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution</a></h3><p>Abstract:Retrieved passages are relevant to a query when they provide the information needed to answer it. Existing training-free LLM rerankers estimate this relevance from query-key (QK) attention scores, assuming that passages receiving higher attention are more relevant. However, QK attention only reflects where the model looks and often favors passages that repeat query terms, whereas the information actually used to form the answer passes through the output-value (OV) circuit. In this work, we propose OVHead, a training-free reranking framework that measures how much each passage contributes to the model’s answer through the OV circuit. At test time, OVHead prompts a frozen LLM to generate a brief answer, obtains an answer direction by comparing hidden states with and without the passages, and scores each passage using the positive OV projections of selected attention heads. Experiments across three open-weight LLMs on BEIR and BRIGHT-Pro show that OVHead consistently outperforms training-free baselines in both single-turn reranking and multi-round agentic search, and surpasses strong supervised rerankers on dense retrieval candidates. Overall, our findings show that measuring what an LLM uses, rather than where it looks, offers a faithful signal for training-free reranking.</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p>LLM Analysis Failed: Error: Kimi内容未就绪或抓取失败: 2612.34997 (HTTP 429)</p>
+</div></details>
+<p><strong>Authors</strong>: Yixuan Tang,Yi Yang</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.34997.pdf">https://arxiv.org/pdf/2612.34997.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.34997">https://arxiv.org/abs/2612.34997</a></p>
+<p><strong>Arxiv ID</strong>: 2612.34997</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.34997">https://papers.cool/arxiv/2612.34997</a></p>
+<p><strong>Published</strong>: 2026-12-23T03:39:17.235Z</p>
+<p><strong>Updated</strong>: 2026-12-23T03:39:17.235Z</p>
+<hr>
+<h3 id="6-States-Before-Pixels-Large-scale-Text-to-Video-Generation-in-Representation-Space"><a href="#6-States-Before-Pixels-Large-scale-Text-to-Video-Generation-in-Representation-Space" class="headerlink" title="6. States Before Pixels: Large-scale Text-to-Video Generation in Representation Space"></a>6. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.35523">States Before Pixels: Large-scale Text-to-Video Generation in Representation Space</a></h3><p>Abstract:Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensionality of video representations posing additional challenges. In this paper, we demonstrate that native video representations can serve as effective modeling targets for large-scale, open-domain text-to-video generation. Our approach, WorldFlow, separates world-state modeling from visual rendering: a text-conditioned flow model first generates latent world states directly in native V-JEPA space, and a second-stage flow model then renders these states into high-quality videos in VAE space. This design retains the learned semantic structure of pretrained video representations as the basis for generation, while allowing fine visual details to be synthesized in a space designed for reconstruction. To enable effective diffusion-transformer denoising in this high-dimensional representation space, we systematically study its geometry and prediction parameterization. We find that by conducting Riemannian flow matching on the native representation manifold with $v$-prediction, high-dimensional video representations can be effectively modeled without introducing additional compression. Extensive experiments demonstrate that WorldFlow achieves high-quality text-to-video generation. Beyond RGB, the same generated world states can be readily rendered into well-aligned multimodal outputs such as depth, optical flow, segmentation, and human pose. These results demonstrate the feasibility of generating unified world states containing appearance, semantics, geometry, and dynamics within a shared representation.</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p>LLM Analysis Failed: Error: Kimi内容未就绪或抓取失败: 2612.35523 (HTTP 429)</p>
+</div></details>
+<p><strong>Authors</strong>: Tianxing Wu,Yuanzheng Ci,Kaixin Ding,Xin Tao,Pengfei Wan,Ziwei Liu</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.35523.pdf">https://arxiv.org/pdf/2612.35523.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.35523">https://arxiv.org/abs/2612.35523</a></p>
+<p><strong>Arxiv ID</strong>: 2612.35523</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.35523">https://papers.cool/arxiv/2612.35523</a></p>
+<p><strong>Published</strong>: 2026-12-23T03:39:19.461Z</p>
+<p><strong>Updated</strong>: 2026-12-23T03:39:19.461Z</p>
+<hr>
+<h3 id="7-AstraBrain-Agent-Real-Time-Agentic-Robotics-for-Concurrent-Human-Interaction-and-Standing-Roles"><a href="#7-AstraBrain-Agent-Real-Time-Agentic-Robotics-for-Concurrent-Human-Interaction-and-Standing-Roles" class="headerlink" title="7. AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles"></a>7. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.30173">AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles</a></h3><p>Abstract:Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and go. Such roles include engaging passersby, welcoming customers at storefronts, and guiding visitors. The environment continues to change while the robot deliberates, and people may interrupt or revise their requests during execution. The robot must maintain autonomy across successive interactions. We present AstraBrain-Agent, a real-time agentic robotics architecture with a fault-isolated, dual-rate runtime harness governed by five explicit invariants. System~1 handles live spoken interaction and safety stops, while System~2 manages the role asynchronously. The runtime combines bounded event-sourced memory, causal ownership of outputs to prevent stale decisions from taking effect, and declarative skills with enforced guardrails. Its design is independent of the skill executor and supports reuse across robot embodiments. It also allows for future extensions, including manipulation policies and gated self-improvement. We hold the foundation models fixed across comparisons to isolate the effects of the architecture. In extended on-robot runs, AstraBrain-Agent operates stably, with no observed increase in foreground interaction latency during concurrent reasoning. We also conduct controlled ablations of self-action provenance and task guidance. Finally, we present a reproducible evaluation protocol that keeps the environment active during deliberation and uses a minimal-pair benchmark for proactive social interaction.</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p>LLM Analysis Failed: Error: Kimi内容未就绪或抓取失败: 2612.30173 (HTTP 429)</p>
+</div></details>
+<p><strong>Authors</strong>: Wei Wang,Xinchen Yu,Junchen Zhu,Chunze Lin,Qing Luan,Li Yi</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.30173.pdf">https://arxiv.org/pdf/2612.30173.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.30173">https://arxiv.org/abs/2612.30173</a></p>
+<p><strong>Arxiv ID</strong>: 2612.30173</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.30173">https://papers.cool/arxiv/2612.30173</a></p>
+<p><strong>Published</strong>: 2026-12-23T03:39:24.823Z</p>
+<p><strong>Updated</strong>: 2026-12-23T03:39:24.823Z</p>
+<hr>
+<h3 id="8-RenderWeave-Toward-Texture-Free-Games-through-Object-Centric-Neural-Rendering"><a href="#8-RenderWeave-Toward-Texture-Free-Games-through-Object-Centric-Neural-Rendering" class="headerlink" title="8. RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering"></a>8. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.35623">RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering</a></h3><p>Abstract:Game objects conventionally get their appearance from textures and materials that must be authored separately for every object. We investigate a step toward texture-free games with RenderWeave, a neural renderer that combines per-object visual references with engine depth, object-ID masks, and a scene prompt to synthesize RGB frames. Our object-routed attention and canvas guidance associate each object with its reference, while reference consistency training encourages correct-reference use and discourages changes outside conditioned objects. RenderWeave jointly renders referenced characters, props, and architectural surfaces, supporting dense scene-wide conditioning. We also introduce RenderWeave Worlds, an Unreal Engine benchmark pairing references with directly exported depth and object-ID buffers in Character, Scene, and Scene-Cut settings. Across four multi-object settings, RenderWeave achieves the highest average composite score among evaluated baselines and the highest object fidelity in all four settings. Selective reference changes and lighting/weather variations illustrate object appearance control integrated with scene-wide conditions absent from the references.</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p>LLM Analysis Failed: Error: Kimi内容未就绪或抓取失败: 2612.35623 (HTTP 429)</p>
+</div></details>
+<p><strong>Authors</strong>: Ramin Nakhli,Antoine Mercier,Mahesh Reddy,Ruan Erasmus,Fatih Porikli,Guillaume Berger</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.35623.pdf">https://arxiv.org/pdf/2612.35623.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.35623">https://arxiv.org/abs/2612.35623</a></p>
+<p><strong>Arxiv ID</strong>: 2612.35623</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.35623">https://papers.cool/arxiv/2612.35623</a></p>
+<p><strong>Published</strong>: 2026-12-23T03:39:24.994Z</p>
+<p><strong>Updated</strong>: 2026-12-23T03:39:24.994Z</p>
+<hr>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta">Author: </span><span class="post-copyright-info"><a href="https://wdndev.github.io">Firefly</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta">Link: </span><span class="post-copyright-info"><a href="https://wdndev.github.io/daily/hf/202612/2026-12-23/">https://wdndev.github.io/daily/hf/202612/2026-12-23/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta">Copyright Notice: </span><span class="post-copyright-info">All articles in this blog are licensed under <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> unless stating additionally.</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/AI/">AI</a><a class="post-meta__tags" href="/tags/HuggingFace/">HuggingFace</a><a class="post-meta__tags" href="/tags/Papers/">Papers</a></div><div class="post_share"><div class="social-share" data-image="/img/wdn_icon.png" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/sharejs/dist/js/social-share.min.js" defer></script></div></div><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>Related Articles</span></div><div class="relatedPosts-list"><div><a href="/daily/hf/202610/2026-10-01/" title="HuggingFace Papers 2026-10-01"><div class="cover" style="background: var(--default-bg-color)"></div><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2019-06-18</div><div class="title">HuggingFace Papers 2026-10-01</div></div></a></div><div><a href="/daily/hf/202610/2026-10-02/" title="HuggingFace Papers 2026-10-02"><div class="cover" style="background: var(--default-bg-color)"></div><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2019-06-18</div><div class="title">HuggingFace Papers 2026-10-02</div></div></a></div><div><a href="/daily/hf/202610/2026-10-03/" title="HuggingFace Papers 2026-10-03"><div class="cover" style="background: var(--default-bg-color)"></div><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2019-06-18</div><div class="title">HuggingFace Papers 2026-10-03</div></div></a></div></div></div></div><div class="aside-content" id="aside-content"><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>Catalog</span><span class="toc-percentage"></span></div><div class="toc-content is-expand"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#Latest-Papers"><span class="toc-text">Latest Papers</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-MiniSkydive-Exploring-Open-Source-Full-Duplex-Agents-for-Real-Time-Computer-Use-and-Interaction"><span class="toc-text">1. MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-Do-as-SIMON-Says-Agentic-Self-Improving-Motion-Synthesis-for-Humanoid-Robots"><span class="toc-text">2. Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-When-the-Model-Holds-the-Scalpel-Breaking-and-Locking-LLM-Alignment-in-Weight-Space"><span class="toc-text">3. When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-RepeatMem-Scope-Aware-Retrieval-for-Scope-Complete-Queries-in-Long-Horizon-Agent-Memory"><span class="toc-text">4. RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-Looking-Is-Not-Using-Training-Free-LLM-Reranking-via-OV-Circuit-Attribution"><span class="toc-text">5. Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-States-Before-Pixels-Large-scale-Text-to-Video-Generation-in-Representation-Space"><span class="toc-text">6. States Before Pixels: Large-scale Text-to-Video Generation in Representation Space</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#7-AstraBrain-Agent-Real-Time-Agentic-Robotics-for-Concurrent-Human-Interaction-and-Standing-Roles"><span class="toc-text">7. AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#8-RenderWeave-Toward-Texture-Free-Games-through-Object-Centric-Neural-Rendering"><span class="toc-text">8. RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering</span></a></li></ol></li></ol></div></div></div></div></main><footer id="footer"><div id="footer-wrap"><div class="copyright">&copy;2023 - 2026 By Firefly</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="Read Mode"><i class="fas fa-book-open"></i></button><button id="translateLink" type="button" title="Switch Between Traditional Chinese And Simplified Chinese">簡</button><button id="darkmode" type="button" title="Switch Between Light And Dark Mode"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="Toggle between single-column and double-column"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside_config" type="button" title="Setting"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="Table Of Contents"><i class="fas fa-list-ul"></i></button><button id="go-up" type="button" title="Back To Top"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/tw_cn.js"></script><script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox/fancybox.umd.min.js"></script><div class="js-pjax"><script>if (!window.MathJax) {
+  window.MathJax = {
+    tex: {
+      inlineMath: [ ['$','$'], ["\\(","\\)"]],
+      tags: 'ams'
+    },
+    chtml: {
+      scale: 1.1
+    },
+    options: {
+      renderActions: {
+        findScript: [10, doc => {
+          for (const node of document.querySelectorAll('script[type^="math/tex"]')) {
+            const display = !!node.type.match(/; *mode=display/)
+            const math = new doc.options.MathItem(node.textContent, doc.inputJax[0], display)
+            const text = document.createTextNode('')
+            node.parentNode.replaceChild(text, node)
+            math.start = {node: text, delim: '', n: 0}
+            math.end = {node: text, delim: '', n: 0}
+            doc.math.push(math)
+          }
+        }, ''],
+        insertScript: [200, () => {
+          document.querySelectorAll('mjx-container').forEach(node => {
+            if (node.hasAttribute('display')) {
+              btf.wrap(node, 'div', { class: 'mathjax-overflow' })
+            } else {
+              btf.wrap(node, 'span', { class: 'mathjax-overflow' })
+            }
+          });
+        }, '', false]
+      }
+    }
+  }
+  
+  const script = document.createElement('script')
+  script.src = 'https://cdn.jsdelivr.net/npm/mathjax/es5/tex-mml-chtml.min.js'
+  script.id = 'MathJax-script'
+  script.async = true
+  document.head.appendChild(script)
+} else {
+  MathJax.startup.document.state(0)
+  MathJax.texReset()
+  MathJax.typesetPromise()
+}</script><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/katex/dist/katex.min.css"><script src="https://cdn.jsdelivr.net/npm/katex/dist/contrib/copy-tex.min.js"></script><script>(() => {
+  document.querySelectorAll('#article-container span.katex-display').forEach(item => {
+    btf.wrap(item, 'div', { class: 'katex-wrap'})
+  })
+})()</script></div><script async src="/js/title.js"></script><script defer="defer" id="ribbon" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/canvas-ribbon.min.js" size="150" alpha="0.6" zIndex="-1" mobile="false" data-click="true"></script><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+POWERMODE.shake = false;
+POWERMODE.mobile = false;
+document.body.addEventListener('input', POWERMODE);
+</script><script id="click-heart" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/click-heart.min.js" async="async" mobile="false"></script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">Search</span><span id="loading-status"></span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="is-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  Loading the Database</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="Search for Posts" type="text"/></div></div><hr/><div class="no-result" id="local-search-results"></div><div id="local-search-stats-wrap"></div></div></div><div id="search-mask"></div><script src="/js/search/local-search.js"></script></div></div><script src="/live2dw/lib/L2Dwidget.min.js?094cbace49a39548bed64abff5988b05"></script><script>L2Dwidget.init({"pluginRootPath":"live2dw/","pluginJsPath":"lib/","pluginModelPath":"assets/","tagMode":false,"debug":false,"model":{"jsonPath":"/live2dw/assets/wanko.model.json"},"display":{"position":"left","width":180,"height":360,"hOffset":0,"vOffset":-100},"mobile":{"show":true},"react":{"opacity":0.85},"log":false});</script></body></html>

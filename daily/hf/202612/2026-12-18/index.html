@@ -1,0 +1,251 @@
+<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>HuggingFace Papers 2026-12-18 | 37.2° Blog</title><meta name="author" content="Firefly"><meta name="copyright" content="Firefly"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="数据来源：HuggingFace Papers  Latest Papers1. Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language ManipulationAbstract:World Action Models (WAMs) have demons">
+<meta property="og:type" content="article">
+<meta property="og:title" content="HuggingFace Papers 2026-12-18">
+<meta property="og:url" content="https://wdndev.github.io/daily/hf/202612/2026-12-18/index.html">
+<meta property="og:site_name" content="37.2° Blog">
+<meta property="og:description" content="数据来源：HuggingFace Papers  Latest Papers1. Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language ManipulationAbstract:World Action Models (WAMs) have demons">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://wdndev.github.io/img/wdn_icon.png">
+<meta property="article:published_time" content="2019-06-17T16:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-26T03:20:46.272Z">
+<meta property="article:author" content="Firefly">
+<meta property="article:tag" content="AI">
+<meta property="article:tag" content="HuggingFace">
+<meta property="article:tag" content="Papers">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://wdndev.github.io/img/wdn_icon.png"><link rel="shortcut icon" href="/img/wdn_icon.png"><link rel="canonical" href="https://wdndev.github.io/daily/hf/202612/2026-12-18/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox/fancybox.min.css" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search/.xml","preload":false,"top_n_per_article":1,"unescape":false,"languages":{"hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found"}},
+  translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"簡"},
+  noticeOutdate: undefined,
+  highlight: {"plugin":"highlighjs","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":400},
+  copy: {
+    success: 'Copy successfully',
+    error: 'Copy error',
+    noSupport: 'The browser does not support'
+  },
+  relativeDate: {
+    homepage: true,
+    post: true
+  },
+  runtime: 'days',
+  dateSuffix: {
+    just: 'Just',
+    min: 'minutes ago',
+    hour: 'hours ago',
+    day: 'days ago',
+    month: 'months ago'
+  },
+  copyright: {"limitCount":100,"languages":{"author":"Author: Firefly","link":"Link: ","source":"Source: 37.2° Blog","info":"Copyright is owned by the author. For commercial reprints, please contact the author for authorization. For non-commercial reprints, please indicate the source."}},
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  source: {
+    justifiedGallery: {
+      js: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.js',
+      css: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.css'
+    }
+  },
+  isPhotoFigcaption: false,
+  islazyload: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: true,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: 'HuggingFace Papers 2026-12-18',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2026-12-26 11:20:46'
+}</script><noscript><style type="text/css">
+  #nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
+
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }
+</style></noscript><script>(win=>{
+    win.saveToLocal = {
+      set: function setWithExpiry(key, value, ttl) {
+        if (ttl === 0) return
+        const now = new Date()
+        const expiryDay = ttl * 86400000
+        const item = {
+          value: value,
+          expiry: now.getTime() + expiryDay,
+        }
+        localStorage.setItem(key, JSON.stringify(item))
+      },
+
+      get: function getWithExpiry(key) {
+        const itemStr = localStorage.getItem(key)
+
+        if (!itemStr) {
+          return undefined
+        }
+        const item = JSON.parse(itemStr)
+        const now = new Date()
+
+        if (now.getTime() > item.expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return item.value
+      }
+    }
+  
+    win.getScript = url => new Promise((resolve, reject) => {
+      const script = document.createElement('script')
+      script.src = url
+      script.async = true
+      script.onerror = reject
+      script.onload = script.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        script.onload = script.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(script)
+    })
+  
+    win.getCSS = (url,id = false) => new Promise((resolve, reject) => {
+      const link = document.createElement('link')
+      link.rel = 'stylesheet'
+      link.href = url
+      if (id) link.id = id
+      link.onerror = reject
+      link.onload = link.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        link.onload = link.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(link)
+    })
+  
+      win.activateDarkMode = function () {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      win.activateLightMode = function () {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+          if (t === 'dark') activateDarkMode()
+          else if (t === 'light') activateLightMode()
+        
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+    const detectApple = () => {
+      if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+    })(window)</script><link rel="stylesheet" href="/css/background.css"><meta name="generator" content="Hexo 7.3.0"></head><body><div id="web_bg"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src="/img/wdn_icon.png" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"/></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">Articles</div><div class="length-num">431</div></a><a href="/tags/"><div class="headline">Tags</div><div class="length-num">23</div></a><a href="/categories/"><div class="headline">Categories</div><div class="length-num">15</div></a></div><hr/><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> Content</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/paper_reading/pr_content"><i class="fa-fw fas fa-newspaper"></i><span> Paper</span></a></li><li><a class="site-page child" href="/llms/llms_idx"><i class="fa-fw fa-regular fa-bookmark"></i><span> LLMs</span></a></li><li><a class="site-page child" href="/jupyter"><i class="fa-fw fa-solid fa-file"></i><span> Jupyter</span></a></li><li><a class="site-page child" href="/dsa/dsa_idx"><i class="fa-fw fas fa-tree"></i><span> Algorithm</span></a></li><li><a class="site-page child" href="/program_language/pl_idx"><i class="fa-fw fas fa-code"></i><span> PLs</span></a></li></ul></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-calendar-days"></i><span> Daily</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/daily/github/index"><i class="fa-fw fas fa-arrow-trend-up"></i><span> Github</span></a></li><li><a class="site-page child" href="/daily/hot_news/index"><i class="fa-fw fas fa-brands fa-message"></i><span> HotNews</span></a></li><li><a class="site-page child" href="/daily/hf/index"><i class="fa-fw fas fa-face-smile"></i><span> HF</span></a></li><li><a class="site-page child" href="/daily/domain/index"><i class="fa-fw fas fa-book-open"></i><span> Arxiv</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="not-top-img fixed" id="page-header"><nav id="nav"><span id="blog-info"><a href="/" title="37.2° Blog"><span class="site-name">37.2° Blog</span></a></span><div id="menus"><div id="search-button"><a class="site-page social-icon search" href="javascript:void(0);"><i class="fas fa-search fa-fw"></i><span> Search</span></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> Content</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/paper_reading/pr_content"><i class="fa-fw fas fa-newspaper"></i><span> Paper</span></a></li><li><a class="site-page child" href="/llms/llms_idx"><i class="fa-fw fa-regular fa-bookmark"></i><span> LLMs</span></a></li><li><a class="site-page child" href="/jupyter"><i class="fa-fw fa-solid fa-file"></i><span> Jupyter</span></a></li><li><a class="site-page child" href="/dsa/dsa_idx"><i class="fa-fw fas fa-tree"></i><span> Algorithm</span></a></li><li><a class="site-page child" href="/program_language/pl_idx"><i class="fa-fw fas fa-code"></i><span> PLs</span></a></li></ul></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-calendar-days"></i><span> Daily</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/daily/github/index"><i class="fa-fw fas fa-arrow-trend-up"></i><span> Github</span></a></li><li><a class="site-page child" href="/daily/hot_news/index"><i class="fa-fw fas fa-brands fa-message"></i><span> HotNews</span></a></li><li><a class="site-page child" href="/daily/hf/index"><i class="fa-fw fas fa-face-smile"></i><span> HF</span></a></li><li><a class="site-page child" href="/daily/domain/index"><i class="fa-fw fas fa-book-open"></i><span> Arxiv</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div><div id="toggle-menu"><a class="site-page" href="javascript:void(0);"><i class="fas fa-bars fa-fw"></i></a></div></div></nav></header><main class="layout" id="content-inner"><div id="post"><div id="post-info"><h1 class="post-title">HuggingFace Papers 2026-12-18</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">Created</span><time class="post-meta-date-created" datetime="2019-06-17T16:00:00.000Z" title="Created 2019-06-18 00:00:00">2019-06-18</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">Updated</span><time class="post-meta-date-updated" datetime="2026-12-26T03:20:46.272Z" title="Updated 2026-12-26 11:20:46">2026-12-26</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/AI/">AI</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">Word count:</span><span class="word-count">9.1k</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">Reading time:</span><span>29min</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title="HuggingFace Papers 2026-12-18"><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">Post View:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div><article class="post-content" id="article-container"><blockquote>
+<p>数据来源：<a target="_blank" rel="noopener" href="https://huggingface.co/papers">HuggingFace Papers</a></p>
+</blockquote>
+<h2 id="Latest-Papers"><a href="#Latest-Papers" class="headerlink" title="Latest Papers"></a>Latest Papers</h2><h3 id="1-Φ-WAM-A-Latent-World-Action-Model-Conditioned-on-Control-Relevant-Transitions-for-Vision-Language-Manipulation"><a href="#1-Φ-WAM-A-Latent-World-Action-Model-Conditioned-on-Control-Relevant-Transitions-for-Vision-Language-Manipulation" class="headerlink" title="1. Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation"></a>1. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.06836">Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation</a></h3><p>Abstract:World Action Models (WAMs) have demonstrated the effectiveness of future scene prediction for robotic manipulation. However, existing WAMs predict either pixel-level futures or generic latent representations, both of which may contain control-irrelevant information, such as background and illumination changes. Moreover, predicted futures may deviate from actual outcomes under occlusion, contact ambiguity, and distribution shifts, potentially misleading action generation. We argue that effective robotic foresight requires addressing both what to predict and how predicted futures should influence action generation. To this end, we propose $\Phi$-WAM, a latent world action model that integrates control-relevant future prediction with evidence-calibrated action generation. Specifically, a vision-language model predicts control-relevant latent transition specifications from current observations and language instructions, guiding a latent world model to predict future representations aligned with the next action chunk without RGB reconstruction. An evidence-calibrated action module preserves current-observation representations as the primary control pathway while selectively incorporating predicted future evidence through a consistency-supervised residual gate. Experiments on LIBERO, LIBERO-Plus Long, and real-world manipulation tasks demonstrate strong in-distribution performance and out-of-distribution generalization, with particularly clear gains under distribution shifts and challenging long-horizon, contact-sensitive manipulation.</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p style="background-color: rgba(135, 206, 235, 0.3);border-radius: 0.4rem;padding: 10px;margin: 10px 0;margin-left: -10px;font-weight: bold;">
+Q: 这篇论文试图解决什么问题？ 这篇论文试图解决 \*\*世界动作模型（World Action Models, WAMs）在机器人操作中“预测什么”以及“如何使用预测结果”\*\* 的两个核心问题。 - \*\*预测内容包含大量控制无关信息\*\* 现有像素空间 WAMs 通过重建未来图像或视频提供视觉前瞻，但计算成本较高，并且需要建模完整场景；表示空间 WAMs 虽然直接预测未来潜在特征、避免 RGB 重建，却仍可能编码背景、光照、相机运动等与控制无关的变化。论文认为，操作任务真正依赖的是\*\*机器人运动及其与任务相关物体的交互\*\*，而非无约束的场景演化。 - \*\*预测未来并不总是可靠，可能误导动作生成\*\* 未来表示本质上是模型生成的估计，在遮挡、接触动力学不明确和分布偏移等情况下，可能偏离真实结果。如果策略无条件地融合这些预测，错误前瞻会干扰控制，并在长时程任务中影响后续动作与交互。因此，仅提高未来预测能力并不足够，还需要根据预测证据的可靠程度调节其作用。 为此，论文提出 \*\*Φ-WAM\*\*： 1. \*\*控制条件下的未来预测\*\*：学习控制相关的潜在转移规范，引导潜在世界模型预测与下一动作块终点对齐的未来表示，突出机器人运动和任务相关物体交互，无需重建未来 RGB 图像。 2. \*\*证据校准的动作生成\*\*：始终以当前观察表示作为主要控制通路，通过由师生未来特征一致性监督的残差门控，选择性融入预测未来证据；预测较一致时提高其影响，预测偏差较大时抑制其贡献。 总体而言，论文关注的不只是“让模型看见未来”，而是让模型\*\*预测对控制有用的未来，并在未来预测不可靠时避免被其误导\*\*，从而提升长时程、接触敏感操作以及分布偏移下的零样本泛化能力。 Q2: 有哪些相关研究？ 论文将相关研究归纳为三条主线：\*\*基于视频的潜在动作学习、面向机器人操作的世界动作模型，以及可靠性感知的预测条件利用\*\*。 ## 1. 基于视频的潜在动作学习 这类研究旨在从无动作标签的人类或机器人视频中学习视觉转移表示，为机器人控制提供额外监督，减少对大规模动作标注示范的依赖。 - \*\*LAPA\*\*：从成对观察中提取离散潜在动作，并将其用于策略监督，是视频潜在动作预训练的代表性工作。 - \*\*UniVLA\*\*：采用两阶段框架，将任务相关动力学与背景变化、相机运动等无关视觉变化解耦，学习任务中心的潜在动作。Φ-WAM 的控制相关转移学习直接建立在这一两阶段思路之上。 - \*\*LiLa-WAM\*\*：进一步探索利用视觉转移 token 进行紧凑的潜在推理，强调轻量化的世界—动作建模。 - 更早期的工作如 \*\*Learning by Watching\*\*，则研究如何从人类视频中学习物理模仿与操作技能。 \*\*与 Φ-WAM 的关系\*\*：上述研究主要将视频衍生的潜在动作作为中间动作监督或策略学习信号；Φ-WAM 则把控制相关潜在转移用作\*\*任务条件下的未来结果预测规范\*\*，即不仅描述“发生了什么变化”，还利用该变化预测下一动作块终点的未来表示。 ## 2. 面向机器人操作的世界动作模型 ### 2.1 像素空间世界动作模型 这类方法通过生成未来图像或视频，为动作决策提供显式视觉前瞻。 - \*\*CoT-VLA\*\*：预测未来图像作为视觉子目标，将视觉思维链推理引入 VLA。 - \*\*DreamZero\*\*：研究世界动作模型的零样本策略能力，利用视频预测支持动作生成。 - \*\* τ^0 -WM\*\*：构建统一的视频—动作世界模型。 - \*\*ViPRA\*\*：利用视频预测辅助机器人动作生成。 - 其他相关方向还包括 \*\*UP-VLA、GR-2、VideoVLA、UniPi\*\*，以及早期基于视觉前瞻进行操作规划的研究。 这类方法的优势是未来结果直观、可解释，但通常需要重建完整场景，计算开销较大，也可能将容量消耗在背景、光照等控制无关因素上。 ### 2.2 表示空间世界动作模型 这类方法不重建 RGB 图像，而是在潜在特征空间预测未来状态。 - \*\*VLA-JEPA\*\*：通过潜在世界模型和联合嵌入预测增强 VLA。 - \*\*JEPA-WAM\*\*：采用联合嵌入世界建模学习 VLA 策略。 - \*\*Rep-WAM\*\*：通过表示型视觉—动作 tokenizer 进行世界动作建模。 - \*\*LaWAM\*\*：研究高效、动力学感知的潜在世界动作策略。 - \*\*La-JEPA\*\*：将未来特征学习与紧凑动作预测结合。 - \*\*Motus\*\*：统一潜在动作与世界模型。 - \*\*WorldVLA\*\*：以自回归方式联合建模未来观察和动作，也常被用作相关基线。 与像素空间方法相比，这类方法更高效，但通用潜在表示仍可能保留与控制无关的场景变化。 ### 2.3 强调预测表示与控制对齐的方法 近期研究进一步关注“未来表示是否真正有助于动作生成”。 - \*\*DC-WAM\*\*：强调以交互动力学为中心的视觉监督与推理。 - \*\*ReWAM\*\*：通过动作监督塑造世界动作模型的表示。 - \*\*ARPS\*\*：学习动作可读、与动作相关的预测状态。 - \*\*DELE- ω_(0.5) \*\*：直接建立紧凑未来潜在状态与动作生成之间的联系。 \*\*Φ-WAM 的区别\*\*在于：以控制相关潜在转移规范显式约束未来预测内容，并将预测对齐到下一动作块终点；同时，不仅关注预测表示本身，还单独处理预测证据如何进入控制策略的问题。 ## 3. 可靠性感知的预测条件利用 这条主线关注模型预测存在误差时，策略应当如何使用未来信息。 - \*\*Fast-WAM\*\*：质疑测试时显式未来想象的必要性，在推理阶段移除显式未来生成。 - \*\*Enfold\*\*：将未来生成计算折叠或蒸馏到当前观察表示中，以提高推理效率。 - \*\*Faster-WAM\*\*：保留推理时的未来条件，通过稀疏特征交互提高效率与鲁棒性。 - \*\*ProWAM\*\*：根据任务执行进度，自适应调节想象未来信息的使用。 - 更早期的模型式强化学习研究，如 \*\*PETS、MBPO、MOPO\*\*，系统讨论了动力学模型误差、不确定性及“何时信任模型”等问题，为可靠性建模提供了理论和方法背景。 \*\*Φ-WAM 的区别\*\*在于，既不直接舍弃推理时的未来预测，也不仅根据执行进度调节预测信息，而是： - 保留当前观察表示作为主要控制通路； - 通过残差门控引入预测未来证据； - 使用师生未来特征一致性监督门控，使预测越一致，门控越倾向于增强其影响；预测误差越大，则越倾向于抑制其贡献。 总体而言，Φ-WAM 位于三类研究的交叉点：以 \*\*UniVLA 式视频潜在转移学习\*\*获得控制相关规范，以\*\*表示空间世界模型\*\*高效预测未来，再以\*\*可靠性感知的证据校准机制\*\*解决错误未来预测可能误导控制的问题。 Q3: 论文如何解决这个问题？ 论文从“\*\*预测什么\*\*”和“\*\*如何可靠地使用预测\*\*”两个层面提出 Φ-WAM，整体流程包括控制相关转移学习、控制条件下的未来表示预测，以及证据校准的动作生成。 ## 1. 从视频变化中分离控制相关信息 首先利用成对视频观察  (o_t,o_(t+Delta))  学习紧凑的控制相关转移规范，避免未来预测被背景、光照和相机运动等无关变化主导。 - 冻结的 DINO 编码器提取当前与未来空间特征  F_t  和  F_(t+Delta) 。 - 逆动力学模型（IDM）编码观察到的转移，前向动力学模型（FDM）根据当前特征和量化转移编码预测未来特征。 - 两阶段训练均采用 VQ-VAE 式量化与未来特征重建目标：
+</p>
+
+<p>L<em>(CRT) =L</em>(quant) +L<em>(representations).<br> 具体分为两阶段： 1. **第一阶段：吸收控制无关变化** 在任务指令的高层语义引导下，容量受限的辅助量化器  Q</em>(ci)  学习控制无关编码  z<em>(ci) ，主要承载背景变化、相机运动等互补视觉变化。 2. **第二阶段：学习控制相关残差** 从第一阶段初始化 IDM 和 FDM，并冻结  Q</em>(ci)  及其查询分支；新增量化器  Q<em>(cr)  学习剩余的控制相关转移信息，得到控制相关规范  z</em>(cr) 。该规范重点描述机器人运动及其与任务相关物体的交互。 这一步主要解决“**未来预测应当关注什么**”的问题。 ## 2. 根据当前观察和指令预测未来表示 未来观察在动作执行时不可用，因此不能直接将真实视频转移编码用于控制。Φ-WAM 进一步让视觉语言模型学习从当前输入预测转移规范，再将其展开为未来空间表示。 ### 2.1 预测控制相关转移规范 冻结第二阶段的 IDM 和  Q<em>(cr) ，从训练样本的真实观察对中提取教师规范  z</em>(cr)^(*) 。VLM 根据当前观察  o_t  和语言指令  ell ，自回归预测对应的离散 token，其监督目标为： </p>
+<p>L<em>(spec) = -(1) / (K) ∑</em>(j=1)^(K) log p<em>(θ) ( z</em>(cr,j)^(<em>) mid o<em>t,ell,z</em>(cr,&lt;j)^(</em>) ).<br> 预测出的 token 索引被映射到  Q<em>(cr)  的码本嵌入，形成量化预测规范  hat z</em>(cr) 。与此同时，VLM 隐状态还提供两类信息： - ** grounded-evidence tokens**  H<em>t^g ：来自当前观察的落地证据； - **latent-transition states**  H_t^z ：用于动作解码的潜在转移状态。 ### 2.2 在潜在空间预测动作块终点的未来 论文将第二阶段训练好的 FDM 直接复用为**冻结的潜在世界模型**  W</em>ω 。推理和下游训练时，将控制无关编码  z_(ci)  置零，仅保留控制相关条件： </p>
+<p>hat F<em>(t+Delta) = W</em>ω(F<em>t,hat z</em>(cr)), qquad H<em>t^p=P_p(hat F</em>(t+Delta)).<br> 其中： -  Delta=H-1 ，使预测未来与**下一动作块的终点**对齐； -  hat F_(t+Delta)  直接生成于特征空间，不重建未来 RGB 图像； - 可训练的证据投影器  P_p  将未来特征转换为预测证据 token  H_t^p 。 因此，模型预测的不是完整场景演化，而是以控制相关转移为条件、面向后续动作执行的局部未来结果。 ## 3. 以当前观察为主，选择性融合未来证据 仅获得控制相关未来表示仍不能保证其完全可靠。遮挡、接触歧义和分布偏移仍可能使预测偏离真实结果。为此，Φ-WAM 不将未来表示直接替换或无条件拼接到当前特征中，而采用**残差式证据融合**。 当前证据和预测证据分别经过带类型嵌入的池化，得到  h_t^g  与  h_t^p 。随后，向量门控  g_t  调节预测证据的逐维贡献： </p>
+<p>g_t = σ ( M_g([h_t^gVert h_t^p]) ),</p>
+<p>h<em>t^v = LN ( h_t^g + g_todot U_p(h_t^p) ).<br> 其中， U_p  将预测证据投影到当前证据的特征空间， odot  表示逐元素乘法。该结构具有两个关键性质： -  h_t^g  始终构成融合表示的主体，保证**当前观察是主要控制通路**； - 预测未来只通过门控残差项进入，门控可以降低甚至局部关闭其影响。 融合表示  h_t^v  与 VLM 的潜在转移状态  H_t^z  一并输入动作解码器，生成连续动作块：<br>hat A_t = hat a_t,…,hat a</em>(t+H-1).</p>
+<h2 id="4-用师生未来一致性显式校准门控-仅靠动作损失训练门控，并不能明确告诉模型“何时未来预测不可信”。因此，论文构建教师—学生未来预测分支，用二者的一致性监督门控。-教师分支-：使用真实观察对提取的-z-cr-，得到"><a href="#4-用师生未来一致性显式校准门控-仅靠动作损失训练门控，并不能明确告诉模型“何时未来预测不可信”。因此，论文构建教师—学生未来预测分支，用二者的一致性监督门控。-教师分支-：使用真实观察对提取的-z-cr-，得到" class="headerlink" title="4. 用师生未来一致性显式校准门控 仅靠动作损失训练门控，并不能明确告诉模型“何时未来预测不可信”。因此，论文构建教师—学生未来预测分支，用二者的一致性监督门控。 - **教师分支**：使用真实观察对提取的  z_(cr)^(*) ，得到"></a>4. 用师生未来一致性显式校准门控 仅靠动作损失训练门控，并不能明确告诉模型“何时未来预测不可信”。因此，论文构建教师—学生未来预测分支，用二者的一致性监督门控。 - **教师分支**：使用真实观察对提取的  z_(cr)^(*) ，得到</h2><p>F<em>(t+Delta)^(*) = W</em>ω(F<em>t,z</em>(cr)^(*)).</p>
+<ul>
+<li>**学生分支**：使用 VLM 预测的  hat z<em>(cr) ，得到<br>hat F</em>(t+Delta) = W<em>ω(F_t,hat z</em>(cr)).<br>两个分支均令  z<em>(ci)=0 。通过师生未来表示之间的均方误差衡量预测偏差：<br>e_t = (1) / (N_fC) ∑</em>(i=1)^(N<em>f) | hat F</em>(t+Delta,i) - sg(F<em>(t+Delta,i)^(<em>)) |_2^2.<br>再将误差映射为有界门控目标：<br>r_t^(</em>) = g</em>(min) + (g<em>(max)-g</em>(min)) exp ( -operatornamesg(e<em>t)τ ), qquad L</em>(cal) = MSE(g<em>t,r_t^(*)1).<br>其中  sg  表示停止梯度，实验设置  g</em>(min)=0.2 、 g_(max)=0.9 、 τ=0.25 。其作用是： - 师生预测越一致，目标门值越大，策略更多利用预测未来； - 师生预测偏差越大，目标门值越小，策略更多保留当前观察证据； - 门值不直接降为零，仍保留有限的预测信息通道。 ## 5. 联合训练与推理 下游策略通过动作损失和两个辅助目标联合优化： </li>
+</ul>
+<p>L<em>(policy) = L</em>(act) + λ<em>(spec)L</em>(spec) + λ<em>(cal)L</em>(cal),<br> 其中  L<em>(act)  是预测动作块上的  ell_1  损失。微调时使用 LoRA 更新 VLM，并联合优化证据投影器、校准门控和动作解码器，潜在世界模型保持冻结。 推理阶段只需要当前观察和语言指令： 1. VLM 预测  hat z</em>(cr) ； 2. 潜在世界模型生成  hat F<em>(t+Delta) ； 3. 校准门控选择性融合预测证据； 4. 动作解码器输出连续动作块并闭环执行。 未来观察、教师转移规范和教师未来表示均不再需要的。由此，Φ-WAM 同时实现了**面向控制的未来预测**与**面向预测可靠性的未来利用**：前者减少无关信息和 RGB 重建成本，后者降低错误前瞻对长时程及接触敏感操作的干扰。 Q4: 论文做了哪些实验？ 论文围绕**分布内操作性能、分布偏移下的零样本泛化、真实机器人操作，以及各模块的实际贡献**开展了四类实验。 ## 1. LIBERO 仿真基准实验 LIBERO 包含四个任务套件，分别考察空间推理、物体泛化、目标理解和长时程操作。每个套件包含 10 个任务，论文在每个任务上评估 50 个回合，即每个套件共 500 个回合；Φ-WAM 报告三个随机种子的平均成功率和标准误差。 | 方法 | Spatial | Object | Goal | Long | 平均成功率 | |—-|—-:|—-:|—-:|—-:|—-:| | X-VLA | 98.2 | 98.6 | 97.8 | 97.6 | 98.1 | | Fast-WAM | 98.2 | 100.0 | 97.0 | 95.2 | 97.6 | | VLA-JEPA | 96.2 | 99.6 | 97.2 | 95.8 | 97.2 | | **Φ-WAM** | **99.2** | **99.0** | **98.8** | **97.0** | **98.5** | 主要结论： - Φ-WAM 取得 **98.5% 的最高平均成功率**，比最强基线 X-VLA 高 0.4 个百分点。 - 在 Spatial 和 Goal 套件上取得最佳结果。 - LIBERO Long 上为 97.0%，略低于 X-VLA 和 Motus 的 97.6%，说明其在已经高度饱和的分布内基准上主要是保持稳定竞争力，而非所有子项都占优。 比较对象既包括 OpenVLA、UniVLA、 π_0 、 π</em>(0.5) 、GR00T-N1、OpenVLA-OFT、X-VLA 等 VLA 方法，也包括 CoT-VLA、WorldVLA、Motus、Fast-WAM 和 VLA-JEPA 等世界动作模型。 ## 2. LIBERO-Plus Long 零样本泛化实验 该实验用于检验分布偏移下的鲁棒性。策略仅在 LIBERO Long 上训练，随后不进行额外微调，直接在七类扰动下评估： - Camera：相机变化； - Robot：机器人变化； - Language：语言变化； - Light：光照变化； - Background：背景变化； - Noise：噪声变化； - Layout：布局变化。 评估统一采用第三人称 RGB 观察和语言指令，对 2,519 个受扰动任务实例各执行一次 rollout，并按全部实例计算微平均成功率。 | 方法 | 总体零样本成功率 | |—-|—-:| | OpenVLA | 14.3% | | WorldVLA | 8.2% | | UniVLA | 39.9% | | NORA | 36.3% | | VLANeXt | 50.9% | | OpenVLA-OFTw | 52.2% | | **Φ-WAM** | **55.0%** | Φ-WAM 的主要结果为： - 总体成功率达到 **55.0%**，超过 OpenVLA-OFTw 2.8 个百分点，超过其底层基线 UniVLA 15.1 个百分点。 - 在 Language、Light、Background 和 Layout 四类偏移上取得最佳结果，成功率分别为 **91.6%、74.1%、91.0% 和 77.2%**。 - 在 Camera、Robot 和 Noise 上分别为 **5.3%、52.2% 和 22.3%**。其中相机和噪声鲁棒性仍较弱，说明该方法并未解决所有类型的分布偏移。 这组实验是论文支持“控制相关前瞻有助于长时程操作与分布偏移泛化”的主要证据。 ## 3. 真实机器人操作实验 论文设计了三项难度递增的真实操作任务： 1. **Single-Stage Placement** 将红色碗放入白色收纳盒，考察物体定位与基础抓取放置能力。 2. **Compositional Placement** 先将香蕉放入红碗，再将胡萝卜放到蓝色盘子上，考察组合指令理解、顺序协调和物体重新定位。 3. **Drawer–Bowl Sequence** 将玉米玩具放入抽屉、关闭抽屉，再将蓝碗放到黑色盘子上，考察长时程规划、关节物体交互、接触敏感控制和多阶段协调。 实验中通过改变物体位置、目标位置、遮挡和场景布局增加任务多样性。所有方法均使用每个任务相同的 **50 条遥操作示范**进行微调，并在相同初始化分布、扰动和成功标准下，对每个任务评估 **30 次**。 | 方法 | 单阶段放置 | 组合放置 | 抽屉—碗序列 | 平均成功率 | |—-|—-:|—-:|—-:|—-:| |  π<em>(0.5)  | 60.0% | 46.7% | 33.3% | 46.7% | | UniVLA | 53.3% | 40.0% | 26.7% | 40.0% | | Fast-WAM | 56.7% | 43.3% | 36.7% | 45.6% | | VLA-JEPA | 66.7% | 60.0% | 40.0% | 55.6% | | **Φ-WAM** | **83.3%** | **76.7%** | **66.7%** | **75.6%** | 相比最强基线 VLA-JEPA，Φ-WAM 的平均成功率提高 **20.0 个百分点**；在最难的 Drawer–Bowl Sequence 上提高 **26.7 个百分点**。这表明其优势在长时程、多阶段和接触敏感任务中更加明显。 ## 4. 消融实验 消融在 LIBERO-Plus Long 上进行，分别检验预测前瞻、控制相关解耦、动态门控和一致性校准损失的作用。 | 变体 | 成功率 | 相对完整模型下降 | |—-|—-:|—-:| | Reactive VLA：移除未来预测与证据校准 | 39.9% | 15.1 个百分点 | | 通用未来特征，无校准门控 | 43.7% | 11.3 个百分点 | | 通用未来特征，加入证据校准 | 45.6% | 9.4 个百分点 | | Φ-WAM，无校准门控 | 50.1% | 4.9 个百分点 | | Φ-WAM，保留动态门控但移除校准损失 | 52.3% | 2.7 个百分点 | | **完整 Φ-WAM** | **55.0%** | — | 消融结果说明： - **未来预测本身有帮助**：通用未来预测使 Reactive VLA 从 39.9% 提升至 43.7%。 - **控制相关性是主要增益来源**：在没有校准时，控制相关预测比通用预测高 6.4 个百分点；加入校准后，这一差距扩大到 9.4 个百分点。 - **证据校准具有互补作用**：校准模块分别使通用预测和控制相关预测提高 1.9 和 4.9 个百分点。 - **显式可靠性监督优于单纯动态门控**：仅使用输入相关动态门控时为 52.3%，加入师生一致性监督后达到 55.0%。 ## 5. 定性可视化与门控可靠性分析 除成功率实验外，论文还进行了两项机制分析： - **控制相关前瞻可视化**：在三个 LIBERO-Plus Long 任务上比较未来表示的空间激活热图。通用未来预测在背景和控制无关区域呈现较分散的响应，而 Φ-WAM 的响应更集中于末端执行器、机器人运动及被操作物体附近，定性支持其确实弱化了无关场景变化。 - **门控可靠性分析**：在 512 个留出的转移样本上分析未来预测误差与平均门控激活之间的关系。二者呈强负相关，Spearman 相关系数为  rho=-0.979 ；平均门控激活从最低误差组的 0.739 降至最高误差组的 0.397。这表明门控并非无条件吸收未来信息，而会随预测质量下降而系统性抑制预测证据。 总体而言，实验不仅验证了最终成功率，也通过**模块消融、空间响应可视化和门控—误差相关性分析**，分别检验了“预测控制相关未来”和“按可靠性使用未来证据”这两项设计是否真正生效。 Q5: 有什么可以进一步探索的点？ 可以从**预测范围、可靠性估计、控制闭环、鲁棒性和实验验证**几个方向继续探索。其中，较值得优先研究的是自适应前瞻、可靠性校准，以及相机和噪声偏移下的薄弱环节。 ## 1. 从固定时域预测转向自适应前瞻 Φ-WAM 固定预测下一动作块终点，满足  Delta=H-1 ，实验中  H=12 。但不同操作阶段所需的前瞻范围并不相同： - 自由空间移动可能只需要短期预测； - 接近、抓取和接触阶段可能需要更细粒度的局部预测； - 关抽屉、连续放置等任务则可能受益于跨阶段、较长时域的预测。 可以进一步让模型根据**任务进度、动作不确定性和预测一致性**，联合决定： 1. 当前是否需要调用世界模型； 2. 应当预测多远； 3. 是否需要预测多个关键节点，而非单一动作块终点。 例如，可构造多尺度未来表示  hat F</em>(t+Delta<em>1),hat F</em>(t+Delta<em>2),… ，再通过稀疏调用或级联预测降低计算开销。这也是论文在结论中明确提出的方向。 ## 2. 将“师生一致性”扩展为更完整的可靠性估计 当前门控监督来自教师规范和学生规范经过**同一个冻结世界模型**后得到的未来特征差异。它衡量的是两种条件输入下的预测一致性，但不完全等价于“预测是否符合真实执行结果”： - 两个分支可能一致，但共同偏离真实未来； - 差异较大不一定意味着学生预测对动作无用； - 特征空间误差不一定与最终控制风险单调对应。 后续可引入： - **真实未来监督**：结合执行后观察或真实 DINO 未来特征，直接评估预测结果； - **动作后果监督**：根据预测误差是否导致动作偏差、接触失败或任务失败来校准门控； - **不确定性分解**：区分规范预测的不确定性、世界模型动力学误差和观察噪声； - **在线校准**：利用闭环执行反馈持续修正门控，而不仅依赖训练阶段的一致性目标。 还可以检验门控输出是否具有统计意义上的校准性，而不仅是与预测误差相关。 ## 3. 从全局融合转向空间、token 和动作维度上的选择性融合 当前向量门控基于池化后的当前证据与预测证据，控制预测残差对融合表示的整体贡献。但预测误差往往具有局部性：机器人末端区域可能可靠，被遮挡物体区域可能不可靠。 可以进一步研究： - **空间门控**：对不同图像区域或空间特征位置分别分配权重； - **token 级门控**：分别调节不同预测证据 token； - **风险感知门控**：在接触、狭窄空间和关节物体交互时采用更保守的融合策略； - **动作相关门控**：根据预测未来对平移、旋转、夹爪或抽屉操作的不同价值分配权重； - **反事实融合**：比较“使用未来”和“屏蔽未来”时的动作差异，直接学习未来证据何时会改变决策。 这有望避免一个全局门值同时抑制可靠区域和不可靠区域。 ## 4. 针对 Camera 和 Noise 偏移加强鲁棒性 LIBERO-Plus Long 结果显示，Φ-WAM 虽然总体达到 55.0%，但在 Camera 和 Noise 上分别只有 **5.3% 和 22.3%**。这说明控制相关预测与证据校准并不能自动解决观察编码和空间几何失效。 可探索： - 多视角或视角条件化的潜在世界模型； - 显式相机几何、深度或三维场景表示； - 对相机参数变化进行等变或不变表示学习； - 噪声条件下的时序特征聚合与预测置信度估计； - 在转移学习阶段增加视角和传感器扰动，检查控制无关量化器是否真正吸收这些变化； - 当当前观察本身退化时，不仅抑制未来证据，还要估计当前观察证据的可靠性。 尤其需要注意：现有机制默认当前观察是主要且可靠的控制通路，但在强噪声或异常视角下，这一假设也可能不成立。 ## 5. 将预测—门控机制扩展到真正的长时程闭环决策 当前预测对齐单个动作块终点，实验中的真实任务虽然包含多阶段操作，但仍可进一步研究误差跨动作块累积的问题： - 执行部分动作后重新预测，比较不同重规划频率的影响； - 维护跨时间的世界状态和任务阶段记忆； - 使用预测一致性检测失败或异常，并触发停止、回退或重新抓取； - 将门控从“调节特征贡献”扩展为“选择控制行为”，例如继续执行、减速、重新观察或请求子目标重规划； - 在更长任务链中分析预测误差、门控激活与后续失败之间的因果关系。 这样可以把证据校准从局部特征融合机制提升为长时程执行的主动安全机制。 ## 6. 改进控制相关转移的解耦与学习范围 两阶段量化学习依赖辅助量化器先吸收控制无关变化，再由第二个量化器学习残差信息，但“残差”并不必然保证严格解耦。控制相关规范仍可能包含场景偏差，也可能遗漏细小但关键的接触变化。 可以研究： - 用机器人 proprioception、末端位姿或动作信息提供更明确的控制监督； - 引入接触、力觉或触觉信号，增强接触敏感动力学建模； - 采用因果或对抗约束，减少控制相关编码中的背景与身份泄漏； - 检查码本容量较小时的信息竞争问题； - 让潜在世界模型在下游训练中适度适配，而不是始终冻结； - 比较固定离散规范、连续规范和混合规范对精细操作的影响。 这对 Drawer–Bowl Sequence 等任务尤其重要，因为细微接触差异可能不会改变粗粒度转移编码，却会决定操作成败。 ## 7. 系统评估效率、扩展性与因果有效性 论文已经证明性能增益，但还可以补充更系统的实证分析： - 报告推理延迟、显存、吞吐量和各模块计算占比，比较省略 RGB 重建后的实际收益； - 扩大真实机器人任务、物体类别、机器人类型和场景规模，并进行跨 embodiment 测试； - 增加试验次数和置信区间，检验不同任务上的提升是否稳定； - 在更大规模留出门控分析中检验可靠性关系，而非仅依赖 512 个留出转移； - 通过人为注入未来预测错误、遮挡错误和对抗性预测，检验门控能否在训练分布之外抑制有害证据； - 比较“控制相关预测”和“校准门控”在不同偏移类型上的独立贡献，解释为何某些偏移受益明显、另一些偏移改善有限。 总体而言，最有价值的后续路线是：**用自适应时域决定“预测多少”，用更直接的执行结果监督决定“预测是否可信”，再用空间化、风险感知的闭环机制决定“预测如何影响动作”**。这会使 Φ-WAM 从固定动作块上的选择性前瞻，进一步发展为能够主动管理预测计算和预测风险的长时程控制系统。 Q6: 总结一下论文的主要内容 ## 论文概述 论文提出 **Φ-WAM（Latent World Action Model Conditioned on Control-Relevant Transitions）**，一种面向视觉语言机器人操作的潜在世界动作模型。其核心观点是：有效的机器人前瞻不仅要解决“**预测什么**”，还要解决“**预测结果如何影响动作生成**”。为此，Φ-WAM 将**控制相关的未来表示预测**与**证据校准的动作生成**结合起来。 ## 研究动机 现有世界动作模型主要存在两类不足： - **预测内容不够聚焦控制**：像素空间方法重建未来图像或视频，计算成本较高；表示空间方法虽然避免 RGB 重建，但通用潜在特征仍可能包含背景、光照和相机运动等控制无关信息。 - **未来预测并非始终可靠**：遮挡、接触歧义和分布偏移可能使预测偏离真实结果。若无条件融合预测未来，错误前瞻可能误导动作生成，并影响长时程任务的后续执行。 因此，论文主张重点预测**机器人运动及其与任务相关物体的交互**，同时保留当前观察作为主要控制依据，根据预测质量选择性使用未来信息。 ## 核心方法 ### 1. 学习控制相关潜在转移规范 基于 UniVLA 的两阶段思路，从成对视频观察  (o_t,o</em>(t+Delta))  中学习视觉转移表示： - 第一阶段利用辅助量化器  Q<em>(ci)  吸收背景变化、相机运动等控制无关信息，得到  z</em>(ci) ； - 第二阶段冻结  Q<em>(ci) ，通过新增量化器  Q</em>(cr)  学习剩余的控制相关变化，得到紧凑规范  z<em>(cr) 。 训练采用向量量化和未来 DINO 特征重建目标，从而为后续预测提供面向控制的监督。 ### 2. 预测动作块终点的控制相关未来表示 冻结的教师模型从真实观察对中提取  z</em>(cr)^(*) ，监督 VLM 根据当前观察  o<em>t  和语言指令  ell  自回归预测  hat z</em>(cr) 。随后，将第二阶段的前向动力学模型复用为冻结的潜在世界模型，并令控制无关编码为零： </p>
+<p>hat F<em>(t+Delta)=W</em>ω(F<em>t,hat z</em>(cr)).<br> 其中  Delta=H-1 ，使未来预测与下一动作块终点对齐。该过程直接在特征空间完成，无需生成未来 RGB 图像。 ### 3. 通过证据校准门控选择性融合未来信息 模型始终保留当前观察表示  h_t^g  作为主要通路，仅以门控残差引入预测证据  h_t^p ： </p>
+<p>h_t^v=LN(h_t^g+g_todot U_p(h_t^p)).<br> 为避免门控只依赖动作损失、无法识别预测可靠性，论文构造教师与学生两个未来预测分支，以二者特征差异  e_t  生成门控校准目标：预测越一致，目标门值越大；差异越大，则越抑制未来证据。最终策略联合优化动作  ell_1  损失、转移规范预测损失和门控校准损失。推理时不需要未来观察或教师信息。 ## 主要实验结果 - **LIBERO 分布内操作**：平均成功率达到 **98.5%**，超过最强基线 X-VLA 的 98.1%，在 Spatial 和 Goal 上取得最佳结果。 - **LIBERO-Plus Long 零样本泛化**：总体成功率达到 **55.0%**，超过 OpenVLA-OFTw 2.8 个百分点、UniVLA 15.1 个百分点；在语言、光照、背景和布局偏移上表现最佳。但 Camera 和 Noise 上仅分别为 5.3% 和 22.3%，仍是明显薄弱环节。 - **真实机器人实验**：在单阶段放置、组合放置和抽屉—碗序列三项任务上，成功率分别为 **83.3%、76.7% 和 66.7%**，平均 **75.6%**，比最强基线 VLA-JEPA 高 20.0 个百分点；在最复杂的长时程、接触敏感任务上提升最明显。 - **消融与机制分析**：完整模型达到 55.0%，移除校准门控后降至 50.1%，仅保留动态门控而移除一致性监督时为 52.3%；响应热图更集中于末端执行器和任务相关物体。门控激活与预测误差呈强负相关，Spearman 相关系数为  rho=-0.979 ，支持其按预测质量调节未来证据的设计。 ## 总结与意义 Φ-WAM 的主要贡献是将世界动作模型中的两个问题显式解耦：**用控制相关转移约束未来预测内容，用一致性监督的残差门控管理未来预测风险**。实验表明，这一组合尤其有利于分布偏移、长时程协调和接触敏感操作。后续可进一步研究自适应预测时域、空间和风险感知的细粒度门控、基于真实执行结果的可靠性校准，以及相机和强噪声条件下的鲁棒性。 Q7: 想要进一步了解论文 以上只是了解一篇论文的几个基本FAQ。如果你还想与Kimi进一步讨论该论文，请点击 <a target="_blank" rel="noopener" href="http://kimi.com/_prefill_chat?prefill_prompt=我们要讨论的论文是%24%CE%A6%24-WAM%3A%20A%20Latent%20World%20Action%20Model%20Conditioned%20on%20Control-Relevant%20Transitions%20for%20Vision-Language%20Manipulation，链接是https://arxiv.org/pdf/2612.06836，已有的FAQ链接是https://papers.cool/arxiv/kimi?paper=2612.06836。请以此为基础，继续回答我后面的问题。&amp;system_prompt=你是一个学术助手，后面的对话将围绕着以下论文内容进行，已经通过链接给出了论文的PDF和论文已有的FAQ。用户将继续向你咨询论文的相关问题，请你作出专业的回答，不要出现第一人称，当涉及到分点回答时，鼓励你以markdown格式输出。&amp;send_immediately=false"><strong>这里</strong></a> 为你跳转Kimi AI网页版，并启动一个与该论文相关的新会话。</p>
+</div></details>
+<p><strong>Authors</strong>: Shuaiyang Xie,Jingyi Zhang,Yuxi Wang,He Guan,Xiuze Xia,Mingren Jia,Junyu Dong</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.06836.pdf">https://arxiv.org/pdf/2612.06836.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.06836">https://arxiv.org/abs/2612.06836</a></p>
+<p><strong>Arxiv ID</strong>: 2612.06836</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.06836">https://papers.cool/arxiv/2612.06836</a></p>
+<p><strong>Published</strong>: 2026-12-18T02:43:33.596Z</p>
+<p><strong>Updated</strong>: 2026-12-18T02:43:33.596Z</p>
+<hr>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta">Author: </span><span class="post-copyright-info"><a href="https://wdndev.github.io">Firefly</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta">Link: </span><span class="post-copyright-info"><a href="https://wdndev.github.io/daily/hf/202612/2026-12-18/">https://wdndev.github.io/daily/hf/202612/2026-12-18/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta">Copyright Notice: </span><span class="post-copyright-info">All articles in this blog are licensed under <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> unless stating additionally.</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/AI/">AI</a><a class="post-meta__tags" href="/tags/HuggingFace/">HuggingFace</a><a class="post-meta__tags" href="/tags/Papers/">Papers</a></div><div class="post_share"><div class="social-share" data-image="/img/wdn_icon.png" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/sharejs/dist/js/social-share.min.js" defer></script></div></div><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>Related Articles</span></div><div class="relatedPosts-list"><div><a href="/daily/hf/202610/2026-10-01/" title="HuggingFace Papers 2026-10-01"><div class="cover" style="background: var(--default-bg-color)"></div><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2019-06-18</div><div class="title">HuggingFace Papers 2026-10-01</div></div></a></div><div><a href="/daily/hf/202610/2026-10-02/" title="HuggingFace Papers 2026-10-02"><div class="cover" style="background: var(--default-bg-color)"></div><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2019-06-18</div><div class="title">HuggingFace Papers 2026-10-02</div></div></a></div><div><a href="/daily/hf/202610/2026-10-03/" title="HuggingFace Papers 2026-10-03"><div class="cover" style="background: var(--default-bg-color)"></div><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2019-06-18</div><div class="title">HuggingFace Papers 2026-10-03</div></div></a></div></div></div></div><div class="aside-content" id="aside-content"><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>Catalog</span><span class="toc-percentage"></span></div><div class="toc-content is-expand"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#Latest-Papers"><span class="toc-text">Latest Papers</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-%CE%A6-WAM-A-Latent-World-Action-Model-Conditioned-on-Control-Relevant-Transitions-for-Vision-Language-Manipulation"><span class="toc-text">1. Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#4-%E7%94%A8%E5%B8%88%E7%94%9F%E6%9C%AA%E6%9D%A5%E4%B8%80%E8%87%B4%E6%80%A7%E6%98%BE%E5%BC%8F%E6%A0%A1%E5%87%86%E9%97%A8%E6%8E%A7-%E4%BB%85%E9%9D%A0%E5%8A%A8%E4%BD%9C%E6%8D%9F%E5%A4%B1%E8%AE%AD%E7%BB%83%E9%97%A8%E6%8E%A7%EF%BC%8C%E5%B9%B6%E4%B8%8D%E8%83%BD%E6%98%8E%E7%A1%AE%E5%91%8A%E8%AF%89%E6%A8%A1%E5%9E%8B%E2%80%9C%E4%BD%95%E6%97%B6%E6%9C%AA%E6%9D%A5%E9%A2%84%E6%B5%8B%E4%B8%8D%E5%8F%AF%E4%BF%A1%E2%80%9D%E3%80%82%E5%9B%A0%E6%AD%A4%EF%BC%8C%E8%AE%BA%E6%96%87%E6%9E%84%E5%BB%BA%E6%95%99%E5%B8%88%E2%80%94%E5%AD%A6%E7%94%9F%E6%9C%AA%E6%9D%A5%E9%A2%84%E6%B5%8B%E5%88%86%E6%94%AF%EF%BC%8C%E7%94%A8%E4%BA%8C%E8%80%85%E7%9A%84%E4%B8%80%E8%87%B4%E6%80%A7%E7%9B%91%E7%9D%A3%E9%97%A8%E6%8E%A7%E3%80%82-%E6%95%99%E5%B8%88%E5%88%86%E6%94%AF-%EF%BC%9A%E4%BD%BF%E7%94%A8%E7%9C%9F%E5%AE%9E%E8%A7%82%E5%AF%9F%E5%AF%B9%E6%8F%90%E5%8F%96%E7%9A%84-z-cr-%EF%BC%8C%E5%BE%97%E5%88%B0"><span class="toc-text">4. 用师生未来一致性显式校准门控 仅靠动作损失训练门控，并不能明确告诉模型“何时未来预测不可信”。因此，论文构建教师—学生未来预测分支，用二者的一致性监督门控。 - **教师分支**：使用真实观察对提取的  z_(cr)^(*) ，得到</span></a></li></ol></div></div></div></div></main><footer id="footer"><div id="footer-wrap"><div class="copyright">&copy;2023 - 2026 By Firefly</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="Read Mode"><i class="fas fa-book-open"></i></button><button id="translateLink" type="button" title="Switch Between Traditional Chinese And Simplified Chinese">簡</button><button id="darkmode" type="button" title="Switch Between Light And Dark Mode"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="Toggle between single-column and double-column"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside_config" type="button" title="Setting"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="Table Of Contents"><i class="fas fa-list-ul"></i></button><button id="go-up" type="button" title="Back To Top"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/tw_cn.js"></script><script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox/fancybox.umd.min.js"></script><div class="js-pjax"><script>if (!window.MathJax) {
+  window.MathJax = {
+    tex: {
+      inlineMath: [ ['$','$'], ["\\(","\\)"]],
+      tags: 'ams'
+    },
+    chtml: {
+      scale: 1.1
+    },
+    options: {
+      renderActions: {
+        findScript: [10, doc => {
+          for (const node of document.querySelectorAll('script[type^="math/tex"]')) {
+            const display = !!node.type.match(/; *mode=display/)
+            const math = new doc.options.MathItem(node.textContent, doc.inputJax[0], display)
+            const text = document.createTextNode('')
+            node.parentNode.replaceChild(text, node)
+            math.start = {node: text, delim: '', n: 0}
+            math.end = {node: text, delim: '', n: 0}
+            doc.math.push(math)
+          }
+        }, ''],
+        insertScript: [200, () => {
+          document.querySelectorAll('mjx-container').forEach(node => {
+            if (node.hasAttribute('display')) {
+              btf.wrap(node, 'div', { class: 'mathjax-overflow' })
+            } else {
+              btf.wrap(node, 'span', { class: 'mathjax-overflow' })
+            }
+          });
+        }, '', false]
+      }
+    }
+  }
+  
+  const script = document.createElement('script')
+  script.src = 'https://cdn.jsdelivr.net/npm/mathjax/es5/tex-mml-chtml.min.js'
+  script.id = 'MathJax-script'
+  script.async = true
+  document.head.appendChild(script)
+} else {
+  MathJax.startup.document.state(0)
+  MathJax.texReset()
+  MathJax.typesetPromise()
+}</script><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/katex/dist/katex.min.css"><script src="https://cdn.jsdelivr.net/npm/katex/dist/contrib/copy-tex.min.js"></script><script>(() => {
+  document.querySelectorAll('#article-container span.katex-display').forEach(item => {
+    btf.wrap(item, 'div', { class: 'katex-wrap'})
+  })
+})()</script></div><script async src="/js/title.js"></script><script defer="defer" id="ribbon" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/canvas-ribbon.min.js" size="150" alpha="0.6" zIndex="-1" mobile="false" data-click="true"></script><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+POWERMODE.shake = false;
+POWERMODE.mobile = false;
+document.body.addEventListener('input', POWERMODE);
+</script><script id="click-heart" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/click-heart.min.js" async="async" mobile="false"></script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">Search</span><span id="loading-status"></span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="is-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  Loading the Database</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="Search for Posts" type="text"/></div></div><hr/><div class="no-result" id="local-search-results"></div><div id="local-search-stats-wrap"></div></div></div><div id="search-mask"></div><script src="/js/search/local-search.js"></script></div></div><script src="/live2dw/lib/L2Dwidget.min.js?094cbace49a39548bed64abff5988b05"></script><script>L2Dwidget.init({"pluginRootPath":"live2dw/","pluginJsPath":"lib/","pluginModelPath":"assets/","tagMode":false,"debug":false,"model":{"jsonPath":"/live2dw/assets/wanko.model.json"},"display":{"position":"left","width":180,"height":360,"hOffset":0,"vOffset":-100},"mobile":{"show":true},"react":{"opacity":0.85},"log":false});</script></body></html>

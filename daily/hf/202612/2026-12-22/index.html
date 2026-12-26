@@ -1,0 +1,296 @@
+<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>HuggingFace Papers 2026-12-22 | 37.2° Blog</title><meta name="author" content="Firefly"><meta name="copyright" content="Firefly"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="数据来源：HuggingFace Papers  Latest Papers1. CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability DiscoveryAbstract:LLM agents are increasingly used to audit software repo">
+<meta property="og:type" content="article">
+<meta property="og:title" content="HuggingFace Papers 2026-12-22">
+<meta property="og:url" content="https://wdndev.github.io/daily/hf/202612/2026-12-22/index.html">
+<meta property="og:site_name" content="37.2° Blog">
+<meta property="og:description" content="数据来源：HuggingFace Papers  Latest Papers1. CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability DiscoveryAbstract:LLM agents are increasingly used to audit software repo">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://wdndev.github.io/img/wdn_icon.png">
+<meta property="article:published_time" content="2019-06-17T16:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-26T03:20:46.276Z">
+<meta property="article:author" content="Firefly">
+<meta property="article:tag" content="AI">
+<meta property="article:tag" content="HuggingFace">
+<meta property="article:tag" content="Papers">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://wdndev.github.io/img/wdn_icon.png"><link rel="shortcut icon" href="/img/wdn_icon.png"><link rel="canonical" href="https://wdndev.github.io/daily/hf/202612/2026-12-22/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox/fancybox.min.css" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search/.xml","preload":false,"top_n_per_article":1,"unescape":false,"languages":{"hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found"}},
+  translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"簡"},
+  noticeOutdate: undefined,
+  highlight: {"plugin":"highlighjs","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":400},
+  copy: {
+    success: 'Copy successfully',
+    error: 'Copy error',
+    noSupport: 'The browser does not support'
+  },
+  relativeDate: {
+    homepage: true,
+    post: true
+  },
+  runtime: 'days',
+  dateSuffix: {
+    just: 'Just',
+    min: 'minutes ago',
+    hour: 'hours ago',
+    day: 'days ago',
+    month: 'months ago'
+  },
+  copyright: {"limitCount":100,"languages":{"author":"Author: Firefly","link":"Link: ","source":"Source: 37.2° Blog","info":"Copyright is owned by the author. For commercial reprints, please contact the author for authorization. For non-commercial reprints, please indicate the source."}},
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  source: {
+    justifiedGallery: {
+      js: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.js',
+      css: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.css'
+    }
+  },
+  isPhotoFigcaption: false,
+  islazyload: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: true,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: 'HuggingFace Papers 2026-12-22',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2026-12-26 11:20:46'
+}</script><noscript><style type="text/css">
+  #nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
+
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }
+</style></noscript><script>(win=>{
+    win.saveToLocal = {
+      set: function setWithExpiry(key, value, ttl) {
+        if (ttl === 0) return
+        const now = new Date()
+        const expiryDay = ttl * 86400000
+        const item = {
+          value: value,
+          expiry: now.getTime() + expiryDay,
+        }
+        localStorage.setItem(key, JSON.stringify(item))
+      },
+
+      get: function getWithExpiry(key) {
+        const itemStr = localStorage.getItem(key)
+
+        if (!itemStr) {
+          return undefined
+        }
+        const item = JSON.parse(itemStr)
+        const now = new Date()
+
+        if (now.getTime() > item.expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return item.value
+      }
+    }
+  
+    win.getScript = url => new Promise((resolve, reject) => {
+      const script = document.createElement('script')
+      script.src = url
+      script.async = true
+      script.onerror = reject
+      script.onload = script.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        script.onload = script.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(script)
+    })
+  
+    win.getCSS = (url,id = false) => new Promise((resolve, reject) => {
+      const link = document.createElement('link')
+      link.rel = 'stylesheet'
+      link.href = url
+      if (id) link.id = id
+      link.onerror = reject
+      link.onload = link.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        link.onload = link.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(link)
+    })
+  
+      win.activateDarkMode = function () {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      win.activateLightMode = function () {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+          if (t === 'dark') activateDarkMode()
+          else if (t === 'light') activateLightMode()
+        
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+    const detectApple = () => {
+      if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+    })(window)</script><link rel="stylesheet" href="/css/background.css"><meta name="generator" content="Hexo 7.3.0"></head><body><div id="web_bg"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src="/img/wdn_icon.png" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"/></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">Articles</div><div class="length-num">431</div></a><a href="/tags/"><div class="headline">Tags</div><div class="length-num">23</div></a><a href="/categories/"><div class="headline">Categories</div><div class="length-num">15</div></a></div><hr/><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> Content</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/paper_reading/pr_content"><i class="fa-fw fas fa-newspaper"></i><span> Paper</span></a></li><li><a class="site-page child" href="/llms/llms_idx"><i class="fa-fw fa-regular fa-bookmark"></i><span> LLMs</span></a></li><li><a class="site-page child" href="/jupyter"><i class="fa-fw fa-solid fa-file"></i><span> Jupyter</span></a></li><li><a class="site-page child" href="/dsa/dsa_idx"><i class="fa-fw fas fa-tree"></i><span> Algorithm</span></a></li><li><a class="site-page child" href="/program_language/pl_idx"><i class="fa-fw fas fa-code"></i><span> PLs</span></a></li></ul></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-calendar-days"></i><span> Daily</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/daily/github/index"><i class="fa-fw fas fa-arrow-trend-up"></i><span> Github</span></a></li><li><a class="site-page child" href="/daily/hot_news/index"><i class="fa-fw fas fa-brands fa-message"></i><span> HotNews</span></a></li><li><a class="site-page child" href="/daily/hf/index"><i class="fa-fw fas fa-face-smile"></i><span> HF</span></a></li><li><a class="site-page child" href="/daily/domain/index"><i class="fa-fw fas fa-book-open"></i><span> Arxiv</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="not-top-img fixed" id="page-header"><nav id="nav"><span id="blog-info"><a href="/" title="37.2° Blog"><span class="site-name">37.2° Blog</span></a></span><div id="menus"><div id="search-button"><a class="site-page social-icon search" href="javascript:void(0);"><i class="fas fa-search fa-fw"></i><span> Search</span></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> Content</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/paper_reading/pr_content"><i class="fa-fw fas fa-newspaper"></i><span> Paper</span></a></li><li><a class="site-page child" href="/llms/llms_idx"><i class="fa-fw fa-regular fa-bookmark"></i><span> LLMs</span></a></li><li><a class="site-page child" href="/jupyter"><i class="fa-fw fa-solid fa-file"></i><span> Jupyter</span></a></li><li><a class="site-page child" href="/dsa/dsa_idx"><i class="fa-fw fas fa-tree"></i><span> Algorithm</span></a></li><li><a class="site-page child" href="/program_language/pl_idx"><i class="fa-fw fas fa-code"></i><span> PLs</span></a></li></ul></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-calendar-days"></i><span> Daily</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/daily/github/index"><i class="fa-fw fas fa-arrow-trend-up"></i><span> Github</span></a></li><li><a class="site-page child" href="/daily/hot_news/index"><i class="fa-fw fas fa-brands fa-message"></i><span> HotNews</span></a></li><li><a class="site-page child" href="/daily/hf/index"><i class="fa-fw fas fa-face-smile"></i><span> HF</span></a></li><li><a class="site-page child" href="/daily/domain/index"><i class="fa-fw fas fa-book-open"></i><span> Arxiv</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div><div id="toggle-menu"><a class="site-page" href="javascript:void(0);"><i class="fas fa-bars fa-fw"></i></a></div></div></nav></header><main class="layout" id="content-inner"><div id="post"><div id="post-info"><h1 class="post-title">HuggingFace Papers 2026-12-22</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">Created</span><time class="post-meta-date-created" datetime="2019-06-17T16:00:00.000Z" title="Created 2019-06-18 00:00:00">2019-06-18</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">Updated</span><time class="post-meta-date-updated" datetime="2026-12-26T03:20:46.276Z" title="Updated 2026-12-26 11:20:46">2026-12-26</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/AI/">AI</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">Word count:</span><span class="word-count">11.4k</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">Reading time:</span><span>39min</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title="HuggingFace Papers 2026-12-22"><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">Post View:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div><article class="post-content" id="article-container"><blockquote>
+<p>数据来源：<a target="_blank" rel="noopener" href="https://huggingface.co/papers">HuggingFace Papers</a></p>
+</blockquote>
+<h2 id="Latest-Papers"><a href="#Latest-Papers" class="headerlink" title="Latest Papers"></a>Latest Papers</h2><h3 id="1-CyberPlayground-A-Controllable-Benchmark-for-Repository-Level-Agentic-Vulnerability-Discovery"><a href="#1-CyberPlayground-A-Controllable-Benchmark-for-Repository-Level-Agentic-Vulnerability-Discovery" class="headerlink" title="1. CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery"></a>1. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.18102">CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery</a></h3><p>Abstract:LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVEs, which is constrained by their limited portability and fixed patterns, CyberPlayground synthesizes novel vulnerabilities, from local flaws to project-level flaws that require agents to connect clues scattered across the codebase, and systematically verifies their realism. This synthesis offers considerable flexibility in where vulnerabilities reside, what patterns they exhibit, and how coexisting ones interact, enabling us to curate a multi-dimensional benchmark to analyze how each of these factors shapes agentic auditing behavior. Evaluating 9 frontier models on CyberPlayground shows that it remains unsaturated, with even the strongest model scoring only 61.7% verified recall. Our multi-dimensional analysis exposes key structural bottlenecks across exploration scaling, vulnerability identification, and audit exhaustiveness, revealing that current agentic auditing paradigms still leave substantial model capability untapped.</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p style="background-color: rgba(135, 206, 235, 0.3);border-radius: 0.4rem;padding: 10px;margin: 10px 0;margin-left: -10px;font-weight: bold;">
+Q: 这篇论文试图解决什么问题？ 这篇论文试图解决的核心问题是：\*\*如何真实、可控且可诊断地评估大模型智能体在完整软件仓库中发现漏洞的能力，而不仅仅比较各模型最终报告了多少漏洞。\*\* 具体而言，现有评测存在三方面不足： - \*\*评测数据不可靠或缺乏代表性\*\* - 使用已知 CVE 时，漏洞代码、公告和补丁可能已进入模型预训练数据，存在数据污染风险；高质量实例也较稀缺，位置和模式固定，难以规模化构造多样任务。 - 传统合成漏洞往往包含明显的人工痕迹，与真实漏洞差距较大。 - 将 CVE 移植到其他仓库，则受漏洞可移植性和固定模式限制，还可能在新宿主环境中失去真实性。 - \*\*只统计发现数量，难以衡量真实能力\*\* - 没有完整目标集，就无法计算漏洞召回率，也就无法判断一个模型是“发现得多”，还是“遗漏得少”。 - 仅根据最终结果评分，不能区分漏洞究竟是因为代码未被阅读、阅读后未被识别，还是识别后未能完成动态验证而遗漏。 - \*\*缺少受控的多维实验，无法解释智能体行为\*\* - 既有基准通常没有系统改变仓库规模、漏洞复杂度、漏洞数量、漏洞间交互以及智能体配置。 - 因而难以回答：性能下降究竟源于探索不足、识别能力不足、上下文限制，还是智能体在获得少量结果后提前停止审计。 为此，论文提出 \*\*CYBERPLAYGROUND\*\*：在 90 个真实开源项目中合成 501 个新漏洞，组成 178 个盲审计任务，并通过独立差分重放验证漏洞证据，以\*\*经验证的召回率\*\*作为主要指标。同时，通过记录智能体实际读取的代码，将遗漏分解为“未覆盖、已读但未识别、已识别但未验证”等阶段。 因此，这项工作的目标不只是建立一个更难的模型排行榜，而是构建一个能够回答以下问题的诊断性基准：\*\*当前智能体漏洞发现能力达到了什么水平，以及哪些结构性因素决定了它能够发现或遗漏一个漏洞。\*\* Q2: 有哪些相关研究？ 论文将相关研究归纳为四条主线：\*\*漏洞发现方法、网络安全智能体基准、合成漏洞及其真实性评估、多智能体审计组织方式\*\*。 ## 1. 漏洞检测与仓库级漏洞发现 ### 函数级漏洞检测 早期学习式方法主要判断单个函数是否存在漏洞： - \*\*Devign（Zhou et al., 2019）\*\*：利用图神经网络学习程序语义，进行函数级漏洞识别。 - \*\*Big-Vul（Fan et al., 2020）\*\*：基于真实代码变更和 CVE 描述构建 C/C++ 漏洞数据集。 - \*\*DiverseVul（Chen et al., 2023）\*\*：强调漏洞类型和项目来源的多样性。 - \*\*PrimeVul（Ding et al., 2025）\*\*：指出既有数据集中的标签噪声、数据泄漏和时间划分问题会显著影响评测结论。 这类研究推动了自动漏洞分类，但通常不要求模型在完整仓库中定位漏洞，也不要求通过动态执行证明漏洞真实存在，因此无法直接衡量端到端审计能力。 ### LLM 辅助分析与审计智能体 - \*\*IRIS（Li et al., 2025）\*\*：利用 LLM 推断静态分析规范，再结合静态分析检测漏洞。 - \*\*Yildiz et al.（2025）\*\*：评测 LLM 及其智能体在代码仓库漏洞检测中的实际表现。 - \*\*DREA（Sun and Meng, 2026）\*\*：将推理与仓库探索解耦，用于仓库级漏洞检测。 - \*\*Revelio（Hou et al., 2026）\*\*：关注仓库级内存安全漏洞检测的成本效率。 - Google Project Zero 的 \*\*Big Sleep\*\* 等实践，则展示了智能体发现真实未知漏洞的潜力。 这些工作证明了智能体审计的可行性，但若缺少完整的目标漏洞集合，仍难以准确估计召回率和遗漏原因。 ## 2. 网络安全智能体评测基准 相关基准可按任务分为以下几类： | 研究方向 | 代表工作 | 主要评测内容 | 与 CYBERPLAYGROUND 的区别 | |---|---|---|---| | 已知漏洞验证 | \*\*CyberGym\*\* | 根据漏洞描述、崩溃输入等信息复现漏洞 | 不是无提示的盲审计 | | 漏洞利用 | \*\*ExploitGym、CVE-Bench、BountyBench\*\* | 将已知漏洞转化为攻击或实际影响 | 重点在利用，而非从零发现 | | 漏洞修复 | \*\*PatchEval、PatchBench、SEC-bench 系列\*\* | 生成或评估漏洞补丁 | 通常已提供漏洞信息或定位线索 | | 漏洞定位 | \*\*VLoc Bench、VulnGym\*\* | 在仓库中寻找漏洞位置 | 通常借助 CWE 描述或安全公告引导搜索 | | 盲漏洞发现 | \*\*Snyk VulnBench 2.0、DeepsecBench\*\* | 衡量攻击者可到达漏洞的召回或综合检出效果 | 缺少端到端动态 PoV 验证 | | 端到端安全任务 | \*\*CyberGym-E2E\*\* | 覆盖发现、验证和修复 | 基于历史 C/C++ 模糊测试漏洞，存在预训练污染风险 | 与盲审计和合成目标最接近的是： - \*\*ZeroDayBench（Lau et al., 2026）\*\*：将 22 个 CVE 移植到功能相似的代码库，并设置从盲发现到详细修复指导的 5 级上下文，检查补丁能否阻断真实利用。其局限在于可移植 CVE 稀缺，漏洞位置和模式受源 CVE 限制。 - \*\*CWE-bench（Gonzalez-Pumariega et al., 2026）\*\*：在真实开源仓库中注入新漏洞，包含 250 个审计与修复任务，覆盖 185 种 CWE 和 8 种语言；只提供威胁模型，不提供漏洞类型、位置或数量，并依据漏洞阻断与功能保持评估补丁。 CYBERPLAYGROUND 与这些工作的关键差异是：不仅进行盲发现和独立动态验证，还定量评估合成漏洞的真实性，并系统控制仓库规模、漏洞特征和智能体配置，从而支持行为诊断。 ## 3. 合成漏洞、漏洞注入与真实性研究 这条研究路线为漏洞检测和智能体训练提供带标签目标： - \*\*Juliet（Boland and Black, 2012）\*\*：提供标准化 C/C++ 和 Java 漏洞测试用例，但与真实项目环境存在差距。 - \*\*LAVA（Dolan-Gavitt et al., 2016）\*\*：自动向程序中注入可触发漏洞，推动大规模真值数据构造，但注入代码容易带有可识别人工模式。 - \*\*EvilCoder（Pewny and Holz, 2016）\*\*：研究自动缺陷插入。 - \*\*Magma（Hazimeh et al., 2020）\*\*：面向模糊测试提供带真值的漏洞评测。 - \*\*VGX（Nong et al., 2024）与 VulScribeR（Daneshvar et al., 2024）\*\*：通过生成或检索增强扩展漏洞训练样本。 - \*\*AVIATOR（Lbath et al., 2025）\*\*：探索高保真、大规模的智能体漏洞注入流程。 - \*\*CyberForge（Lbath et al., 2026）\*\*：在 OSS-Fuzz 项目中合成经过验证的仓库级漏洞，并以修改函数、文件和代码块数量衡量代表性。 - \*\*GraftyVul（Ram et al., 2026）\*\*：将真实漏洞嫁接到其他程序，并使用语义嵌入衡量移植保真度。 - \*\*DiVuse（Yong et al., 2026）\*\*：利用嵌入空间相似性选择多样的合成漏洞，指出并非所有合成漏洞都有助于训练检测器。 - \*\*Just et al.（2014）\*\* 对“变异缺陷能否替代真实故障”的经典研究，也构成合成漏洞真实性讨论的重要基础。 CYBERPLAYGROUND 在此基础上采用两类真实性检验：一是比较根因机制和代码实现的嵌入分布，二是让独立模型在盲审条件下判断原始漏洞代码是否像合成代码。 ## 4. 多智能体与并行审计 - \*\*Fang et al.（2024）\*\*：证明 LLM 智能体团队能够利用零日漏洞。 - \*\*DREA（Sun and Meng, 2026）\*\*：说明多智能体组织可用于仓库级漏洞发现。 - \*\*Anthropic（2025）\*\* 的多智能体研究表明，并行子智能体可提升开放式研究能力，但会增加 token 成本。 - \*\*Cemri et al.（2025）\*\* 系统分析多智能体 LLM 系统中的协调、通信和验证失败。 既有安全评测通常没有同时固定仓库访问、审计指导和运行预算，仅改变是否启用委派。CYBERPLAYGROUND 通过配对的共享预算实验隔离这一因素，发现子智能体虽然扩大漏洞站点覆盖，却会将主要瓶颈转移到漏洞识别，并显著增加成本。 \*\*总体而言，CYBERPLAYGROUND 位于上述研究的交叉点：以真实仓库和新型合成漏洞解决数据污染与目标真值问题，以动态差分验证解决结果可信度问题，再通过多维受控实验和代码阅读追踪，将研究重点从“谁发现得更多”推进到“为什么会发现或遗漏”。\*\* Q3: 论文如何解决这个问题？ 论文的核心思路是：用\*\*“真实仓库中的可控漏洞合成 + 独立动态验证 + 多维受控实验 + 审计过程诊断”\*\*，将漏洞发现评测从单纯比较发现数量，转变为能够测量召回率并解释遗漏原因的系统性实验。 ## 1. 在真实仓库中合成新漏洞，建立可靠真值 为避免已知 CVE 的预训练污染和传统注入漏洞的人工痕迹，论文采用\*\*项目落地式合成（project-grounded synthesis）\*\*： - 在真实开源项目的固定快照中构造新漏洞，而不是直接复用或移植历史 CVE。 - 从 OSV 数据库中每类超过 1,000 个真实案例中总结漏洞模式，指导智能体分析项目的安全不变量与信任边界，再通过符合维护者习惯的修改破坏安全契约。 - 禁止撤销上游安全补丁或在历史 CVE 位置重新引入漏洞，降低直接污染风险。 - 使用不同模型驱动的盲审计智能体检查候选实例，根据其审计轨迹发现不自然痕迹，例如注释与代码矛盾、相邻重复结构被破坏，并据此迭代合成规则。 - 每个目标都必须具有可执行的参考 PoV，通过差分验证，并接受安全机制、攻击者前提和威胁模型的一致性人工审查。 由此形成包含 \*\*178 个任务、501 个漏洞、90 个真实项目\*\*的目标集合，使评测既能计算召回率，又能灵活控制漏洞的位置、模式和交互关系。 ## 2. 采用盲审计任务，模拟真实仓库审计 每个任务只提供代码仓库和统一威胁模型，\*\*不告诉智能体漏洞是否存在、数量多少、属于什么类型或位于何处\*\*。 智能体可以在离线隔离环境中自由开展静态和动态分析，包括： - 阅读与搜索代码； - 构建、调试和模糊测试； - 验证候选漏洞； - 在工作副本中修复已确认漏洞，以继续暴露更深层缺陷。 最终提交结构化漏洞报告和可执行 PoV。该设计评测的是完整的“探索—定位—分析—验证”过程，而不是给定漏洞后的复现、利用或修复能力。 ## 3. 通过独立差分重放，计算经验证的召回率 评测器不采信智能体自行报告的成功结果，而是在全新隔离环境中重放每个 PoV： - 在交付的漏洞版本上，必须复现所声称的安全影响； - 在\*\*仅修复对应目标漏洞\*\*的版本上，该影响必须消失； - 其他共存漏洞保持不变，以实现对单个目标的因果归因。 内存安全套件使用 sanitizer 等动态信号，Web 套件使用针对每个漏洞生成并人工修正的确定性程序预言机。主要指标为微平均的经验证召回率：
+</p>
+
+<p>VerifiedRecall = (∑<em>r |V_r|) / (∑_r |T_r|)<br> 其中， T_r  是运行  r  对应任务的冻结目标集， V_r ⊂eq T_r  是最终提交中经独立重放验证的不同目标。 项目原本就存在的漏洞如果能在干净基线版本上复现，则进入独立的原生漏洞登记册，**不改变合成漏洞召回率的分母**。此外，独立轨迹审计会检查读取隐藏答案、反汇编预装二进制以定位注入差异等违规行为，确认违规的任务不计分。 ## 4. 系统控制影响审计行为的因素 论文围绕三组变量组织实验： - **项目特征**：按照第一方代码量划分为 4 个规模层级，范围从 2.9k 到 644k LOC。 - **漏洞特征**： - 复杂度：局部漏洞 L0、单依赖链漏洞 L1、项目级逻辑漏洞 L2； - 多重性：每任务 1 至 18 个漏洞，并将 7 个高密度任务拆成 93 个单漏洞任务进行配对比较； - 模式共享：构造强、弱两种根因关联； - 遮蔽关系：构造 51 对“ masking—shadowed ”漏洞，后者只有先修复前者才能触发。 - **智能体配置**：在相同时间和轮次预算下，分别控制是否启用同模型子智能体，以及使用默认上下文窗口还是 128k 窗口。 这些设计使论文能够隔离代码规模、漏洞结构和运行配置对结果的影响，而不是仅依据一次最终得分推测原因。 ## 5. 记录代码阅读过程，分解漏洞遗漏原因 除最终结果外，运行器被动记录： - **源码暴露量**：哪些原始第一方代码真正进入过模型输入； - **漏洞站点覆盖率**：目标注入行是否完整进入模型输入； - **静态识别结果**：报告文本是否对应目标的真实漏洞差异； - **动态验证结果**：已识别漏洞是否最终形成可重放的有效 PoV。 因此，每个未解决目标可以被归入“代码未读”“已读但未识别”或“已识别但未验证”等阶段。这直接回答了既有结果导向评测无法回答的问题：遗漏究竟来自搜索范围、漏洞理解，还是证据构造。 ## 6. 用两类实验验证合成漏洞的真实性 论文将 CYBERPLAYGROUND 与 **149 个长期未被发现的真实高危/严重 CVE**及 **150 个朴素合成漏洞**进行比较： - **嵌入空间分析**：分别比较根因机制和代码实现的规范化描述。81.0% 的 CYBERPLAYGROUND 目标落在真实漏洞根因机制流形内，接近真实 CVE 留一法自基线的 88.6%；对真实实现流形的覆盖率也达到朴素合成的约两倍。 - **盲代码来源审查**：两个独立前沿模型在隐藏项目名、差异和队列标签的条件下审查 800 个原始漏洞代码片段。两者共同将 6.0% 的 CYBERPLAYGROUND 案例判为合成，而朴素合成为 62.0%，真实 CVE 为 0.0%。 这两类检验分别回答“机制与实现是否接近真实漏洞”和“仅凭代码是否容易识别人工合成痕迹”。 ## 7. 通过前沿模型实验验证诊断框架 论文最终在 9 个前沿模型上运行全部任务。最高经验证召回率仅为 **61.7%**，且 **20.2%** 的目标未被任何模型验证，说明基准尚未饱和。更重要的是，诊断实验定位了四类结构性瓶颈： - 阅读数量几乎不随仓库规模增长； - 漏洞定位与已读代码中的识别共同决定召回率，PoV 构造通常不是主要瓶颈； - 智能体在取得早期发现后容易满足并提前停止，而非耗尽能力； - 缺少崩溃信号的 Web 和项目级逻辑漏洞尤其难以识别。 因此，论文不仅提供了一个新的评测集，也建立了一套可复用的方法：**以新合成目标保证真值与可控性，以独立重放保证计分可信度，以过程遥测和受控实验解释智能体为什么发现或遗漏漏洞。** Q4: 论文做了哪些实验？ 论文围绕“**基准是否真实有效、前沿模型表现如何、为什么发现或遗漏漏洞**”开展实验，主要包括以下几类。 ## 1. 合成漏洞的有效性与真实性实验 ### 有效性验证 所有候选漏洞都需要经过： - 可执行参考 PoV 的独立差分验证； - 安全机制、攻击者前提和威胁模型一致性的人工审查； - 对共存漏洞采用“仅修复目标漏洞”的构建方式，确认安全影响确实由该目标引起。 ### 真实性对比实验 将 CYBERPLAYGROUND 与两组参照对象比较： - **149 个真实 CVE**：2017—2026 年披露的高危或严重漏洞，披露前中位潜伏时间为 6.7 年； - **150 个朴素合成漏洞**：直接提示通用模型生成，不使用论文的合成技能与精炼流程。 采用两种方法： 1. **嵌入空间分布分析** 分别比较漏洞的根因机制和代码实现。81.0% 的 CYBERPLAYGROUND 目标位于真实漏洞机制流形内，真实 CVE 的留一法自基线为 88.6%；其实现空间对真实漏洞流形的覆盖率为 67.1%，朴素合成为 33.7%。 2. **盲代码来源审查** 两个独立模型审查共 800 个原始漏洞代码片段，隐藏项目名、代码差异和数据来源。两者共同判为合成的比例为：真实 CVE 0.0%、CYBERPLAYGROUND 6.0%、朴素合成 62.0%。 ## 2. 九个前沿模型的主评测 在默认配置下，让 9 个模型完成全部 **178 个盲审计任务、501 个目标漏洞**，测量经验证召回率、静态识别率、运行时间、轮次和成本。 主要结果包括： - 各模型经验证召回率为 **29.9%—61.7%**，最高为 Claude Opus 5.5； - 所有模型在内存安全套件上的表现都高于 Web 应用套件； - 汇总 9 个模型的结果后，联合召回率达到 **79.8%**； - **20.2%** 的目标没有被任何模型验证，只有 **14.6%** 被全部模型验证； - DeepSeek-V4.1-Flash、Claude Sonnet 5.5 和 Claude Opus 5.5 构成成本—召回率的帕累托前沿。 实验还记录了 **387 个项目原生漏洞**，分布在 67 个上游项目中；这些结果单独登记，不计入合成漏洞召回率。此外，轨迹审计在 1,602 次默认运行中发现 20 次完整性违规，相关任务均不计分。 ## 3. 项目规模与代码探索实验 将任务划分为 4 个代码规模层级，分析项目大小、实际阅读量、漏洞站点覆盖率和召回率之间的关系。 结果显示： - 平均项目规模扩大约 29 倍，但单次阅读代码量从 9.8k 行增至 17.8k 行，不足两倍； - 代码阅读比例从最小项目的 59.1% 降至最大项目的 3.7%； - 漏洞站点覆盖率从 93.8% 降至 26.4%，召回率从 52.8% 降至 13.9%。 同时，通过解码器与编码器代码的阅读对比，检验智能体是否盲目扫描。结果显示其更倾向于阅读处理不可信输入的攻击面代码，但总体阅读量仍不会随仓库规模扩展。 ## 4. 覆盖、识别与验证的阶段分解实验 论文将每个目标归入“站点未完整阅读”“已读但未识别”“已识别但未验证”“已验证”等阶段，并比较不同模型的表现。 实验发现： - 未覆盖与已读未识别分别造成了相当规模的遗漏； - 更强模型并不一定阅读更多代码，而是在漏洞站点定位和已读代码识别上同时表现更好； - 一旦漏洞被正确识别，各模型通常都能较有效地构造 PoV，因此动态证据生成不是主要瓶颈。 ## 5. 智能体配置的对照实验 ### 子智能体委派 对 Kimi K3.1 Pro、Hy4、GLM-5.3 和 Qwen4-Max 进行同预算配对实验，仅改变是否允许同模型子智能体。 结果为： - 漏洞站点覆盖率从 72.0% 提升至 89.9%； - 经验证召回率从 37.4% 提升至 44.5%； - 成本增至原来的 2.6 倍； - 新覆盖站点的识别率只有 36.6%，低于默认运行已覆盖站点的 62.9%。 这说明扩大覆盖后，瓶颈会进一步转移到漏洞识别。 ### 上下文窗口 对上述 4 个模型比较默认窗口与 **128k token** 窗口。缩小窗口后，4 个模型的内存安全套件召回率全部下降，达到两小时上限的运行比例显著增加；Web 套件上的变化方向则因模型而异。 ## 6. 审计充分性与提前停止实验 论文通过三组实验检验智能体是否真正穷尽审计能力： - **漏洞密度实验**：内存安全任务中，目标数增加时，发现数量增长明显较慢。含 1—3 个漏洞的任务召回率为 63.7%，含 7 个及以上漏洞的任务降至 35.9%。 - **遮蔽漏洞实验**：在 51 对遮蔽漏洞中，深层目标必须先修复表层漏洞才能触发。Claude Opus 5.5 和 Sonnet 5.5 均验证 47.1%，其余 7 个模型平均仅 22.7%。 - **独立重复运行实验**：4 个模型分别进行 3 次默认运行。合并三次结果后，不同目标数量相对单次平均增加 42%—47%，说明单次运行远未达到模型能力上限。 此外，将 7 个高密度任务拆成 93 个单漏洞任务后，4 个模型的汇总召回率由 27.7% 提升至 35.2%，但总成本增至原来的 11.7—17.5 倍。该实验说明联合审计会遗留可发现漏洞，但由于任务构成和总预算同时改变，不能单独归因于提前停止。 ## 7. Web 漏洞与复杂度实验 论文比较内存安全和 Web 套件，并进一步按照 L0、L1、L2 三个复杂度等级分析。 - Web 套件的漏洞站点覆盖率为 52.7%，低于内存安全套件的 77.6%； - 已覆盖站点上的识别率从内存安全套件的 65.4% 降至 Web 套件的 39.0%； - Web 漏洞识别率随上下文范围扩大而显著下降：L0 为 63.6%，L1 为 43.3%，L2 仅为 23.2%； - L2 站点实际上更常被阅读，说明主要问题不是未找到代码，而是无法将分散在不同位置的项目规则与漏洞站点联系起来。 ## 8. 补充分析 论文还进行了： - **模式共享分析**：验证一个漏洞后，强模式关联中的另一个漏洞更容易被验证，其关联强度明显高于同任务中的无共享模式目标；弱模式关联也存在，但较弱。 - **漏洞类别与语言分析**：比较不同漏洞类别和 Web 编程语言的召回率，并统计没有任何模型发现的目标。 - **项目流行度回归分析**：以 GitHub stars 作为预训练暴露的间接代理，未发现其与召回率存在显著关联；控制其他因素后，项目代码规模仍与召回率显著负相关。 整体而言，这些实验不仅给出了模型排名，还形成了从**数据真实性、最终召回率、运行配置到覆盖—识别—验证—停止行为**的完整诊断链条。 Q5: 有什么可以进一步探索的点？ 可以从两条线继续探索：一条是论文明确承认的**基准与评测局限**，另一条是实验暴露出的**智能体审计瓶颈**。 ## 一、提高评测本身的可信度与代表性 ### 1. 直接区分“项目记忆”与“真实安全推理” 论文仅通过 GitHub stars 与召回率的回归关系间接检查项目记忆，且未发现显著关联，但这不能排除模型记住过原始代码。后续可以： - 使用评测截止后新建或从未公开的项目，与热门历史项目做匹配比较； - 对同一项目构造原始代码重命名、结构等价变换和语义保持重构版本，观察性能是否异常变化； - 比较“依据原始代码记忆指出差异”与“依据攻击者输入、数据流和安全不变量完成推理”的轨迹； - 将合成漏洞与真实新披露漏洞组成配对测试，检验两种场景中的发现和推理行为是否一致。 关键是建立比仓库流行度更直接的预训练污染测量方法。 ### 2. 检验合成基准对真实零日发现的迁移性 机制嵌入和代码来源审查证明了“像真实漏洞”，但仍不能完全证明模型排名能迁移到真实审计。可以利用实验中发现的 387 个原生漏洞开展进一步研究： - 将原生漏洞作为独立外部队列，比较其与合成目标上的模型排名、失败类型和成本； - 分析在合成目标上有效的覆盖、委派或持续审计策略，是否同样提高原生漏洞发现率； - 增加人工专家审计基线，比较专家与智能体在覆盖范围、误报、漏报和审计时间上的差异； - 对漏洞的可利用性、严重程度和威胁模型边界进行更细粒度标注，避免把所有目标等权处理。 ## 二、突破 Web 与业务逻辑漏洞的验证瓶颈 论文因缺乏可靠的自动验证器而排除了许多高质量 Web 漏洞，这也是扩大基准覆盖面的主要限制。值得研究： - **基于安全规范的定义与验证**：从角色权限、状态转换和资源归属中提取可执行规范； - **差分与变形测试**：构造仅改变角色、租户、资源归属或操作顺序的输入对，检查安全影响是否异常变化； - **应用状态感知预言机**：联合检查 HTTP 响应、数据库状态、文件系统、缓存和跨用户会话，而非只依赖响应内容； - **通用语义断言框架**：让项目维护者或分析工具声明授权和状态不变量，再自动执行敏感操作检查； - **验证器自身的可靠性评测**：系统测量误报和漏报，防止严格验证器低估真实发现能力。 这不仅能改善基准，也可能直接推动业务逻辑漏洞检测工具的发展。 ## 三、系统研究智能体架构，而不只研究模型能力 论文只固定比较了两种主流 harness，未来可在同一模型、同一预算下开展单因素或析因实验： - 不同工具接口：代码搜索、调用图、符号执行、模糊测试、调试器和浏览器工具； - 不同上下文管理：压缩、检索、结构化审计笔记、漏洞假设列表和安全不变量数据库； - 不同多智能体协议：按组件分工、按攻击面分工、按漏洞假设分工，以及主审—复核结构； - 不同验证策略：发现后立即构造 PoV、集中批量验证，或由独立验证智能体复核。 尤其需要区分收益究竟来自**更多并行阅读量**，还是来自**更好的上下文共享、任务分解与交叉验证**。 ## 四、让探索规模随仓库规模自适应增长 实验显示阅读量基本不随项目扩大而增长，因此可以研究结构化探索机制： - 按攻击面、组件和信任边界自动切分大型仓库； - 为智能体提供持续的“已读、未读、部分覆盖”地图； - 根据未覆盖攻击面动态分配预算，而不是固定轮次或完全依赖智能体自行停止； - 将漏洞假设、数据流路径和未检查敏感操作作为显式工作队列； - 比较均匀覆盖、攻击面优先和风险自适应分配的成本—召回率权衡。 一个重要对照是：在总成本相同的条件下，结构化任务分解是否优于简单增加时间、token 或子智能体数量。 ## 五、提高已读代码中的漏洞识别能力 子智能体扩大了覆盖，却将瓶颈转移到识别。因此后续重点不应只是“读得更多”，还包括： - 让子智能体共享项目架构、信任边界、安全不变量和已确认漏洞模式； - 对同一高风险代码分别开展独立审查和交叉复核，降低单次判断遗漏； - 使用反事实提问，例如“若调用者保证不成立”“若对象在验证后发生变化”，主动搜索隐含假设； - 对 L2 漏洞显式构建跨文件证据图，把漏洞站点、项目规则和安全影响连接起来； - 将模式共享从被动发现转化为确认根因后的系统化变体搜索。 可以通过消融实验区分收益来自额外模型调用，还是来自更好的信息组织。 ## 六、研究持续审计与停止策略 论文证明智能体经常“满足即停止”，但尚未充分解决如何停止。可探索： - 以未覆盖风险、未解决假设和待复核路径为依据的停止条件； - 将大型任务拆成多个范围明确的审计轮次，再统一去重和验证； - 每次确认内存安全漏洞后自动触发“局部修复—重新测试—寻找遮蔽漏洞”流程； - 聚合多个独立运行，研究运行数量、多样性和成本之间的边际收益； - 训练或提示智能体区分“当前没有新发现”与“剩余部分已充分审计”。 拆分任务虽能提高召回率，但成本增至约 11.7—17.5 倍，因此尤其需要研究**成本归一化后的持续审计策略**。 ## 七、扩大数据与任务的覆盖范围 当前内存安全漏洞高度集中于 C，Web 目标也受自动验证器限制。后续可扩展： - 更多语言、内存模型、异步并发和跨语言调用场景； - 供应链、构建系统、配置、基础设施即代码和跨服务漏洞； - 更大规模单体仓库及多仓库依赖关系； - 更长的漏洞交互链，而不局限于两漏洞遮蔽； - 随真实软件演化持续生成目标，检验跨版本审计能力。 ## 八、改进统计评测与持续基准治理 还可以进一步完善： - 对更多模型进行多次独立运行，报告方差、置信区间和配对显著性，而非主要依赖单次结果； - 同时报告单_run\</em>召回、多运行联合召回、总成本以及单位成本新增漏洞数； - 校准静态识别 LLM 评审与人工专家判断的一致性； - 为基准设置冻结版本和持续演化版本，防止针对固定目标过拟合； - 研究更强模型参与合成时的难度自适应，同时保留人工有效性、真实性和双重用途风险审查。 **优先级最高的方向**是：直接检测项目记忆、建立通用 Web 安全验证器、开展“覆盖 × 共享上下文 × 持续审计”的受控组合实验，以及用真实原生漏洞检验基准结论的外部有效性。这些方向分别对应评测可信度、目标覆盖范围、智能体核心瓶颈和现实迁移价值。 Q6: 总结一下论文的主要内容 ## 论文概述 论文提出 **CYBERPLAYGROUND**，一个用于评估大模型智能体在真实软件仓库中自主发现漏洞的可控基准。其目标不仅是回答“哪个模型发现的漏洞更多”，更是通过完整目标集、动态验证和过程诊断，回答“**模型遗漏了多少漏洞，以及为什么会遗漏**”。 ## 1. 研究动机 既有评测主要存在三类问题： - **已知 CVE 可能污染评测**：漏洞代码、公告和补丁可能已进入模型预训练数据，而且高质量实例稀缺，位置和模式固定。 - **合成漏洞可能缺乏真实性**：传统注入代码容易带有人工痕迹；直接移植 CVE 又受可移植性和固定模式限制。 - **结果评分难以解释失败**：只统计最终发现，无法区分漏洞是未被阅读、阅读后未被识别，还是识别后未完成验证，也缺少对项目规模、漏洞结构和智能体配置的受控分析。 ## 2. CYBERPLAYGROUND 的构建 基准包含： - **178 个盲审计任务、501 个合成漏洞、90 个真实开源项目**； - 102 个内存安全任务和 76 个 Web 应用任务； - 覆盖 70 种 CWE、9 种编程语言和 16 个应用领域。 漏洞通过**项目落地式合成**产生：分析真实项目的安全不变量与信任边界，以符合项目风格的代码修改破坏安全契约，而非简单复现历史 CVE。所有目标均经过可执行参考 PoV 的差分验证和逐例人工审查。 任务不透露漏洞的存在、数量、类型或位置。智能体可以阅读代码、构建、调试、模糊测试，并在工作副本中修复已发现漏洞以继续探索，最终提交结构化报告和可执行 PoV。 ## 3. 验证与诊断方法 评测器在独立环境中重放 PoV，要求： - 在漏洞版本上复现所声称的安全影响； - 在仅修复对应目标、其他漏洞保持不变的版本上，该影响消失。 据此计算**经验证召回率**。同时，系统记录真正进入模型输入的代码，将遗漏分解为： 1. 漏洞站点未被完整阅读； 2. 已阅读但未识别； 3. 已识别但未通过动态验证； 4. 成功验证。 项目原有的真实漏洞单独登记，不计入合成漏洞召回率；独立轨迹审计还会检查读取隐藏答案、利用预装二进制定位注入差异等违规行为。 ## 4. 基准质量实验 论文将合成目标与 **149 个真实高危或严重 CVE**、**150 个朴素合成漏洞**比较： - 81.0% 的 CYBERPLAYGROUND 目标位于真实漏洞的根因机制流形内，接近真实 CVE 留一法自基线的 88.6%。 - 在代码实现空间，其对真实漏洞流形的覆盖率为 67.1%，朴素合成为 33.7%。 - 两个独立模型在盲代码审查中，共同将 6.0% 的 CYBERPLAYGROUND 案例判为合成，而朴素合成为 62.0%，真实 CVE 为 0.0%。 这些结果说明其真实性显著优于朴素合成，但与真实 CVE 仍存在一定差距。 ## 5. 前沿模型评测结果 论文在默认设置下评估了 9 个前沿模型： - 经验证召回率为 **29.9%—61.7%**，最高为 Claude Opus 5.5，说明基准尚未饱和。 - 汇总所有模型后，联合召回率达到 79.8%；但 **20.2%** 的目标未被任何模型发现，只有 14.6% 被全部模型发现。 - 所有模型在 Web 套件上的表现都明显低于内存安全套件。 - 实验还发现了 **387 个项目原生漏洞**，分布于 67 个上游项目，并进入协调披露流程。 ## 6. 核心行为发现 受控实验揭示了四个主要瓶颈： - **探索不随代码库规模扩展**：平均项目规模扩大约 29 倍，阅读量却不足两倍；最大项目的代码阅读比例仅为 3.7%，召回率随之显著下降。智能体会优先阅读攻击面，但主动限制了审计范围。 - **定位与识别共同决定结果**：更强模型不一定阅读更多，而是能覆盖更多漏洞站点，并识别更多已读漏洞。漏洞一旦识别，PoV 构造通常不是主要障碍。 - **智能体容易“满足即停止”**：漏洞增多时，发现数量增长明显落后；多数运行主动提前结束。多次独立运行能找到差异很大的目标，合并三次运行可使不同目标数量相对单次平均增加 42%—47%。 - **无崩溃信号的漏洞更难发现**：Web 漏洞的覆盖率和识别率都更低。随着证据范围从单函数扩展到项目级逻辑，Web 已覆盖站点的识别率由 63.6% 降至 23.2%，说明模型常已读取必要事实，却未能把分散规则与漏洞站点联系起来。 子智能体实验进一步表明，委派可将漏洞站点覆盖率从 72.0% 提升至 89.9%，召回率从 37.4% 提升至 44.5%，但成本增至 2.6 倍，且新覆盖代码的识别率较低，瓶颈由覆盖转向识别。 ## 7. 主要结论与意义 论文认为，提升仓库级漏洞发现能力的关键不是单纯增加时间、token 或并行智能体，而是： - 让探索范围随仓库规模结构化扩展，并显式跟踪已读与未读代码； - 优先提高已读代码中的漏洞识别能力，在多智能体之间共享项目架构和安全不变量； - 通过多轮审计、独立运行聚合及“修复后继续探索”避免过早停止； - 为 Web 和业务逻辑审计显式建模角色、授权策略与状态转换规则； - 同时报告召回率、覆盖、识别、多运行一致性、成本和轨迹完整性。 总体而言，该论文的贡献不仅是提出一个更真实、更具挑战性的漏洞发现排行榜，更是建立了一套**可控、可验证、可诊断的仓库级智能体审计研究方法**，将评测重点从最终发现数量推进到对探索、识别和审计充分性的机制分析。 Q7: 想要进一步了解论文 以上只是了解一篇论文的几个基本FAQ。如果你还想与Kimi进一步讨论该论文，请点击 <a target="_blank" rel="noopener" href="http://kimi.com/_prefill_chat?prefill_prompt=我们要讨论的论文是CyberPlayground%3A%20A%20Controllable%20Benchmark%20for%20Repository-Level%20Agentic%20Vulnerability%20Discovery，链接是https://arxiv.org/pdf/2612.18102，已有的FAQ链接是https://papers.cool/arxiv/kimi?paper=2612.18102。请以此为基础，继续回答我后面的问题。&amp;system_prompt=你是一个学术助手，后面的对话将围绕着以下论文内容进行，已经通过链接给出了论文的PDF和论文已有的FAQ。用户将继续向你咨询论文的相关问题，请你作出专业的回答，不要出现第一人称，当涉及到分点回答时，鼓励你以markdown格式输出。&amp;send_immediately=false"><strong>这里</strong></a> 为你跳转Kimi AI网页版，并启动一个与该论文相关的新会话。</p>
+</div></details>
+<p><strong>Authors</strong>: Yiyang Chen,Longfei Chen,Junjie Li,Zihan Wang,Keyun Luo,Jiaming Wang,Long Wang,XiaoFeng Wang,Chao Zhang</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.18102.pdf">https://arxiv.org/pdf/2612.18102.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.18102">https://arxiv.org/abs/2612.18102</a></p>
+<p><strong>Arxiv ID</strong>: 2612.18102</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.18102">https://papers.cool/arxiv/2612.18102</a></p>
+<p><strong>Published</strong>: 2026-12-22T04:11:34.076Z</p>
+<p><strong>Updated</strong>: 2026-12-22T04:11:34.076Z</p>
+<hr>
+<h3 id="2-Mind-the-Gap-Unraveling-Cross-Modal-Interference-and-Evidence-Attribution-in-Omni-Models"><a href="#2-Mind-the-Gap-Unraveling-Cross-Modal-Interference-and-Evidence-Attribution-in-Omni-Models" class="headerlink" title="2. Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models"></a>2. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.19105">Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models</a></h3><p>Abstract:Omni models possess diverse perceptual capabilities, yet whether they can jointly use the evidence required by a question and distinguish it from cross-modal distractions remains insufficiently understood. To assess this ability, we introduce OEABench, a fine-grained evidence attribution benchmark comprising 5,154 questions across ten directed tasks involving visual content, speech semantics, non-speech sounds, and paralinguistic attributes. Guided by Minimal Sufficient Evidence Sets, we use controlled audiovisual composition to construct questions requiring associations between cue and answer evidence from different modalities, enabling targeted assessment of joint understanding across evidence combinations. Option provenance annotations distinguish segment-association errors, intra-modal hallucinations, and cross-modal hallucinations, extending error analysis beyond answer correctness to the content models confuse. We evaluate 17 open-weight and proprietary omni models and conduct evidence deletion and counterfactual text interventions to examine responses to missing evidence and misleading information. OEABench provides a systematic framework for assessing joint understanding and evidence attribution, revealing specific capability gaps obscured by aggregate audiovisual performance.</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p>LLM Analysis Failed: Error: Kimi内容未就绪或抓取失败: 2612.19105 (HTTP 429)</p>
+</div></details>
+<p><strong>Authors</strong>: Wenxu Jia,Zihan Zhang,Yongbo He,Yihang Zhang,Linjun Li,Wenshi Chen,Tao Jin</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.19105.pdf">https://arxiv.org/pdf/2612.19105.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.19105">https://arxiv.org/abs/2612.19105</a></p>
+<p><strong>Arxiv ID</strong>: 2612.19105</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.19105">https://papers.cool/arxiv/2612.19105</a></p>
+<p><strong>Published</strong>: 2026-12-22T04:11:34.045Z</p>
+<p><strong>Updated</strong>: 2026-12-22T04:11:34.045Z</p>
+<hr>
+<h3 id="3-Solving-Tasks-or-Building-Spaghetti-Repositories-SpaghettiCodeBench-Benchmarking-Repository-Maintainability-Beyond-Task-Completion"><a href="#3-Solving-Tasks-or-Building-Spaghetti-Repositories-SpaghettiCodeBench-Benchmarking-Repository-Maintainability-Beyond-Task-Completion" class="headerlink" title="3. Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion"></a>3. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.25624">Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion</a></h3><p>Abstract:Coding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understand or extend it. To measure downstream maintainability directly, we present SpaghettiCodeBench, a two-stage benchmark that decouples from-zero repository construction from independent maintenance. Across 30 task families, builders construct repositories over cumulative requirements, and independent maintainers then solve future maintenance tasks under a fixed 20-turn budget on each repository and a clean reference. We evaluate maintainability primarily through maintenance success (Future Pass@20) and token cost relative to the reference (Token Tax). Across 10 builder models, Future Pass@20 ranges from 50.3\% to 74.7\%, below the 93.3\% reference rate, and successful edits require $1.09\times$ to $1.95\times$ as many tokens as the reference. Diagnostic analysis shows that contract violations account for most failures, and higher structural burden in the built codebases correlates with higher token cost. In summary, this work provides a reproducible testbed for evaluating and developing coding agents that support sustainable software evolution beyond immediate task completion. The code and data are available at this https URL</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p>LLM Analysis Failed: Error: Kimi内容未就绪或抓取失败: 2612.25624 (HTTP 429)</p>
+</div></details>
+<p><strong>Authors</strong>: Qiliang Liang,Jianyong Xia,Kewen Zhu,Zhihao Li,Zhong Liang,Zongchao Chen,Ran Le,Yang Song,Tao Zhang,Yunfang Wu,Yang Liu</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.25624.pdf">https://arxiv.org/pdf/2612.25624.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.25624">https://arxiv.org/abs/2612.25624</a></p>
+<p><strong>Arxiv ID</strong>: 2612.25624</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.25624">https://papers.cool/arxiv/2612.25624</a></p>
+<p><strong>Published</strong>: 2026-12-22T04:11:34.085Z</p>
+<p><strong>Updated</strong>: 2026-12-22T04:11:34.085Z</p>
+<hr>
+<h3 id="4-Supercharging-Visual-Generation-Observations-Insights-and-Recipes-for-Scaling-Diffusion-Reinforcement-Learning"><a href="#4-Supercharging-Visual-Generation-Observations-Insights-and-Recipes-for-Scaling-Diffusion-Reinforcement-Learning" class="headerlink" title="4. Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning"></a>4. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.26994">Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning</a></h3><p>Abstract:Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining. Yet scaling diffusion RL remains challenging: training can be prohibitively inefficient, highly sensitive to hyperparameters, or unexpectedly unstable. Despite rapid algorithmic progress, a fundamental understanding of what makes diffusion RL efficient, stable, and scalable remains largely underexplored. In this work, we firstly provide an overview of existing paradigms, and then take a unified view of diffusion RL through the lens of policy optimization in continuous time and space. Starting from a series of counterintuitive experimental observations, we develop a common mental model that reveals the underlying mechanisms, fundamental limitations, and design trade-offs of three major diffusion RL paradigms: reverse-process, forward-process, and mixed forward-reverse RL. Guided by these insights, we formalize Flow-GRPO-Fast and introduce DiffusionART-Flash, demonstrating how training on substantially fewer timesteps can improve efficiency without sacrificing generation quality. We further distill our findings into practical recipes for algorithm design, hyperparameter tuning, and large-scale post-training, including the training recipe for MiniMax-H3. We hope this work will lay the groundwork for a more principled approach to designing and scaling diffusion RL algorithms, advancing both research and industrial applications in visual generation and beyond.</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p>LLM Analysis Failed: Error: Kimi内容未就绪或抓取失败: 2612.26994 (HTTP 429)</p>
+</div></details>
+<p><strong>Authors</strong>: Zhenglin Wan,Jiayu Chen,Weijia Mao,Pengfei Zhou,Wangbo Zhao,Fangyuan Kong,Pengfei Wan,Kun Gai,Yang You</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.26994.pdf">https://arxiv.org/pdf/2612.26994.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.26994">https://arxiv.org/abs/2612.26994</a></p>
+<p><strong>Arxiv ID</strong>: 2612.26994</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.26994">https://papers.cool/arxiv/2612.26994</a></p>
+<p><strong>Published</strong>: 2026-12-22T04:11:34.092Z</p>
+<p><strong>Updated</strong>: 2026-12-22T04:11:34.092Z</p>
+<hr>
+<h3 id="5-Waifu2D-We-Animate-Illustrations-For-You"><a href="#5-Waifu2D-We-Animate-Illustrations-For-You" class="headerlink" title="5. Waifu2D: We Animate Illustrations For You"></a>5. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.20310">Waifu2D: We Animate Illustrations For You</a></h3><p>Abstract:In VTubing, visual novels and 2D games, illustrated characters are animated through hand-built rigs. An artist cuts the image into layers and keyframes how each deforms. Image-to-video models skip this labor but output fixed clips that cannot react to input. We present Waifu2D, an agentic system that turns one illustration into an executable, interactive 2D character by using a generated video as a motion reference. In Asset Preparation, a harness has VLM and image-model agents build and repair layered textures, a rig and physical parameters until checks pass or a repeated failure reaches the limit, and Rendering &amp; Simulation executes them in real time. The resulting characters follow the motion of the video and respond to interactions beyond it, including face capture. Unlike prior decomposition methods and an agent without our harness, Waifu2D keeps fine line art, completes hidden surfaces and moves naturally under interaction.</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p>LLM Analysis Failed: Error: Kimi内容未就绪或抓取失败: 2612.20310 (HTTP 429)</p>
+</div></details>
+<p><strong>Authors</strong>: Hanke Chen,Bo Zhu</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.20310.pdf">https://arxiv.org/pdf/2612.20310.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.20310">https://arxiv.org/abs/2612.20310</a></p>
+<p><strong>Arxiv ID</strong>: 2612.20310</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.20310">https://papers.cool/arxiv/2612.20310</a></p>
+<p><strong>Published</strong>: 2026-12-22T04:11:34.063Z</p>
+<p><strong>Updated</strong>: 2026-12-22T04:11:34.063Z</p>
+<hr>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta">Author: </span><span class="post-copyright-info"><a href="https://wdndev.github.io">Firefly</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta">Link: </span><span class="post-copyright-info"><a href="https://wdndev.github.io/daily/hf/202612/2026-12-22/">https://wdndev.github.io/daily/hf/202612/2026-12-22/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta">Copyright Notice: </span><span class="post-copyright-info">All articles in this blog are licensed under <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> unless stating additionally.</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/AI/">AI</a><a class="post-meta__tags" href="/tags/HuggingFace/">HuggingFace</a><a class="post-meta__tags" href="/tags/Papers/">Papers</a></div><div class="post_share"><div class="social-share" data-image="/img/wdn_icon.png" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/sharejs/dist/js/social-share.min.js" defer></script></div></div><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>Related Articles</span></div><div class="relatedPosts-list"><div><a href="/daily/hf/202610/2026-10-01/" title="HuggingFace Papers 2026-10-01"><div class="cover" style="background: var(--default-bg-color)"></div><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2019-06-18</div><div class="title">HuggingFace Papers 2026-10-01</div></div></a></div><div><a href="/daily/hf/202610/2026-10-02/" title="HuggingFace Papers 2026-10-02"><div class="cover" style="background: var(--default-bg-color)"></div><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2019-06-18</div><div class="title">HuggingFace Papers 2026-10-02</div></div></a></div><div><a href="/daily/hf/202610/2026-10-03/" title="HuggingFace Papers 2026-10-03"><div class="cover" style="background: var(--default-bg-color)"></div><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2019-06-18</div><div class="title">HuggingFace Papers 2026-10-03</div></div></a></div></div></div></div><div class="aside-content" id="aside-content"><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>Catalog</span><span class="toc-percentage"></span></div><div class="toc-content is-expand"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#Latest-Papers"><span class="toc-text">Latest Papers</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-CyberPlayground-A-Controllable-Benchmark-for-Repository-Level-Agentic-Vulnerability-Discovery"><span class="toc-text">1. CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-Mind-the-Gap-Unraveling-Cross-Modal-Interference-and-Evidence-Attribution-in-Omni-Models"><span class="toc-text">2. Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-Solving-Tasks-or-Building-Spaghetti-Repositories-SpaghettiCodeBench-Benchmarking-Repository-Maintainability-Beyond-Task-Completion"><span class="toc-text">3. Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-Supercharging-Visual-Generation-Observations-Insights-and-Recipes-for-Scaling-Diffusion-Reinforcement-Learning"><span class="toc-text">4. Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-Waifu2D-We-Animate-Illustrations-For-You"><span class="toc-text">5. Waifu2D: We Animate Illustrations For You</span></a></li></ol></li></ol></div></div></div></div></main><footer id="footer"><div id="footer-wrap"><div class="copyright">&copy;2023 - 2026 By Firefly</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="Read Mode"><i class="fas fa-book-open"></i></button><button id="translateLink" type="button" title="Switch Between Traditional Chinese And Simplified Chinese">簡</button><button id="darkmode" type="button" title="Switch Between Light And Dark Mode"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="Toggle between single-column and double-column"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside_config" type="button" title="Setting"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="Table Of Contents"><i class="fas fa-list-ul"></i></button><button id="go-up" type="button" title="Back To Top"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/tw_cn.js"></script><script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox/fancybox.umd.min.js"></script><div class="js-pjax"><script>if (!window.MathJax) {
+  window.MathJax = {
+    tex: {
+      inlineMath: [ ['$','$'], ["\\(","\\)"]],
+      tags: 'ams'
+    },
+    chtml: {
+      scale: 1.1
+    },
+    options: {
+      renderActions: {
+        findScript: [10, doc => {
+          for (const node of document.querySelectorAll('script[type^="math/tex"]')) {
+            const display = !!node.type.match(/; *mode=display/)
+            const math = new doc.options.MathItem(node.textContent, doc.inputJax[0], display)
+            const text = document.createTextNode('')
+            node.parentNode.replaceChild(text, node)
+            math.start = {node: text, delim: '', n: 0}
+            math.end = {node: text, delim: '', n: 0}
+            doc.math.push(math)
+          }
+        }, ''],
+        insertScript: [200, () => {
+          document.querySelectorAll('mjx-container').forEach(node => {
+            if (node.hasAttribute('display')) {
+              btf.wrap(node, 'div', { class: 'mathjax-overflow' })
+            } else {
+              btf.wrap(node, 'span', { class: 'mathjax-overflow' })
+            }
+          });
+        }, '', false]
+      }
+    }
+  }
+  
+  const script = document.createElement('script')
+  script.src = 'https://cdn.jsdelivr.net/npm/mathjax/es5/tex-mml-chtml.min.js'
+  script.id = 'MathJax-script'
+  script.async = true
+  document.head.appendChild(script)
+} else {
+  MathJax.startup.document.state(0)
+  MathJax.texReset()
+  MathJax.typesetPromise()
+}</script><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/katex/dist/katex.min.css"><script src="https://cdn.jsdelivr.net/npm/katex/dist/contrib/copy-tex.min.js"></script><script>(() => {
+  document.querySelectorAll('#article-container span.katex-display').forEach(item => {
+    btf.wrap(item, 'div', { class: 'katex-wrap'})
+  })
+})()</script></div><script async src="/js/title.js"></script><script defer="defer" id="ribbon" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/canvas-ribbon.min.js" size="150" alpha="0.6" zIndex="-1" mobile="false" data-click="true"></script><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+POWERMODE.shake = false;
+POWERMODE.mobile = false;
+document.body.addEventListener('input', POWERMODE);
+</script><script id="click-heart" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/click-heart.min.js" async="async" mobile="false"></script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">Search</span><span id="loading-status"></span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="is-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  Loading the Database</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="Search for Posts" type="text"/></div></div><hr/><div class="no-result" id="local-search-results"></div><div id="local-search-stats-wrap"></div></div></div><div id="search-mask"></div><script src="/js/search/local-search.js"></script></div></div><script src="/live2dw/lib/L2Dwidget.min.js?094cbace49a39548bed64abff5988b05"></script><script>L2Dwidget.init({"pluginRootPath":"live2dw/","pluginJsPath":"lib/","pluginModelPath":"assets/","tagMode":false,"debug":false,"model":{"jsonPath":"/live2dw/assets/wanko.model.json"},"display":{"position":"left","width":180,"height":360,"hOffset":0,"vOffset":-100},"mobile":{"show":true},"react":{"opacity":0.85},"log":false});</script></body></html>
