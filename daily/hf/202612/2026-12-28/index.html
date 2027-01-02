@@ -1,0 +1,256 @@
+<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>HuggingFace Papers 2026-12-28 | 37.2° Blog</title><meta name="author" content="Firefly"><meta name="copyright" content="Firefly"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="数据来源：HuggingFace Papers  Latest Papers1. Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a TraitAbstract:Language models leave hidden traces of their traits in data tha">
+<meta property="og:type" content="article">
+<meta property="og:title" content="HuggingFace Papers 2026-12-28">
+<meta property="og:url" content="https://wdndev.github.io/daily/hf/202612/2026-12-28/index.html">
+<meta property="og:site_name" content="37.2° Blog">
+<meta property="og:description" content="数据来源：HuggingFace Papers  Latest Papers1. Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a TraitAbstract:Language models leave hidden traces of their traits in data tha">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://wdndev.github.io/img/wdn_icon.png">
+<meta property="article:published_time" content="2019-06-17T16:00:00.000Z">
+<meta property="article:modified_time" content="2027-01-02T03:41:24.690Z">
+<meta property="article:author" content="Firefly">
+<meta property="article:tag" content="AI">
+<meta property="article:tag" content="HuggingFace">
+<meta property="article:tag" content="Papers">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://wdndev.github.io/img/wdn_icon.png"><link rel="shortcut icon" href="/img/wdn_icon.png"><link rel="canonical" href="https://wdndev.github.io/daily/hf/202612/2026-12-28/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox/fancybox.min.css" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search/.xml","preload":false,"top_n_per_article":1,"unescape":false,"languages":{"hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found"}},
+  translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"簡"},
+  noticeOutdate: undefined,
+  highlight: {"plugin":"highlighjs","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":400},
+  copy: {
+    success: 'Copy successfully',
+    error: 'Copy error',
+    noSupport: 'The browser does not support'
+  },
+  relativeDate: {
+    homepage: true,
+    post: true
+  },
+  runtime: 'days',
+  dateSuffix: {
+    just: 'Just',
+    min: 'minutes ago',
+    hour: 'hours ago',
+    day: 'days ago',
+    month: 'months ago'
+  },
+  copyright: {"limitCount":100,"languages":{"author":"Author: Firefly","link":"Link: ","source":"Source: 37.2° Blog","info":"Copyright is owned by the author. For commercial reprints, please contact the author for authorization. For non-commercial reprints, please indicate the source."}},
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  source: {
+    justifiedGallery: {
+      js: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.js',
+      css: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.css'
+    }
+  },
+  isPhotoFigcaption: false,
+  islazyload: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: true,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: 'HuggingFace Papers 2026-12-28',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2027-01-02 11:41:24'
+}</script><noscript><style type="text/css">
+  #nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
+
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }
+</style></noscript><script>(win=>{
+    win.saveToLocal = {
+      set: function setWithExpiry(key, value, ttl) {
+        if (ttl === 0) return
+        const now = new Date()
+        const expiryDay = ttl * 86400000
+        const item = {
+          value: value,
+          expiry: now.getTime() + expiryDay,
+        }
+        localStorage.setItem(key, JSON.stringify(item))
+      },
+
+      get: function getWithExpiry(key) {
+        const itemStr = localStorage.getItem(key)
+
+        if (!itemStr) {
+          return undefined
+        }
+        const item = JSON.parse(itemStr)
+        const now = new Date()
+
+        if (now.getTime() > item.expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return item.value
+      }
+    }
+  
+    win.getScript = url => new Promise((resolve, reject) => {
+      const script = document.createElement('script')
+      script.src = url
+      script.async = true
+      script.onerror = reject
+      script.onload = script.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        script.onload = script.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(script)
+    })
+  
+    win.getCSS = (url,id = false) => new Promise((resolve, reject) => {
+      const link = document.createElement('link')
+      link.rel = 'stylesheet'
+      link.href = url
+      if (id) link.id = id
+      link.onerror = reject
+      link.onload = link.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        link.onload = link.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(link)
+    })
+  
+      win.activateDarkMode = function () {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      win.activateLightMode = function () {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+          if (t === 'dark') activateDarkMode()
+          else if (t === 'light') activateLightMode()
+        
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+    const detectApple = () => {
+      if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+    })(window)</script><link rel="stylesheet" href="/css/background.css"><meta name="generator" content="Hexo 7.3.0"></head><body><div id="web_bg"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src="/img/wdn_icon.png" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"/></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">Articles</div><div class="length-num">459</div></a><a href="/tags/"><div class="headline">Tags</div><div class="length-num">23</div></a><a href="/categories/"><div class="headline">Categories</div><div class="length-num">15</div></a></div><hr/><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> Content</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/paper_reading/pr_content"><i class="fa-fw fas fa-newspaper"></i><span> Paper</span></a></li><li><a class="site-page child" href="/llms/llms_idx"><i class="fa-fw fa-regular fa-bookmark"></i><span> LLMs</span></a></li><li><a class="site-page child" href="/jupyter"><i class="fa-fw fa-solid fa-file"></i><span> Jupyter</span></a></li><li><a class="site-page child" href="/dsa/dsa_idx"><i class="fa-fw fas fa-tree"></i><span> Algorithm</span></a></li><li><a class="site-page child" href="/program_language/pl_idx"><i class="fa-fw fas fa-code"></i><span> PLs</span></a></li></ul></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-calendar-days"></i><span> Daily</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/daily/github/index"><i class="fa-fw fas fa-arrow-trend-up"></i><span> Github</span></a></li><li><a class="site-page child" href="/daily/hot_news/index"><i class="fa-fw fas fa-brands fa-message"></i><span> HotNews</span></a></li><li><a class="site-page child" href="/daily/hf/index"><i class="fa-fw fas fa-face-smile"></i><span> HF</span></a></li><li><a class="site-page child" href="/daily/domain/index"><i class="fa-fw fas fa-book-open"></i><span> Arxiv</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="not-top-img fixed" id="page-header"><nav id="nav"><span id="blog-info"><a href="/" title="37.2° Blog"><span class="site-name">37.2° Blog</span></a></span><div id="menus"><div id="search-button"><a class="site-page social-icon search" href="javascript:void(0);"><i class="fas fa-search fa-fw"></i><span> Search</span></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> Content</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/paper_reading/pr_content"><i class="fa-fw fas fa-newspaper"></i><span> Paper</span></a></li><li><a class="site-page child" href="/llms/llms_idx"><i class="fa-fw fa-regular fa-bookmark"></i><span> LLMs</span></a></li><li><a class="site-page child" href="/jupyter"><i class="fa-fw fa-solid fa-file"></i><span> Jupyter</span></a></li><li><a class="site-page child" href="/dsa/dsa_idx"><i class="fa-fw fas fa-tree"></i><span> Algorithm</span></a></li><li><a class="site-page child" href="/program_language/pl_idx"><i class="fa-fw fas fa-code"></i><span> PLs</span></a></li></ul></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-calendar-days"></i><span> Daily</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/daily/github/index"><i class="fa-fw fas fa-arrow-trend-up"></i><span> Github</span></a></li><li><a class="site-page child" href="/daily/hot_news/index"><i class="fa-fw fas fa-brands fa-message"></i><span> HotNews</span></a></li><li><a class="site-page child" href="/daily/hf/index"><i class="fa-fw fas fa-face-smile"></i><span> HF</span></a></li><li><a class="site-page child" href="/daily/domain/index"><i class="fa-fw fas fa-book-open"></i><span> Arxiv</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div><div id="toggle-menu"><a class="site-page" href="javascript:void(0);"><i class="fas fa-bars fa-fw"></i></a></div></div></nav></header><main class="layout" id="content-inner"><div id="post"><div id="post-info"><h1 class="post-title">HuggingFace Papers 2026-12-28</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">Created</span><time class="post-meta-date-created" datetime="2019-06-17T16:00:00.000Z" title="Created 2019-06-18 00:00:00">2019-06-18</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">Updated</span><time class="post-meta-date-updated" datetime="2027-01-02T03:41:24.690Z" title="Updated 2027-01-02 11:41:24">2027-01-02</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/AI/">AI</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">Word count:</span><span class="word-count">11.1k</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">Reading time:</span><span>36min</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title="HuggingFace Papers 2026-12-28"><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">Post View:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div><article class="post-content" id="article-container"><blockquote>
+<p>数据来源：<a target="_blank" rel="noopener" href="https://huggingface.co/papers">HuggingFace Papers</a></p>
+</blockquote>
+<h2 id="Latest-Papers"><a href="#Latest-Papers" class="headerlink" title="Latest Papers"></a>Latest Papers</h2><h3 id="1-Love-an-Elephant-Write-Larger-Numbers-Subliminal-Traces-Carry-the-Meaning-of-a-Trait"><a href="#1-Love-an-Elephant-Write-Larger-Numbers-Subliminal-Traces-Carry-the-Meaning-of-a-Trait" class="headerlink" title="1. Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait"></a>1. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.40074">Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait</a></h3><p>Abstract:Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers. The heavier the animal, the larger the numbers ($r = 0.69$ and $0.63$ with log body weight). With no animal named, huge things raised the numbers and tiny things lowered them, and emotions, colours and weather were ordered by their warmth and intensity. A preference trained into the weights left a distinct trace for each animal but no order by weight. The order comes from knowledge that the models already hold. In their vocabulary, animal names lie by weight between the words for small and for big things. The sentence about the animal moves the model’s state along this axis, and in the last layers the state turns toward large numbers. In Qwen this step passes through a few late attention heads, whereas in Llama the signal arrives by mid-network and the last MLP writes most of it. The same traits showed other sides in other symbols, the order from small to large in clothing sizes and the first letter of the name in DNA-like strings. Output that looks unrelated to a trait can thus say what the trait is about, in the terms that its symbols allow.</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p>LLM Analysis Failed: Error: Kimi内容未就绪或抓取失败: 2612.40074 (HTTP 429)</p>
+</div></details>
+<p><strong>Authors</strong>: Keuntae Kim,Beomseok Lee,Yong Suk Choi</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.40074.pdf">https://arxiv.org/pdf/2612.40074.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.40074">https://arxiv.org/abs/2612.40074</a></p>
+<p><strong>Arxiv ID</strong>: 2612.40074</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.40074">https://papers.cool/arxiv/2612.40074</a></p>
+<p><strong>Published</strong>: 2026-12-28T03:17:27.534Z</p>
+<p><strong>Updated</strong>: 2026-12-28T03:17:27.534Z</p>
+<hr>
+<h3 id="2-Obs2Act-Co-Evolving-Reusable-Tools-and-Task-Experience-from-Structured-Execution-Feedback"><a href="#2-Obs2Act-Co-Evolving-Reusable-Tools-and-Task-Experience-from-Structured-Execution-Feedback" class="headerlink" title="2. Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback"></a>2. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.40783">Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback</a></h3><p>Abstract:Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw multi-turn visual logs also inflate context and obscure whether failures stem from upstream planning errors or local perceptual defects. Here we present Obs2Act, a co-evolution framework that separates execution experience by function into a text memory for task strategies and validated, self-checking executable tools for perception. During execution, a shared Blackboard records the goal, key observations, decision, actions, and verification outcome of each subtask, forwarding compact state cues instead of multi-image histories. After each episode, a retrospective review traces across these records to distill planning shortfalls into text lessons and guide a tool maker to consolidate or repair perception tools. Across three real-robot tasks, three co-evolution rounds improve overall success by 40 percentage points and reduce amortized tokens per successful trial by 44.3% over a text-memory baseline. Once frozen, the evolved stores maintain robustness under camera and object shifts, transfer zero-shot to unseen visuotactile tasks, and raise Qwen3.8 Flash Next success by 60 percentage points on contact-rich insertion. Furthermore, structured Blackboard handoff reduces context input tokens by over 80% without losing failure-attribution or occluded-state accuracy. These findings indicate that coupling symbolic strategic memory with programmatic perception allows embodied agents to accumulate and generalize manipulation skills without parameter updates.</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p style="background-color: rgba(135, 206, 235, 0.3);border-radius: 0.4rem;padding: 10px;margin: 10px 0;margin-left: -10px;font-weight: bold;">
+Q: 这篇论文试图解决什么问题？ 这篇论文试图解决的核心问题是：\*\*具身操作智能体如何在不更新模型参数的情况下，跨任务轮次积累、复用并泛化执行经验，同时降低上下文开销并准确归因失败。\*\* 具体而言，现有方法存在三方面不足： - \*\*文本记忆难以表达精细感知能力\*\* 现有智能体方法通常将历史轨迹总结为自然语言经验，但感知与控制原语保持固定。文本可以记录“放置前应将抽屉拉得更开”等策略，却无法直接规定如何根据深度图计算插入轴、估计三维位姿，或结合触觉与力反馈判断接触状态。因此，这类方法在 USB 插入等依赖精确三维几何和接触验证的任务上容易失效。 - \*\*多轮原始执行日志造成上下文膨胀\*\* 长时程操作会产生大量图像和交互记录。若将完整历史传给后续子任务，不仅消耗大量 token，还会让关键测量和物理状态淹没在多轮视觉信息中，尤其不利于能力较弱的执行模型。 - \*\*失败原因难以正确定位\*\* 某个子任务失败，可能源于局部感知工具的几何估计错误，也可能源于更早子任务中的规划或验证不足。例如，放置柠檬时夹爪撞到抽屉边缘，既可能是当前定位错误，也可能是最初抽屉打开幅度不足。若只看最终失败步骤或原始日志，容易错误修复正常工具，或用模糊文本提醒掩盖代码缺陷。 为此，论文提出 \*\*Obs2Act\*\*，目标是将执行经验按功能拆分为两类并协同演化： 1. \*\*Experience Memory\*\*：保存任务策略、前置条件和失败教训等文本经验； 2. \*\*Tool Library\*\*：保存可执行、可复用、带自检与验证结果的感知工具，将重复的三维几何和接触判断过程程序化。 同时，通过结构化 \*\*Blackboard\*\* 记录每个子任务的目标、关键观察、决策、动作和验证结果，用紧凑记录替代完整多图像历史，并支持回溯式失败归因：战略问题转化为文本经验，感知缺陷则用于修复或生成工具。 最终，论文希望实现的是一种\*\*无需参数更新、能够持续自我改进并跨场景迁移的经验复用机制\*\*：既提高精密插入和长时程操作的成功率、降低 token 与时间成本，又使冻结后的工具和经验能够适应相机与物体位置变化、零样本迁移到未见任务，并帮助较轻量的模型完成接触丰富的操作。 Q2: 有哪些相关研究？ 论文的相关研究可以归纳为四条主线：\*\*基于代码的机器人控制、执行反馈与记忆、可复用工具与技能库，以及底层操作策略与反应式控制\*\*。Obs2Act 与这些工作的核心区别，在于它并非只积累文本经验或单次生成控制代码，而是将经验拆分为\*\*文本任务策略\*\*与\*\*可执行感知工具\*\*，并利用结构化执行记录决定应更新哪一类经验。 ## 1. 基于代码的机器人控制 这类研究利用基础模型将语言指令转化为可供机器人执行的目标、约束或程序。 - \*\*SayCan\*\*：将语言模型与 affordance 结合，判断机器人在当前状态下能够完成哪些技能。 - \*\*Code as Policies、ProgPrompt\*\*：让语言模型生成机器人控制程序或情境化任务计划。 - \*\*VoxPoser\*\*：通过三维价值图引导运动规划。 - \*\*ReKep\*\*：利用关系关键点表达时空约束。 - \*\*MOKA、PIVOT\*\*：通过视觉标记或迭代式视觉提示，将视觉信息转化为可执行的操作依据。 - \*\*OpenRUA\*\*：使编程智能体直接通过 ROS 2 接口操作机器人。 - \*\*CaP-X\*\*：系统比较机器人编程智能体中不同动作抽象层级的效果。 - \*\*ACE-CaP-0\*\*：结合演示与仿真改进代码策略。 \*\*与 Obs2Act 的区别：\*\*多数方法侧重单次任务中的代码生成或动作落地；Obs2Act 则从跨轮次执行反馈中识别反复出现的感知流程，将其固化为经过验证的工具，并支持跨任务、跨场景和跨执行器复用。 ## 2. 执行反馈、失败诊断与经验记忆 这类工作关注如何利用执行结果进行闭环修正和经验积累。 - \*\*Inner Monologue\*\*：将执行反馈纳入闭环规划，使智能体根据环境变化调整行动。 - \*\*AHA\*\*：利用视觉语言模型检测并推理机器人操作失败。 - \*\*REFLECT\*\*：总结机器人执行经验，用于失败解释与纠正。 - \*\*Reflexion\*\*：通过语言反思保存过去失败的经验，改善后续决策。 - \*\*MEMO\*\*：将人类的局部纠正泛化为可复用技能，以改进神经符号策略。 - \*\*基于语言纠正的知识蒸馏与检索方法\*\*：从人的纠正中提取可泛化知识，供后续机器人操作使用。 - \*\*Harness VLA / RPent\*\*：本文的主要基线。在固定感知与控制原语之上，持续积累任务级和全局文本记忆，引导冻结的 VLA 完成操作。 \*\*与 Obs2Act 的区别：\*\*文本记忆能够保存高层策略，却难以直接改变三维位姿估计、深度异常值处理或接触状态判断等感知能力。Obs2Act 通过 Blackboard 记录进行跨子任务回溯： - 上游规划或验证不足，转化为文本经验； - 局部几何或感知缺陷，转化为工具修复； - 重复出现的感知流程，固化为新工具。 因此，其更新对象不仅是“智能体知道什么”，还包括“智能体能够计算什么”。 ## 3. 可复用工具、技能库与自我改进 这类研究与 Obs2Act 的工具演化思想最接近。 - \*\*Voyager\*\*：通过自我验证不断扩展可执行技能库，是开放式具身智能体技能积累的代表工作。 - \*\*LLMs as Tool Makers\*\*：由能力较强的模型制作工具，再由较轻量的模型调用工具。Obs2Act 同样采用“强模型制作、轻模型使用”的思路，但面向机器人多模态感知与执行反馈。 - \*\*RRSI\*\*：研究智能体运行框架递归自我修改时的正则化与稳定性问题。 - \*\*LRLL\*\*：通过可组合、可泛化技能构建终身机器人技能库。 - \*\*ASPIRE\*\*：面向机器人进行智能体式技能发现。 - \*\*RoboSkill\*\*：通过文本与代码配对等形式探索和复用技能。 - \*\*Embodied Turing Machines\*\*：研究有状态代码驱动的机器人递归自我改进。 - \*\*RoboRSI\*\*：关注复杂真实环境中机器人自我演化的稳定性、效率和可复用性。 \*\*与 Obs2Act 的区别：\*\*Obs2Act 更强调\*\*失败归因与感知工具自检\*\*。工具不仅封装动作或技能，还返回置信度、内点数量或失败原因等有效性报告；候选工具只有在运行与接口检查通过，并解决目标失败模式，或在不降低成功率的情况下减少交互与 token 成本后，才会替换旧版本。 ## 4. 底层操作策略与高频反应式控制 论文还将自身置于学习式机器人控制的大背景中： - \*\*Diffusion Policy、Octo\*\*：代表视觉运动策略和通用机器人策略。 - \*\*RT-2、π₀、OpenVLA\*\*：代表视觉—语言—动作模型。 - \*\*World Action Models\*\*：探索世界动作模型的零样本策略能力。 - \*\*FoAR、Reactive Diffusion Policy\*\*：分别通过力感知反应策略和快慢视觉—触觉策略，处理接触丰富任务中的快速响应问题。 这些学习方法具有较强控制能力，但面对陌生状态、视角变化和接触扰动时仍可能脆弱。Obs2Act 不更新这些模型的参数，而是在外层通过在线推理、工具调用和经验复用提升可靠性。 不过，Obs2Act 的工具运行于\*\* deliberation turns，即较慢的决策交互轮次\*\*，无法替代高频伺服控制。因此，快速滑移恢复、动态力调节和手内重定向仍是其局限；与 FoAR、Reactive Diffusion Policy 等反应式控制器结合，是论文提出的重要后续方向。 ## 总体研究定位 Obs2Act 可以看作三条研究路线的交叉： 1. 从\*\*记忆研究\*\*中获得跨轮次经验积累能力； 2. 从\*\*工具与技能库研究\*\*中获得可执行能力复用机制； 3. 从\*\*闭环反馈与失败诊断研究\*\*中获得针对性更新依据。 其最突出的增量是：用结构化子任务记录连接“执行—归因—更新—复用”，使战略经验与程序化感知能力协同演化，同时显著压缩多轮上下文。 Q3: 论文如何解决这个问题？ 论文提出 \*\*Obs2Act\*\*，其核心方案是：\*\*不更新基础模型参数，而是将执行经验拆分为“文本任务经验”和“可执行感知工具”，通过结构化执行记录驱动二者协同演化。\*\*整个方法由在线执行循环和离线回顾演化循环组成。 ## 1. 将经验拆分为两个可复用存储库 在第  k  轮演化中，系统维护： - \*\*工具库  T^((k)) \*\*：保存可执行的 Python 感知函数，负责三维定位、表面法向估计、插入轴计算、接触状态判断等； - \*\*经验记忆  M^((k)) \*\*：保存任务策略、前置条件、验证标准和失败教训，例如“放置物体前应将抽屉拉得更开”。 智能体使用  T^((k))  和  M^((k))  执行任务，随后根据结构化执行记录生成下一轮状态  T^((k+1))  和  M^((k+1)) 。实验中进行三轮演化，之后冻结两个存储库，不再修改。 这种分工使文本经验负责回答\*\*“应该做什么、满足什么条件”\*\*，可执行工具负责回答\*\*“如何计算和验证”\*\*，从而弥补纯文本记忆无法改变感知能力的缺陷。 ## 2. 将任务分解为子任务，并进行闭环验证 收到语言指令后，智能体检索相关经验，将任务分解为有序子任务。例如，“把柠檬放进抽屉”被拆为： 1. 打开抽屉； 2. 抓取柠檬； 3. 将柠檬放入抽屉； 4. 关闭抽屉。 执行每个子任务时： - 经验记忆提供前置条件和操作策略； - 若工具库中已有合适工具，则直接调用； - 否则临时组合分割、深度查询、三维反投影等原始感知操作； - 动作可以通过末端位姿增量、目标位姿移动，或冻结的 VLA/WAM 策略执行； - 每次动作后检查新的视觉、触觉或力反馈，确认目标物理状态是否实现，失败时进行局部重试。 因此，执行过程不是“规划一次后连续执行”，而是带有状态检查的闭环过程。 ## 3. 用结构化 Blackboard 替代完整历史传递 每完成一个子任务，智能体写入一条结构化记录：
+</p>
+
+<p>r_i=(g_i,O_i,D_i,A_i,Y_i)<br> 其中： -  g_i ：子任务目标； -  O_i ：关键观察及提取出的测量结果； -  D_i ：对当前状态的解释与决策； -  A_i ：工具调用、参数、输出和机器人动作； -  Y_i ：验证检查及最终物理结果。 后续子任务只接收此前的紧凑记录和当前实时观察，而不再接收之前所有子任务的多轮图像与原始交互文本。 这一设计同时实现三点： - **限制上下文增长**：避免历史图像和探索性视角不断累积； - **保留关键物理状态**：例如抽屉实际打开距离、物体在夹爪中的偏移等，可作为显式字段向后传递； - **支持失败回溯**：事后可以直接比较不同子任务的目标、动作和验证结果，判断问题究竟发生在哪里。 ## 4. 通过跨子任务回顾，将问题路由到不同更新路径 仅使用任务成功或失败的二元结果  z∈0,1 ，无法指导精确更新。因此，每轮任务结束后，GPT-6 Astra 检查完整记录序列  r_1,…,r_N ，沿着三条路径处理发现的问题。 ### 工具整合 即使任务成功，如果多个子任务或轮次反复出现相同的原始感知流程，例如： &gt; 分割 → 深度裁剪 → 坐标变换 → 接近偏移计算 就将这一流程整合为一个可直接调用的工具，减少重复推理、图像查询和交互轮次。 ### 工具修复 如果记录表明工具返回了错误几何信息、遗漏边界情况，或导致智能体反复重新查询，则由工具制作器修改其： - 异常值过滤； - 输出有效性检查； - 内部恢复逻辑； - 感知估计方法。 ### 经验更新 如果从失败子任务向前追溯，发现问题来自更早的规划选择或过于宽松的完成检查，则不修改工具，而是将教训写入经验记忆。 例如，夹爪在子任务 3 撞到抽屉边缘，但根因是子任务 1 中抽屉打开不足，那么应写入“放置前将抽屉拉得更开”，而不是错误地修复定位工具。 每条回顾结论都被视为**有证据支持的假设**，而非确定的因果结论，从而降低错误归因带来的破坏性更新。 ## 5. 让感知工具输出结果，同时进行自检 工具统一采用如下接口： </p>
+<p>(p,v)=f(x,q)<br> 其中： -  x  是 RGB-D 图像、相机内外参等传感器输入； -  q  是具体查询； -  p  是机器人坐标系下可直接用于动作的三维位置、表面法向或插入轴； -  v  是结构化有效性报告，包括置信度、内点数量或诊断失败原因。 工具有时还会封装运动执行，例如将目标估计与接近动作组合为 `move_near_target()`。这种自检接口使智能体能够区分“得到一个数值结果”和“得到一个可信、可执行的结果”。 ## 6. 通过版本验证避免工具越改越差 新工具或修复版本只有在满足以下条件后才替换当前版本： - 不存在运行时错误或接口错误； - 能修复目标失败模式；或者 - 在不降低任务成功率的前提下，减少交互轮次和 token 成本。 若候选版本未通过验证，则保留最后一个有效版本，继续修改实现或尝试其他方案。这为工具演化提供了回滚和稳定性保障。 USB 插入中的端口定位工具展示了这一过程： -  f^((1)) ：在端口附近采样深度并拟合平面，但采样点落入凹槽时会产生深度突变，使估计平面倾斜； -  f^((2)) ：加入共面性检查，拒绝不符合单一平面的采样集合，但整个调用被拒绝后需要智能体重新采样； -  f^((3)) ：在工具内部过滤凹槽异常点，使用剩余内点重新估计位姿，只有内点不足时才请求新样本。 这表明 Blackboard 不仅用于发现“工具错了”，还能进一步区分“估计错误”和“恢复策略低效”。 ## 7. 冻结后通过在线几何计算实现迁移 演化完成后，工具与经验被冻结并直接复用。其泛化不依赖记忆固定像素位置，而是根据**当前传感器输入和运行时相机参数重新计算三维位姿**，因此能够适应： - 相机视角变化； - 物体位置变化； - 未见过的视触觉任务； - 不同的执行模型。 对于轻量执行器 Qwen3.8 Flash Next，复杂几何计算已经封装在简单工具接口之后，执行器不必自行完成多轮视觉、分割和三维推理，只需决定何时调用工具以及如何根据返回结果行动。 **总体而言，Obs2Act 的解决路径可以概括为：结构化记录执行过程 → 跨子任务追溯原因 → 将策略问题写入文本记忆、将感知问题转化为工具更新 → 验证后保留 → 冻结并跨场景复用。**它既扩展了智能体可复用的能力，又避免了完整历史带来的上下文膨胀和失败误归因。 Q4: 论文做了哪些实验？ 论文围绕四个研究问题展开实验，覆盖**真实机器人、RoboDojo 仿真、UniVTAC 视触觉仿真，以及离线上下文消融**，分别检验任务成功率与效率、冻结工具的泛化能力、轻量模型受益程度，以及 Blackboard 的信息保留与压缩效果。 ## 一、实验平台与对比方法 ### 实验平台 - **真实机器人**：Flexiv Rizon 机械臂，配备腕部 RealSense D435 RGB-D 相机和内置力传感。 - **RoboDojo**：用于评估精密操作、开放空间操作、状态记忆、泛化和长时程操作等能力。 - **UniVTAC**：用于评估视觉—触觉接触任务，以及跨任务工具复用。 ### 主要对比方法 - **Initial**：初始配置，只使用原始感知与控制原语，没有演化经验。 - **RPent**：即 Harness VLA，经过三轮文本记忆积累，但感知与控制原语保持固定，是主要基线。 - **Obs2Act**：经过三轮工具与文本经验协同演化，随后冻结工具库和经验记忆进行测试。 在线实验主要统计任务成功率、输入与输出 token 总量以及完成时间；离线实验统计失败归因或状态排序准确率，以及交接上下文的输入 token。 —- ## 二、RQ1：协同演化是否优于纯文本记忆？ ### 1. 三项真实机器人任务 实验使用 GPT-6 Astra 作为执行器，每种条件每项任务进行 5 次试验： - **USB 插入**：抓取 USB 插头并插入插座，主要考察精密三维定位、轴向对齐和力反馈验证。 - **柠檬放入抽屉**：打开抽屉、抓取柠檬、放入抽屉并关闭，主要考察长时程规划和跨子任务状态传递。 - **早餐准备**：将柠檬放入碗中，再将糕点转移到盘子上。 结果如下： | 任务 | Initial | RPent | Obs2Act | |—-|—-:|—-:|—-:| | USB 插入 | 0/5 | 0/5 | 4/5 | | 柠檬放入抽屉 | 4/5 | 5/5 | 5/5 | | 早餐准备 | 2/5 | 3/5 | 5/5 | | 总体 | 6/15 | 8/15 | 14/15 | | 总体成功率 | 40.0% | 53.3% | 93.3% | 主要发现是： - Obs2Act 相比 RPent 的总体成功率提高 **40 个百分点**。 - RPent 即使积累三轮文本经验，USB 插入仍然全部失败；Obs2Act 则通过端口定位工具过滤凹槽深度异常点，并结合力反馈验证接触，实现 4/5 成功。 - 每次成功试验的摊销 token 从 Initial 的 6.00M、RPent 的 3.43M，降至 Obs2Act 的 **1.91M**，相比 RPent 减少 **44.3%**。 - 在柠檬抽屉和早餐准备等多阶段任务上，整合重复的“分割—深度—位姿”感知链，使在线 token 减少约 **23%–27%**，完成时间减少约 **11%–31%**。 - USB 任务中，Obs2Act 的单次试验 token 不一定更低，这是因为它往往执行到完整的力验证插入阶段，而基线可能提前失败或超时，因此不能直接将该项 token 差异理解为工具效率下降。 ### 2. RoboDojo 五类仿真任务 每项任务测试三种布局，比较初始配置和三轮演化后的 Obs2Act： | 任务 | Initial | Obs2Act | |—-|—-:|—-:| | 插入管件 | 1/3 | 3/3 | | 对齐方块 | 1/3 | 3/3 | | 覆盖方块 | 0/3 | 1/3 | | 堆叠碗 | 2/3 | 1/3 | | 放置瓶子 | 1/3 | 0/3 | | 总体 | 5/15 | 8/15 | 总体成功率由 **33.3% 提升至 53.3%**，提高 20 个百分点，但不同任务表现明显分化： - 对接触前几何定位要求高的插入和对齐任务改善最明显； - 依赖历史状态的覆盖任务也有所改善； - 堆叠碗和放置瓶子出现下降，主要受抓取滑移和杂乱环境碰撞影响。 这说明演化工具能够改善**接触前的定位、几何准备和状态跟踪**，但不能代替高频、反应式接触控制。该实验的成本仅在成功运行上取平均，因此成功率变化后，不能直接将成本上升解释为方法本身更低效。 —- ## 三、RQ2：冻结后的工具能否跨场景、跨任务泛化？ ### 1. 真实早餐任务中的相机与物体扰动 在标准场景完成三轮演化后，冻结工具库和经验记忆，再测试原始场景、相机移动和物体位置移动三种条件。 | 条件 | RPent | Obs2Act | |—-|—-:|—-:| | 原始场景 | 3/5 | 5/5 | | 相机移动 | 2/5 | 5/5 | | 物体位置移动 | 4/5 | 5/5 | 同时： - 相机移动时，RPent 的 token 从原始场景的 1.72M 增至 1.92M，说明视角变化引发了额外探索； - Obs2Act 在相机移动下仅使用 1.12M，相比 RPent 减少 **41.7%**； - 物体位置移动下，Obs2Act 使用 1.24M，相比 RPent 减少 **24.8%**； - 三种条件下，Obs2Act 均保持 5/5 成功。 实验支持的原因是：工具根据实时传感器数据和运行时相机参数重新计算三维位姿，而不是记忆固定像素坐标；文本经验则更容易与原始视角绑定。 ### 2. UniVTAC 未见任务上的零样本工具复用 GPT-6 Astra 先在**倾斜孔插入**任务上演化出局部表面几何工具，随后冻结该工具，直接迁移到两个未见任务： - 管件插入； - 钥匙提取。 两个任务均使用种子 0–4。Obs2Act 在两个任务上分别取得 4/5 成功，总体为 **8/10，即 80%**；两批 RPent 合并后的总体成功率为 **70%**。Obs2Act 的总体 token 为 0.68M，相比 RPent 合并结果的 0.91M 减少 **25.8%**，平均时间为 310.2 秒，RPent 为 339.2 秒。 此外，RPent 在钥匙提取上的两批结果分别为 2/5 和 5/5，表现出明显批次波动；冻结工具在两项目标任务上均取得 4/5。该结果说明工具复用的是**局部表面几何不变量**，而非仅适用于单一任务的视角或位置记忆。需要注意，RPent 的结果来自两批五次试验的合并，而 Obs2Act 每项任务只有五次试验，样本规模仍较小。 —- ## 四、RQ3：演化工具能否帮助轻量模型？ 论文在 UniVTAC 管件插入任务上，将执行器换成 **Qwen3.8 Flash Next**。该任务要求视觉对齐后，再根据触觉反馈调整插入方向。 结果为： - 初始配置：0/5，成功率 0%； - 三轮演化后：3/5，成功率 60%； - 提升 **60 个百分点**。 三轮演化后的成功试验平均消耗 1.09M token，完成时间为 1047.6 秒。 这表明轻量模型的主要瓶颈不一定是高层子任务规划，而可能是从原始多模态观察中反复完成三维几何和触觉解释。将这些计算封装为简单可调用工具后，轻量模型只需选择工具并解释返回结果，即可完成原本无法成功的接触丰富任务。 —- ## 五、RQ4：Blackboard 能否既压缩上下文又保留关键信息？ 论文使用 RoboDojo 的归档检查点进行离线问答消融，由独立的 GPT-6 Astra 高推理强度会话完成判断，避免重新运行机器人。 ### 1. 失败归因实验 实验包含 7 条失败轨迹，要求判断失败模式，以及异常所对应的目标物体或机械臂。 | 交接输入 | 失败模式与目标归因 | 输入 token | |—-|—-:|—-:| | 原始历史与 10 张图像 | 7/7 | 582,069 | | 历史文本与当前 3 个视角 | 6/7 | 564,039 | | Blackboard 与当前 3 个视角 | 7/7 | 92,453 | | 仅当前 3 个视角 | 2/7 | 86,027 | Blackboard 在保持 7/7 归因正确的同时，将输入 token 相比原始历史减少 **84.1%**。仅使用当前视角只能识别静态方块错位，无法可靠识别回缩不完全、释放后倒塌和搬运途中滑移等时间延展异常。保留原始历史文本也几乎没有压缩 token，并仍出现一次错误归因。 ### 2. 遮挡状态顺序恢复实验 在 3 个已经完成全部覆盖操作的检查点上，要求恢复红、绿、蓝方块的左—中—右揭开顺序： - 原始历史与 10 张图像：3/3 正确； - Blackboard 与当前 3 个视角：3/3 正确； - 仅当前 3 个视角：全部弃答，0/3 正确。 Blackboard 相比原始历史将输入从 207,507 token 降至 38,989 token，减少 **81.2%**。相比只传当前视角，Blackboard 每个检查点增加不到约 1k 的结构化记录 token，却保留了验证结果和遮挡前的物体绑定信息 Q5: 有什么可以进一步探索的点？ 基于论文的结果与局限，进一步探索可以围绕**控制频率、失败归因、工具验证、长期演化和实验严谨性**展开。其中，以下方向尤其值得优先研究。 ## 1. 将决策级工具与高频反应式控制结合 这是论文明确指出的最直接方向。当前工具主要在较慢的交互轮次中运行，适合完成接触前的几何定位、插入轴估计和离散接触检查，但无法及时处理快速变化的接触状态。RoboDojo 中堆叠碗和放置瓶子的退化也说明，**更好的感知并不能自动解决抓取滑移、碰撞和动态力调节问题**。 可以构建分层控制结构： - 上层由 Obs2Act 负责子任务规划、工具选择和几何准备； - 中层根据工具输出位姿、法向和插入方向； - 下层使用高频视觉—触觉—力控制器完成滑移恢复、柔顺插入和力闭环； - 将高频控制器的运行摘要重新写回 Blackboard，供上层判断和事后回顾。 进一步需要研究的是：哪些能力适合编译成低频感知工具，哪些必须保留在高频策略中，以及两层之间应传递目标位姿、期望力，还是更完整的接触状态。 ## 2. 从“回顾式归因”走向可验证的因果归因 当前失败归因主要依赖 GPT-6 Astra 对 Blackboard 记录的回溯，论文也明确将每条结论视为一种假设，而非确定原因。因此，仍可能出现“解释合理但并非真实根因”的情况。 可以引入主动验证机制： - 对候选根因生成最小化的复现实验； - 在仿真或安全条件下只改变一个因素，例如抽屉开度或深度采样区域； - 比较修复工具、修改经验和同时修改二者后的结果； - 为归因结论维护置信度，并保留多个竞争假设； - 当新证据出现时撤销错误经验或回滚工具。 这能将当前的“读后判断”扩展为**假设生成—干预验证—证据更新**的闭环，减少错误修复正常工具或积累伪经验的风险。 ## 3. 加强工具验证，避免“局部改善、整体退化” 目前的工具验收主要检查运行与接口是否正确，以及是否解决目标失败模式或降低成本。但对于长期复用工具，这一标准仍可能不足。例如，一个针对 USB 凹槽深度问题修复的工具，可能在其他材质、光照或孔口结构下产生新的失效模式。 更完善的验证体系可以包括： - **回归测试**：每次修改后重跑历史成功与失败案例，防止修复一个问题却破坏原有能力； - **压力测试**：系统改变相机位姿、光照、遮挡、深度噪声和物体形状； - **输出校准**：检验置信度、内点数量等自检指标是否真正对应错误概率； - **影子运行**：候选工具先与现版本并行计算但不控制机器人，比较结果后再接管； - **运行时回滚**：当有效性报告异常或验证失败时，自动退回旧版本或原始感知链； - **资源约束**：除成功率与 token 外，同时考察计算时延、内存和工具调用失败率。 还可以将 Blackboard 中的失败片段转化为持久测试集，使工具库与测试集共同增长。 ## 4. 从三轮演化扩展到长期、开放式演化 论文采用三轮演化后冻结的设计，有利于验证迁移能力，但尚未回答工具库在几十或几百个任务上持续增长时会发生什么。长期运行可能带来工具冗余、功能重叠、接口冲突和经验记忆膨胀。 可进一步研究： - 何时应创建新工具，何时应修复或参数化现有工具； - 如何合并功能相似的工具，并维护清晰的版本依赖； - 如何根据使用频率、成功贡献和验证覆盖率淘汰低价值工具； - 如何防止新任务经验干扰旧任务表现； - 如何在持续学习与冻结部署之间自动切换； - 工具数量增长后，如何进行语义检索、能力匹配和调用组合。 一个关键问题是建立**工具库的容量与治理机制**：工具并非越多越好，过多相似工具可能增加执行器选择错误和上下文检索成本。 ## 5. 研究 Blackboard 的信息瓶颈与自适应记录 Blackboard 已证明可以大幅压缩上下文，同时保留失败归因和遮挡前状态，但它仍依赖执行器选择“关键观察”和撰写摘要。若早期记录遗漏了某个当时看似无关、后来却至关重要的测量，后续无法从压缩记录中恢复。 可以探索： - 根据任务类型自动决定需要记录的物理量； - 对低置信度或异常事件保存额外图像、深度片段和力曲线； - 为每条记录附加不确定性与证据来源； - 保留原始传感器数据的外部索引，必要时按需回取，而非始终丢弃； - 根据下游查询动态扩展记录，而不是采用固定五元组摘要； - 研究记录粒度与成功率、token 成本之间的可控权衡。 这样可形成“默认紧凑、异常详尽、按需回溯”的分层记忆，避免压缩本身成为新的信息瓶颈。 ## 6. 将演化对象从感知工具扩展到动作与恢复技能 当前工具主要解决感知与接触前准备问题，部分工具也封装了运动执行。下一步可以区分并协同演化三类能力： - **感知工具**：估计位置、法向、插入轴和接触状态； - **动作技能**：完成柔顺接近、稳定抓取和受控放置； - **恢复策略**：处理滑移、碰撞、抓空和目标丢失。 同时需要防止动作技能被过度特化到某个机器人或场景。较合理的方向是让工具输出与机器人无关的几何目标，再由不同执行器或控制器实现动作，并明确每个工具的适用前置条件和终止条件。 ## 7. 扩大实验规模并补充关键消融 目前真实机器人通常每个条件只有 5 次试验，部分任务还出现性能退化，因此需要更充分的统计验证。后续工作可以： - 增加任务数、物体类别、场景布局和试验次数； - 报告置信区间和跨轮次、跨随机种子的方差； - 采用统一预算比较成功率、总 token、墙钟时间和工具开发成本； - 将工具生成、验证和回顾本身的离线成本纳入总能耗与费用； - 分别测试“仅工具”“仅文本记忆”“无 Blackboard”“无失败路由”“无工具验证”等消融； - 与代码技能库、通用工具学习方法及带反应式控制器的系统进行更强对比； - 在成功与失败运行上分别报告成本，避免仅对成功试验取平均造成选择偏差。 尤其需要解释 RoboDojo 中堆叠碗与放置瓶子的退化究竟来自工具误导、经验检索错误、验证不足，还是单纯的底层控制瓶颈。 ## 8. 强化真实部署中的安全性与工具可移植性 可执行工具会影响真实机器人动作，因此工具演化不仅是性能问题，也涉及安全问题。可进一步加入： - 工具代码沙箱和权限限制； - 位姿、速度、力与关节范围检查； - 仿真验证后再进行真实机器人低风险测试； - 对异常自检结果设置停止和人工接管条件； - 明确相机模型、坐标约定和传感器接口，检验工具跨机械臂、跨相机和跨执行器迁移； - 研究强模型制作的工具是否对多种轻量执行器都有效，而非只对单一模型有效。 总体而言，最值得优先推进的组合是：**高频反应控制补足接触阶段能力，干预式归因与回归验证提高演化可靠性，长期工具库治理支持持续扩展，再通过更大规模实验确认收益。**这能将 Obs2Act 从“三轮演化后冻结复用”的框架，推进为更稳定、可持续且适合真实部署的自我改进系统。 Q6: 总结一下论文的主要内容 ## 论文概述 论文提出 **Obs2Act**，一个无需更新模型参数的具身智能体经验复用与协同演化框架。其核心思想是：**将高层任务策略保留为文本经验，将底层感知计算固化为可执行、可自检的工具，并利用结构化执行记录分别改进二者。**这使智能体不仅能够“记住过去做了什么”，还能够积累“如何计算三维几何、判断接触状态”的可复用能力。 ## 1. 要解决的问题 现有方法主要存在三方面不足： - **纯文本记忆无法提升精细感知能力**：文本可以记录“放置前将抽屉拉得更开”，却难以解决深度异常点过滤、三维位姿估计、插入轴计算和力反馈验证等问题。 - **多轮视觉日志导致上下文膨胀**：长时程操作中的大量历史图像增加 token 开销，也容易淹没关键测量和物理状态。 - **失败原因难以准确定位**：局部失败可能来自当前感知工具，也可能来自更早子任务中的规划或验证不足。错误归因会导致正常工具被误改，或用文本提醒掩盖代码缺陷。 ## 2. 核心方法 ### 双存储库协同演化 系统维护两个存储库： - **Experience Memory**：保存任务策略、前置条件、验证标准和失败教训； - **Tool Library**：保存可执行感知工具，用于三维定位、表面法向估计、接触判断等。 智能体在每轮任务中使用当前工具与经验，执行结束后根据反馈更新二者。实验采用三轮演化，随后冻结存储库，用于后续部署和迁移。 ### 结构化 Blackboard 交接 每个子任务完成后写入记录： </p>
+<p>r_i=(g_i,O_i,D_i,A_i,Y_i)<br> 分别对应子任务目标、关键观察、状态解释与决策、工具调用及机器人动作、验证结果。后续子任务只接收这些紧凑记录和当前实时观察，不再接收完整的多轮图像历史。 该设计既压缩上下文，又显式保留抽屉开度、物体力反馈、遮挡前物体对应关系等关键状态。 ### 回顾式失败归因与更新 每轮结束后，GPT-6 Astra 跨子任务检查全部记录，并将发现的问题路由到三条路径： 1. **工具整合**：将反复出现的分割、深度查询、坐标变换等流程整合为单次工具调用； 2. **工具修复**：针对错误几何估计、边界情况遗漏和反复重试，修改异常值过滤、自检或恢复逻辑； 3. **经验更新**：若失败源于上游规划不足或完成检查过于宽松，则将教训写入文本记忆，而不是误改感知工具。 ### 工具自检与版本验证 感知工具不仅返回三维位置、法向或插入轴等动作所需结果，还返回置信度、内点数量和失败原因等有效性信息。候选工具只有在运行与接口检查通过，并且解决目标失败模式，或在不降低成功率的情况下减少交互和 token 成本后，才会替换旧版本，从而降低工具越改越差的风险。 ## 3. 主要实验结果 - **三项真实机器人任务**：USB 插入、柠檬放入抽屉、早餐准备。Obs2Act 总体成功率为 **93.3%（14/15）**，RPent 为 **53.3%（8/15）**，提高 **40 个百分点**；每次成功试验的摊销 token 相比 RPent 减少 **44.3%**。 - **精密 USB 插入**：RPent 积累三轮文本记忆后仍为 0/5，Obs2Act 借助端口定位工具和力验证达到 4/5，说明文本策略本身不能替代准确三维几何与接触验证。 - **RoboDojo 仿真**：总体成功率由 33.3% 提升至 53.3%。插入管件和对齐方块均达到 3/3，但堆叠碗与放置瓶子出现退化，表明工具主要改善接触前定位与状态跟踪，不能替代快速反应式接触控制。 - **相机和物体位置变化**：冻结后的 Obs2Act 在早餐任务的三种条件下均保持 5/5 成功；RPent 在相机移动后降至 2/5。工具通过实时传感器数据和相机参数重新计算位姿，因此比绑定原始视角的文本经验更稳健。 - **UniVTAC 零样本跨任务复用**：在倾斜孔插入上演化出的局部几何工具，无需修改即可用于管件插入和钥匙提取，总体成功率为 80%，token 相比 RPent 减少 25.8%。 - **轻量执行器迁移**：Qwen3.8 Flash Next 在管件插入上的成功率由 0/5 提升至 3/5，提高 **60 个百分点**，说明封装后的工具能够弥补轻量模型在多轮三维与触觉推理方面的不足。 - **Blackboard 离线消融**：在保持全部失败归因和遮挡顺序判断正确的同时，将交接输入 token 分别减少 **84.1%** 和 **81.2%**；仅使用当前视角则无法可靠恢复时间过程和遮挡前状态。 ## 4. 贡献与局限 论文的主要贡献是建立了“**结构化执行记录—跨子任务归因—工具与经验分类更新—验证后冻结复用**”的闭环，将符号化战略记忆与程序化感知能力结合起来，实现跨轮次、跨场景、跨任务和跨执行器的经验迁移。 其主要局限在于工具运行于较慢的决策交互轮次，无法处理快速滑移恢复、动态力调节和手内重定向等高频控制问题。未来需要将其与高频视觉—触觉—力反应控制器结合，并进一步完善长期工具库治理、因果归因、回归验证和真实部署安全机制。 Q7: 想要进一步了解论文 以上只是了解一篇论文的几个基本FAQ。如果你还想与Kimi进一步讨论该论文，请点击 <a target="_blank" rel="noopener" href="http://kimi.com/_prefill_chat?prefill_prompt=我们要讨论的论文是Obs2Act%3A%20Co-Evolving%20Reusable%20Tools%20and%20Task%20Experience%20from%20Structured%20Execution%20Feedback，链接是https://arxiv.org/pdf/2612.40783，已有的FAQ链接是https://papers.cool/arxiv/kimi?paper=2612.40783。请以此为基础，继续回答我后面的问题。&amp;system_prompt=你是一个学术助手，后面的对话将围绕着以下论文内容进行，已经通过链接给出了论文的PDF和论文已有的FAQ。用户将继续向你咨询论文的相关问题，请你作出专业的回答，不要出现第一人称，当涉及到分点回答时，鼓励你以markdown格式输出。&amp;send_immediately=false"><strong>这里</strong></a> 为你跳转Kimi AI网页版，并启动一个与该论文相关的新会话。</p>
+</div></details>
+<p><strong>Authors</strong>: Weiyao Zhang,Guojin Zhong,Yue Han,Qirong Wen,Yunbo Tao,Shikun Yang,Conghan Yue,Xingsong Ye,Zhineng Chen</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.40783.pdf">https://arxiv.org/pdf/2612.40783.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.40783">https://arxiv.org/abs/2612.40783</a></p>
+<p><strong>Arxiv ID</strong>: 2612.40783</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.40783">https://papers.cool/arxiv/2612.40783</a></p>
+<p><strong>Published</strong>: 2026-12-28T03:17:27.550Z</p>
+<p><strong>Updated</strong>: 2026-12-28T03:17:27.550Z</p>
+<hr>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta">Author: </span><span class="post-copyright-info"><a href="https://wdndev.github.io">Firefly</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta">Link: </span><span class="post-copyright-info"><a href="https://wdndev.github.io/daily/hf/202612/2026-12-28/">https://wdndev.github.io/daily/hf/202612/2026-12-28/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta">Copyright Notice: </span><span class="post-copyright-info">All articles in this blog are licensed under <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> unless stating additionally.</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/AI/">AI</a><a class="post-meta__tags" href="/tags/HuggingFace/">HuggingFace</a><a class="post-meta__tags" href="/tags/Papers/">Papers</a></div><div class="post_share"><div class="social-share" data-image="/img/wdn_icon.png" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/sharejs/dist/js/social-share.min.js" defer></script></div></div><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>Related Articles</span></div><div class="relatedPosts-list"><div><a href="/daily/hf/202610/2026-10-01/" title="HuggingFace Papers 2026-10-01"><div class="cover" style="background: var(--default-bg-color)"></div><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2019-06-18</div><div class="title">HuggingFace Papers 2026-10-01</div></div></a></div><div><a href="/daily/hf/202610/2026-10-02/" title="HuggingFace Papers 2026-10-02"><div class="cover" style="background: var(--default-bg-color)"></div><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2019-06-18</div><div class="title">HuggingFace Papers 2026-10-02</div></div></a></div><div><a href="/daily/hf/202610/2026-10-03/" title="HuggingFace Papers 2026-10-03"><div class="cover" style="background: var(--default-bg-color)"></div><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2019-06-18</div><div class="title">HuggingFace Papers 2026-10-03</div></div></a></div></div></div></div><div class="aside-content" id="aside-content"><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>Catalog</span><span class="toc-percentage"></span></div><div class="toc-content is-expand"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#Latest-Papers"><span class="toc-text">Latest Papers</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-Love-an-Elephant-Write-Larger-Numbers-Subliminal-Traces-Carry-the-Meaning-of-a-Trait"><span class="toc-text">1. Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-Obs2Act-Co-Evolving-Reusable-Tools-and-Task-Experience-from-Structured-Execution-Feedback"><span class="toc-text">2. Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback</span></a></li></ol></li></ol></div></div></div></div></main><footer id="footer"><div id="footer-wrap"><div class="copyright">&copy;2023 - 2027 By Firefly</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="Read Mode"><i class="fas fa-book-open"></i></button><button id="translateLink" type="button" title="Switch Between Traditional Chinese And Simplified Chinese">簡</button><button id="darkmode" type="button" title="Switch Between Light And Dark Mode"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="Toggle between single-column and double-column"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside_config" type="button" title="Setting"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="Table Of Contents"><i class="fas fa-list-ul"></i></button><button id="go-up" type="button" title="Back To Top"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/tw_cn.js"></script><script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox/fancybox.umd.min.js"></script><div class="js-pjax"><script>if (!window.MathJax) {
+  window.MathJax = {
+    tex: {
+      inlineMath: [ ['$','$'], ["\\(","\\)"]],
+      tags: 'ams'
+    },
+    chtml: {
+      scale: 1.1
+    },
+    options: {
+      renderActions: {
+        findScript: [10, doc => {
+          for (const node of document.querySelectorAll('script[type^="math/tex"]')) {
+            const display = !!node.type.match(/; *mode=display/)
+            const math = new doc.options.MathItem(node.textContent, doc.inputJax[0], display)
+            const text = document.createTextNode('')
+            node.parentNode.replaceChild(text, node)
+            math.start = {node: text, delim: '', n: 0}
+            math.end = {node: text, delim: '', n: 0}
+            doc.math.push(math)
+          }
+        }, ''],
+        insertScript: [200, () => {
+          document.querySelectorAll('mjx-container').forEach(node => {
+            if (node.hasAttribute('display')) {
+              btf.wrap(node, 'div', { class: 'mathjax-overflow' })
+            } else {
+              btf.wrap(node, 'span', { class: 'mathjax-overflow' })
+            }
+          });
+        }, '', false]
+      }
+    }
+  }
+  
+  const script = document.createElement('script')
+  script.src = 'https://cdn.jsdelivr.net/npm/mathjax/es5/tex-mml-chtml.min.js'
+  script.id = 'MathJax-script'
+  script.async = true
+  document.head.appendChild(script)
+} else {
+  MathJax.startup.document.state(0)
+  MathJax.texReset()
+  MathJax.typesetPromise()
+}</script><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/katex/dist/katex.min.css"><script src="https://cdn.jsdelivr.net/npm/katex/dist/contrib/copy-tex.min.js"></script><script>(() => {
+  document.querySelectorAll('#article-container span.katex-display').forEach(item => {
+    btf.wrap(item, 'div', { class: 'katex-wrap'})
+  })
+})()</script></div><script async src="/js/title.js"></script><script defer="defer" id="ribbon" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/canvas-ribbon.min.js" size="150" alpha="0.6" zIndex="-1" mobile="false" data-click="true"></script><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+POWERMODE.shake = false;
+POWERMODE.mobile = false;
+document.body.addEventListener('input', POWERMODE);
+</script><script id="click-heart" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/click-heart.min.js" async="async" mobile="false"></script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">Search</span><span id="loading-status"></span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="is-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  Loading the Database</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="Search for Posts" type="text"/></div></div><hr/><div class="no-result" id="local-search-results"></div><div id="local-search-stats-wrap"></div></div></div><div id="search-mask"></div><script src="/js/search/local-search.js"></script></div></div><script src="/live2dw/lib/L2Dwidget.min.js?094cbace49a39548bed64abff5988b05"></script><script>L2Dwidget.init({"pluginRootPath":"live2dw/","pluginJsPath":"lib/","pluginModelPath":"assets/","tagMode":false,"debug":false,"model":{"jsonPath":"/live2dw/assets/wanko.model.json"},"display":{"position":"left","width":180,"height":360,"hOffset":0,"vOffset":-100},"mobile":{"show":true},"react":{"opacity":0.85},"log":false});</script></body></html>

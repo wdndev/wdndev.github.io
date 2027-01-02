@@ -1,0 +1,302 @@
+<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>HuggingFace Papers 2026-12-29 | 37.2° Blog</title><meta name="author" content="Firefly"><meta name="copyright" content="Firefly"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="数据来源：HuggingFace Papers  Latest Papers1. TerraWeld: Persistent 3D Worlds from Imperfect Generated ViewsAbstract:World generation requires high-quality novel views as well as persistent 3D reconstruct">
+<meta property="og:type" content="article">
+<meta property="og:title" content="HuggingFace Papers 2026-12-29">
+<meta property="og:url" content="https://wdndev.github.io/daily/hf/202612/2026-12-29/index.html">
+<meta property="og:site_name" content="37.2° Blog">
+<meta property="og:description" content="数据来源：HuggingFace Papers  Latest Papers1. TerraWeld: Persistent 3D Worlds from Imperfect Generated ViewsAbstract:World generation requires high-quality novel views as well as persistent 3D reconstruct">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://wdndev.github.io/img/wdn_icon.png">
+<meta property="article:published_time" content="2019-06-17T16:00:00.000Z">
+<meta property="article:modified_time" content="2027-01-02T03:41:24.690Z">
+<meta property="article:author" content="Firefly">
+<meta property="article:tag" content="AI">
+<meta property="article:tag" content="HuggingFace">
+<meta property="article:tag" content="Papers">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://wdndev.github.io/img/wdn_icon.png"><link rel="shortcut icon" href="/img/wdn_icon.png"><link rel="canonical" href="https://wdndev.github.io/daily/hf/202612/2026-12-29/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox/fancybox.min.css" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search/.xml","preload":false,"top_n_per_article":1,"unescape":false,"languages":{"hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found"}},
+  translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"簡"},
+  noticeOutdate: undefined,
+  highlight: {"plugin":"highlighjs","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":400},
+  copy: {
+    success: 'Copy successfully',
+    error: 'Copy error',
+    noSupport: 'The browser does not support'
+  },
+  relativeDate: {
+    homepage: true,
+    post: true
+  },
+  runtime: 'days',
+  dateSuffix: {
+    just: 'Just',
+    min: 'minutes ago',
+    hour: 'hours ago',
+    day: 'days ago',
+    month: 'months ago'
+  },
+  copyright: {"limitCount":100,"languages":{"author":"Author: Firefly","link":"Link: ","source":"Source: 37.2° Blog","info":"Copyright is owned by the author. For commercial reprints, please contact the author for authorization. For non-commercial reprints, please indicate the source."}},
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  source: {
+    justifiedGallery: {
+      js: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.js',
+      css: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.css'
+    }
+  },
+  isPhotoFigcaption: false,
+  islazyload: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: true,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: 'HuggingFace Papers 2026-12-29',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2027-01-02 11:41:24'
+}</script><noscript><style type="text/css">
+  #nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
+
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }
+</style></noscript><script>(win=>{
+    win.saveToLocal = {
+      set: function setWithExpiry(key, value, ttl) {
+        if (ttl === 0) return
+        const now = new Date()
+        const expiryDay = ttl * 86400000
+        const item = {
+          value: value,
+          expiry: now.getTime() + expiryDay,
+        }
+        localStorage.setItem(key, JSON.stringify(item))
+      },
+
+      get: function getWithExpiry(key) {
+        const itemStr = localStorage.getItem(key)
+
+        if (!itemStr) {
+          return undefined
+        }
+        const item = JSON.parse(itemStr)
+        const now = new Date()
+
+        if (now.getTime() > item.expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return item.value
+      }
+    }
+  
+    win.getScript = url => new Promise((resolve, reject) => {
+      const script = document.createElement('script')
+      script.src = url
+      script.async = true
+      script.onerror = reject
+      script.onload = script.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        script.onload = script.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(script)
+    })
+  
+    win.getCSS = (url,id = false) => new Promise((resolve, reject) => {
+      const link = document.createElement('link')
+      link.rel = 'stylesheet'
+      link.href = url
+      if (id) link.id = id
+      link.onerror = reject
+      link.onload = link.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        link.onload = link.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(link)
+    })
+  
+      win.activateDarkMode = function () {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      win.activateLightMode = function () {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+          if (t === 'dark') activateDarkMode()
+          else if (t === 'light') activateLightMode()
+        
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+    const detectApple = () => {
+      if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+    })(window)</script><link rel="stylesheet" href="/css/background.css"><meta name="generator" content="Hexo 7.3.0"></head><body><div id="web_bg"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src="/img/wdn_icon.png" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"/></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">Articles</div><div class="length-num">459</div></a><a href="/tags/"><div class="headline">Tags</div><div class="length-num">23</div></a><a href="/categories/"><div class="headline">Categories</div><div class="length-num">15</div></a></div><hr/><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> Content</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/paper_reading/pr_content"><i class="fa-fw fas fa-newspaper"></i><span> Paper</span></a></li><li><a class="site-page child" href="/llms/llms_idx"><i class="fa-fw fa-regular fa-bookmark"></i><span> LLMs</span></a></li><li><a class="site-page child" href="/jupyter"><i class="fa-fw fa-solid fa-file"></i><span> Jupyter</span></a></li><li><a class="site-page child" href="/dsa/dsa_idx"><i class="fa-fw fas fa-tree"></i><span> Algorithm</span></a></li><li><a class="site-page child" href="/program_language/pl_idx"><i class="fa-fw fas fa-code"></i><span> PLs</span></a></li></ul></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-calendar-days"></i><span> Daily</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/daily/github/index"><i class="fa-fw fas fa-arrow-trend-up"></i><span> Github</span></a></li><li><a class="site-page child" href="/daily/hot_news/index"><i class="fa-fw fas fa-brands fa-message"></i><span> HotNews</span></a></li><li><a class="site-page child" href="/daily/hf/index"><i class="fa-fw fas fa-face-smile"></i><span> HF</span></a></li><li><a class="site-page child" href="/daily/domain/index"><i class="fa-fw fas fa-book-open"></i><span> Arxiv</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="not-top-img fixed" id="page-header"><nav id="nav"><span id="blog-info"><a href="/" title="37.2° Blog"><span class="site-name">37.2° Blog</span></a></span><div id="menus"><div id="search-button"><a class="site-page social-icon search" href="javascript:void(0);"><i class="fas fa-search fa-fw"></i><span> Search</span></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> Content</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/paper_reading/pr_content"><i class="fa-fw fas fa-newspaper"></i><span> Paper</span></a></li><li><a class="site-page child" href="/llms/llms_idx"><i class="fa-fw fa-regular fa-bookmark"></i><span> LLMs</span></a></li><li><a class="site-page child" href="/jupyter"><i class="fa-fw fa-solid fa-file"></i><span> Jupyter</span></a></li><li><a class="site-page child" href="/dsa/dsa_idx"><i class="fa-fw fas fa-tree"></i><span> Algorithm</span></a></li><li><a class="site-page child" href="/program_language/pl_idx"><i class="fa-fw fas fa-code"></i><span> PLs</span></a></li></ul></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-calendar-days"></i><span> Daily</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/daily/github/index"><i class="fa-fw fas fa-arrow-trend-up"></i><span> Github</span></a></li><li><a class="site-page child" href="/daily/hot_news/index"><i class="fa-fw fas fa-brands fa-message"></i><span> HotNews</span></a></li><li><a class="site-page child" href="/daily/hf/index"><i class="fa-fw fas fa-face-smile"></i><span> HF</span></a></li><li><a class="site-page child" href="/daily/domain/index"><i class="fa-fw fas fa-book-open"></i><span> Arxiv</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div><div id="toggle-menu"><a class="site-page" href="javascript:void(0);"><i class="fas fa-bars fa-fw"></i></a></div></div></nav></header><main class="layout" id="content-inner"><div id="post"><div id="post-info"><h1 class="post-title">HuggingFace Papers 2026-12-29</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">Created</span><time class="post-meta-date-created" datetime="2019-06-17T16:00:00.000Z" title="Created 2019-06-18 00:00:00">2019-06-18</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">Updated</span><time class="post-meta-date-updated" datetime="2027-01-02T03:41:24.690Z" title="Updated 2027-01-02 11:41:24">2027-01-02</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/AI/">AI</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">Word count:</span><span class="word-count">9.7k</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">Reading time:</span><span>34min</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title="HuggingFace Papers 2026-12-29"><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">Post View:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div><article class="post-content" id="article-container"><blockquote>
+<p>数据来源：<a target="_blank" rel="noopener" href="https://huggingface.co/papers">HuggingFace Papers</a></p>
+</blockquote>
+<h2 id="Latest-Papers"><a href="#Latest-Papers" class="headerlink" title="Latest Papers"></a>Latest Papers</h2><h3 id="1-TerraWeld-Persistent-3D-Worlds-from-Imperfect-Generated-Views"><a href="#1-TerraWeld-Persistent-3D-Worlds-from-Imperfect-Generated-Views" class="headerlink" title="1. TerraWeld: Persistent 3D Worlds from Imperfect Generated Views"></a>1. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.42213">TerraWeld: Persistent 3D Worlds from Imperfect Generated Views</a></h3><p>Abstract:World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored feed-forward Gaussian predictor (TerraInit) then initializes scene attributes to improve rendering at novel viewpoints while preserving the recovered geometry. For scene refinement, our location-wise scene-welding strategy (3D Spot-Welding) samples scene locations one at a time. At each location, we render directional views spanning the surroundings and restore them with a single-step, reference-conditioned diffusion transformer (TerraFix). We keep the restored targets fixed and perform multiple Gaussian updates to consolidate local texture details before moving on. Experiments on 50 scenes show higher mean visual-quality and aesthetic scores and lower mean tracking and flow-cycle errors than the compared reconstruction baselines. Ablation studies support the roles of depth alignment and learned initialization, while target reuse reduces restoration calls relative to per-step refresh. Project page: this https URL</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p>LLM Analysis Failed: Error: Kimi内容未就绪或抓取失败: 2612.42213 (HTTP 429)</p>
+</div></details>
+<p><strong>Authors</strong>: Yuning Gong,Chenjie Cao,Tengfei Wang,Yisu Zhang,Xuhui Zuo,Junta Wu,Zhenwei Wang,Yuanyuan Gao,Yangfu Li,Hao Yu,Yanci Zhang,Chunchao Guo</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.42213.pdf">https://arxiv.org/pdf/2612.42213.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.42213">https://arxiv.org/abs/2612.42213</a></p>
+<p><strong>Arxiv ID</strong>: 2612.42213</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.42213">https://papers.cool/arxiv/2612.42213</a></p>
+<p><strong>Published</strong>: 2026-12-29T04:56:33.164Z</p>
+<p><strong>Updated</strong>: 2026-12-29T04:56:33.164Z</p>
+<hr>
+<h3 id="2-Improving-Generalist-Policies-via-Contrastive-Flow-at-Test-Time"><a href="#2-Improving-Generalist-Policies-via-Contrastive-Flow-at-Test-Time" class="headerlink" title="2. Improving Generalist Policies via Contrastive Flow at Test-Time"></a>2. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.27445">Improving Generalist Policies via Contrastive Flow at Test-Time</a></h3><p>Abstract:Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already localizes the action-relevant visual regions in its text-to-vision attention, yet the generated actions remain under-conditioned on those regions. To ground the actions in these regions, we propose ContrastFlow, a test-time method that needs no additional training and no auxiliary models. ContrastFlow masks the attended visual tokens to obtain a negative reference from the policy itself, and amplifies the contrast between the velocity predictions with and without those tokens during flow integration. We show that ContrastFlow substantially improves the vision-language-action model $\pi<em>{0.5}$ and the world action model Cosmos3 on the out-of-distribution tests of LIBERO-PRO and the 120 tasks of RoboLab in simulation. In real-world evaluations across four fine-grained manipulation tasks, our method improves the performance of five models ($\pi</em>{0.5}$, MolmoAct2, Anchor-Align, Cosmos3-Edge, and Qwen-GR00T) spanning three architectures while incurring minimal inference overhead. We further show, through a detailed analysis, that ContrastFlow shifts action plans toward the target and reduces their variance by about half. Project Page: this http URL</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p style="background-color: rgba(135, 206, 235, 0.3);border-radius: 0.4rem;padding: 10px;margin: 10px 0;margin-left: -10px;font-weight: bold;">
+Q: 这篇论文试图解决什么问题？ 这篇论文试图解决的是：\*\*通用机器人策略虽然能够“看见并定位”任务相关的视觉区域，但生成的动作却没有充分依据这些区域，导致在分布变化场景下仍然机械复现训练时的动作。\*\* 具体而言，论文关注以下问题： - \*\*动作过度依赖训练先验\*\*：当目标物体位置、任务目标或场景布局发生变化时，策略仍可能执行训练分布中的轨迹。例如，盘子被移动后，机器人仍把碗送往盘子原来的位置。 - \*\*视觉定位与动作生成脱节\*\*：策略的文本—视觉注意力通常已经能够正确关注当前子目标，如接近阶段关注待抓取物体、搬运阶段关注目标位置，但最终动作并未充分利用这些视觉信息。 - \*\*现有改进方法成本较高\*\*：部分方法需要额外训练、目标检测或跟踪模型、人工指定掩码，或者专门的参考图像，增加了部署成本和推理延迟。 - \*\*精细操作对视觉对齐尤其敏感\*\*：在线缆插入、适配器插接、离心管装载和滴定等任务中，较小的末端对齐误差就可能导致失败，而训练数据中的精确对齐片段较少，策略往往学习不足。 因此，论文希望设计一种\*\*测试时可用、无需额外训练和辅助模型\*\*的方法，直接利用冻结策略自身的注意力构造对比信号，在流匹配动作生成过程中增强动作对当前视觉证据的依赖，从而减少记忆性行为，提高分布外泛化能力和精细操作精度。这一方法即 \*\*ContrastFlow\*\*。 Q2: 有哪些相关研究？ 与这篇论文相关的研究主要分为四类：\*\*模仿学习中的视觉落地问题、基于流匹配的机器人策略、生成模型引导方法，以及机器人策略的测试时引导方法。\*\* ## 1. 模仿学习与视觉落地 这类研究解释了为什么机器人策略可能“看对了，却做错了”。 - \*\*Causal Confusion in Imitation Learning（de Haan 等，2019）\*\* 指出模仿学习可能利用与正确动作仅具有相关性的线索，而非真正的因果因素，从而产生因果混淆。 - \*\*Shortcut Learning in Generalist Robot Policies（Xing 等，2025）\*\* 研究通用机器人策略中的捷径学习，分析数据多样性和数据碎片化如何影响策略对视觉信息的利用。 - \*\*LIBERO-PRO（Zhou 等，2025）\*\* 通过交换物体位置构造分布外测试，检验策略是否依赖训练时记住的物体位置和轨迹。论文中的“行为先验”问题正是：即使指令和当前图像已经指明目标，策略仍重复训练场景中的动作。 这些工作揭示了问题，而 ContrastFlow 试图在不重新训练策略的情况下缓解这一问题。 ## 2. 基于流匹配的通用机器人策略 这类工作构成了 ContrastFlow 的应用基础。 - \*\*Flow Matching（Lipman 等，2023）与 Rectified Flow（Liu 等，2023）\*\* 通过学习速度场，将随机噪声逐步转化为动作样本，为连续动作生成提供基础。 - \*\* π_0  与  π_(0.5) （Black 等，2025）\*\* 使用视觉语言模型和流匹配动作专家，将视觉、语言与机器人状态转化为连续动作。 - \*\*MolmoAct2\*\* 同样采用视觉语言表示与流式动作生成，是论文真实机器人实验中的模型之一。 - \*\*StarVLA / Qwen-GR00T\*\* 提供模块化视觉语言—动作架构，其中 Qwen-GR00T 将 Qwen 视觉语言模型与基于 DiT 的动作专家结合。 - \*\*Cosmos3\*\* 属于世界动作模型，通过 DiT 联合生成未来视频和机器人动作，说明 ContrastFlow 不仅适用于典型 VLA，也可用于世界动作模型。 - \*\*Anchor-Align\*\* 通过表示锚定和语言—动作对齐改善 VLA 微调，可与 ContrastFlow 组合使用。 这些研究主要改进模型架构或训练方式；ContrastFlow 则保持模型冻结，只改变测试时的动作生成过程。 ## 3. 图像与视频生成中的引导方法 ContrastFlow 在机制上受到生成模型引导技术的启发。 - \*\*Classifier-Free Guidance，CFG（Ho 与 Salimans，2022）\*\* 放大有条件预测与无条件预测之间的差异，以增强生成结果对条件的遵循。通常需要在训练时随机丢弃条件，从而获得无条件分支。 - \*\*Self-Attention Guidance，SAG（Hong 等，2023）\*\* 对噪声样本中的高注意力区域进行模糊处理，构造较弱的预测，以改善图像生成质量。 - \*\*Perturbed-Attention Guidance，PAG（Ahn 等，2024）\*\* 将部分自注意力矩阵替换为单位矩阵，破坏结构信息并构造对比预测。 - \*\*基于弱模型或退化条件的引导\*\* 包括使用较弱版本的模型、负提示或语义退化条件构造负参考，例如 Karras 等的“用较差版本的模型引导自身”等方法。 这些技术主要提升图像质量或文本一致性；ContrastFlow 的区别在于，\*\*退化的是当前视觉观测中与任务最相关的区域，目标是增强机器人动作对视觉证据的依赖\*\*。 ## 4. 机器人策略的测试时引导 这是与论文最直接相关的一组研究。 | 方法 | 核心机制 | 与 ContrastFlow 的主要区别 | |---|---|---| | \*\*ACG\*\* | 扰动注意力，获得退化的速度预测 | 主要提升动作块的时间一致性，不直接增强对任务相关视觉区域的条件依赖 | | \*\*PCD\*\* | 对原始观测和目标物体被遮蔽的观测进行动作分布对比 | 通常需要人工提示或检测器选择目标，并涉及跟踪、修复和动作重加权；ContrastFlow 直接引导速度场 | | \*\*CAG\*\* | 对比有语言条件与无语言条件的动作预测 | 强化指令条件，基本不改变视觉条件；ContrastFlow 保留指令并遮蔽视觉证据 | | \*\*TAG\*\* | 使用目标无关参考图像进行引导 | 需要目标擦除图像和额外校准训练；ContrastFlow 从当前策略和当前观测构造负参考 | | \*\*KNOWS\*\* | 利用注意力进行碰撞规避 | 主要面向安全性，而非视觉落地和分布外动作泛化 | 此外，\*\*REACH\*\* 通过显式恢复行为提高可靠性，\*\*TEMPO\*\* 利用时间上下文改善动态操作，也有研究通过选择扩散噪声或流反转转向来提升策略鲁棒性。这些方法从训练、时序建模或采样策略等角度改善机器人策略，与 ContrastFlow 的注意力对比机制有所不同。 ## ContrastFlow 的相对定位 ContrastFlow 的核心差异可以概括为： - \*\*负参考来自策略自身\*\*：利用文本—视觉注意力遮蔽高关注视觉 token，无需独立的无条件模型。 - \*\*无需额外训练或辅助模型\*\*：不需要目标检测、跟踪、图像修复或目标擦除训练。 - \*\*随子目标动态更新\*\*：每次重新规划时重新提取注意力，而不是只在首帧确定目标。 - \*\*直接作用于流速度场\*\*：通过原始预测与遮蔽预测之差引导动作生成。 - \*\*与 CFG 互补\*\*：CFG 强化语言条件，ContrastFlow 强化视觉条件，两者可以同时使用。 因此，这篇论文位于\*\*生成模型引导、视觉落地和通用机器人策略测试时适应\*\*三个研究方向的交叉位置。 Q3: 论文如何解决这个问题？ 论文提出 \*\*ContrastFlow\*\*，核心思路是：\*\*利用策略自身的文本—视觉注意力找到任务相关区域，暂时遮蔽这些区域构造一个“视觉证据不足”的负参考，再在流匹配采样过程中放大原始预测与负参考之间的差异，从而增强动作对当前视觉观测的依赖。\*\* 整个过程可以概括为“\*\*定位—遮蔽—对比—引导\*\*”。 ## 1. 从策略自身提取任务相关视觉区域 在每次重新规划动作时，ContrastFlow 读取视觉语言塔中某一层的\*\*文本到视觉注意力\*\*，并对注意力头和指令 token 求平均，得到每个视觉 token 的重要性分数。 原始注意力不能直接用于遮蔽，因为其中存在与任务内容无关的 \*\*attention sink\*\*。因此，论文采用两种过滤方式： - 删除在不同任务和层中反复出现在固定网格位置的注意力汇点； - 将空间上孤立、周围 token 注意力都很低的异常峰值替换为邻域均值。 随后，选择注意力分数最高的前  rho  比例视觉 token，将其输入嵌入置零，得到遮蔽观测  I^(-) 。不同模型的遮蔽位置略有不同：典型 VLA 遮蔽视觉嵌入，Cosmos3 则遮蔽对应的视频 latent。 ## 2. 用同一冻结策略生成两个速度预测 流匹配策略从噪声动作块  A_0  出发，通过多步速度预测生成最终动作。ContrastFlow 在\*\*相同噪声动作块  A_(τ)  和相同流时间  τ \*\* 上，分别进行两次预测：
+</p>
+
+<p>v=v<em>(θ)(A</em>(τ),τ,(I,L,q)),</p>
+<p>v^(-)=v<em>(θ)(A</em>(τ),τ,(I^(-),L,q)).<br> 其中： -  v  是使用完整视觉观测得到的**基础速度**； -  v^(-)  是遮蔽高注意力区域后得到的**对比速度**，即负参考； - 指令  L 、机器人状态  q  和模型参数均保持不变。 由于两次预测只相差任务相关的视觉证据，其差异<br>G=v-v^(-)<br> 可以被理解为这些视觉证据对动作预测所带来的贡献。 ## 3. 放大视觉证据带来的速度差异 ContrastFlow 将差异按引导强度  ω  放大，得到新的动作速度： </p>
+<p>v<em>(ContrastFlow)=v+ω G =(1+ω)v-ω v^(-).<br> 随后，用该速度替代原策略速度，执行正常的 Euler 流积分：<br>A</em>(τ<em>k) = A</em>(τ<em>k-1) +Deltaτ,v</em>(ContrastFlow).<br> 当  ω=0  时，方法退化为原始策略。整个过程中模型保持冻结，**不需要额外训练，也不需要目标检测器、跟踪器或图像修复模型**。 其直观作用是：遮蔽目标后，策略往往更加依赖训练时形成的行为先验，预测更偏向目标原来的位置；反向减去这一预测，就会抑制这种记忆性动作，并放大指向当前目标位置的视觉修正。 ## 4. 随子目标动态更新，而非固定遮蔽某个物体 注意力掩码在每次重新规划时更新，因此能够跟随任务阶段变化： - 接近阶段主要遮蔽待抓取物体； - 抓取后的搬运阶段主要遮蔽放置目标； - 后续子任务则转向新的任务相关区域。 这比只在首帧检测并移除固定目标更适合多阶段、长时程任务。 ## 5. 同时改善动作计划的偏差与方差 论文进一步从动作分布角度解释了该方法的有效性： - **降低偏差**：引导后的夹爪轨迹终点整体向当前任务目标移动，平方偏差约降低  9% ； - **降低方差**：不同噪声初始化产生的动作计划更加集中，终点方差约降低  49% 。 完整观测和遮蔽观测的预测通常沿近似相同的方向变化，但遮蔽预测对噪声扰动更敏感。因此，减去遮蔽预测会削弱两种预测共享的随机变化，使不同采样得到的动作计划逐渐收敛。实验也表明，收益并非来自任意遮蔽：随机 token 或最低注意力 token 的掩码几乎不能提升成功率。 此外，ContrastFlow 与传统 CFG 强化的是不同条件：**CFG 强化语言指令，ContrastFlow 强化视觉证据**，因此二者可以组合使用。 总体上，该方法没有直接修复策略的视觉定位能力，而是利用其已经较准确的注意力定位，**把“看对了”进一步转化为“做对了”**。 Q4: 论文做了哪些实验？ 论文围绕“**是否有效、为何有效、能否泛化、成本多高**”展开了较完整的实验，包括仿真基准、真实机器人、机制分析和消融实验。 ## 1. 仿真基准实验 使用两类策略：**VLA 模型  π<em>(0.5) ** 和**世界动作模型 Cosmos3**，并与 ACG、CAG、TAG、PCD 等测试时引导方法比较。 ### RoboLab-120：测试未知任务泛化 - 包含 120 个操作任务，覆盖抓取放置、堆叠、拆堆和分类等。 - 所有场景、物体布局和渲染对策略都是新的。 - 每个任务运行 10 个回合，每种方法共 1,200 次 rollout。 - 按 simple、moderate、complex 三个难度统计结果。 主要结果： -  π</em>(0.5)  的总体成功率从 **27.1% 提升至 33.7%**。 - 随任务难度增加，提升从简单任务的 **4.9 个百分点**扩大到复杂任务的 **11.8 个百分点**。 - Cosmos3 从 **36.8% 提升至 40.8%**，在复杂任务上提升最明显。 - ContrastFlow 在各难度上均达到或超过对比方法。 ### LIBERO-PRO：测试位置交换下的行为记忆 四个测试套件分别改变： - **Spatial**：物体空间布局； - **Object**：需要抓取的物体； - **Goal**：固定场景中的任务目标； - **Long**：多个子任务组成的长时程任务。 这些测试通过交换物体位置，检验策略是否仍沿训练轨迹前往旧位置。结果为： -  π<em>(0.5)  总体成功率从 **26.9% 提升至 33.1%**，并在所有套件上超过其他基线。 - Cosmos3 从 **19.1% 提升至 23.9%**，其中 Object 套件从 **12.4% 提升至 23.4%**。 此外，Cosmos3 原本已经使用语言 CFG；加入 ContrastFlow 后仍能提升性能，说明**语言引导与视觉引导具有互补性**。 ## 2. 超参数与掩码消融实验 ### 引导强度和遮蔽比例 在 LIBERO-PRO 的 22 个任务上，每个设置进行较充分采样，研究： - 引导强度从 0.5 到 6 的变化； - 每台相机的视觉 token 遮蔽比例从 5% 到 35% 的变化。 结果显示，成功率在较宽参数范围内都高于基础策略，说明方法并不依赖非常精细的参数调节。 ### 遮蔽哪些 token 才有效 在掩码大小相同的条件下，比较： - 最高注意力 token； - 最低注意力 token； - 随机 token； - 未过滤 attention sink 的高注意力 token； - 使用上一次策略调用的掩码； - 将注意力掩码移动到其他图像位置。 结果表明，随机或最低注意力掩码的成功率接近甚至低于基础策略，而高注意力掩码效果最好。这说明收益来自**遮蔽任务相关视觉证据**，而不是任意扰动图像。过滤注意力汇点能进一步提升性能，复用前一次掩码则只带来很小的性能损失。 ## 3. 注意力与子目标分析 论文不仅比较成功率，还验证策略的注意力是否确实定位正确： - 以不含任务要求的描述作为对照，例如只描述“黑色碗和盘子”。 - 分别测量接近阶段和搬运阶段，注意力落在待抓取物体、放置目标和无关物体上的质量。 结果显示： - 接近阶段，对待抓取物体的注意力相对提高约 **1.27–1.30 倍**； - 搬运阶段，对目的地的注意力提高约 **1.41 倍**； - 基础策略和 ContrastFlow 的注意力分布非常接近，但后者成功率更高。 这支持论文的核心判断：**问题不在于策略完全找不到目标，而在于动作没有充分利用正确定位到的信息。** 补充实验还发现： - 在可观察两个阶段的失败 rollout 中，**66.2%** 的基础策略在抓取前和搬运后都将注意力峰值放在正确目标上。 - 文本—视觉注意力比动作—视觉注意力更能定位任务相关区域。 - 在位置交换任务中，遮蔽高注意力区域会使动作预测进一步偏向目标的训练位置，而 ContrastFlow 加入相反的对比项，从而偏向当前目标。 ## 4. 动作计划偏差与方差实验 论文固定观测，并使用不同高斯噪声初始化生成动作计划，比较基础策略和 ContrastFlow 的夹爪轨迹终点分布。 主要发现： - 动作计划整体向任务目标移动，平方偏差约降低 **9%**； - 不同噪声初始化产生的终点方差约降低 **49%**； - 在 120 个任务、每种方法 3,840 次 rollout 的实验中，成功率从 **25.6% 提升至 31.0%**。 为区分两种收益，论文进一步交换两种策略的“计划中心”： - 基础策略使用 ContrastFlow 的计划中心后，成功率为 **30.8%**； - ContrastFlow 使用基础策略的计划中心、但保留较低方差后，成功率为 **30.0%**； - 两者分别为 **27.1%** 和 **33.7%**。 因此，**降低偏差和降低方差都独立贡献了性能提升**。另一个对照实验仅对动作进行均匀收缩，虽然同样降低方差，却使成功率从 27.1% 降至 24.3%，说明简单地减少动作随机性并不足够。 ## 5. 真实机器人精细操作实验 在 7 自由度 xArm7 上设计四个需要精确末端对齐的任务： | 任务 | 主要难点 | 基础  π</em>(0.5)  | ContrastFlow | |—-|—-|—-:|—-:| | Cable Insertion | 将线缆精确放入狭窄线槽，并测试目标位置移动 | 25.0% | 75.0% | | Adapter Relocation | 无力和触觉反馈条件下，将双插脚同时插入插座 | 20.0% | 62.5% | | Centrifuge Loading | 选择指定颜色试管，并装入满足配平要求的转子孔位 | 25.0% | 60.0% | | Titration | 稳定抓取小型旋塞、滴液并停在目标液位 | 11.7% | 50.0% | 其中较突出的结果包括： - 线缆管理器移动到未见位置时，成功率从 **0% 提升至 70%**。 - 离心管的未见中间槽位测试从 **5% 提升至 55%**。 - 滴定任务除操作成功率提升外，成功试验的停止液位均方误差也由 **3.0 降至 2.5**。 - 线缆插入的补充测量显示，释放前的横向对齐误差平均降低 **74%**。 ## 6. 跨模型、跨架构实验 除  π<em>(0.5)  外，还在 Cable Insertion 和 Adapter Relocation 上测试四种策略： - **Qwen-GR00T**：VLM 与独立 DiT 动作专家； - **Cosmos3-Edge**：世界动作模型； - **Anchor-Align**：经过表示锚定和语言—动作对齐微调的 VLA； - **MolmoAct2**：另一种 VLA 架构。 所有模型在两个任务上都取得提升，绝对成功率增幅约为 **20–43 个百分点**。例如，MolmoAct2 在线缆插入任务上从 60.0% 提升至 88.6%，Qwen-GR00T 在适配器插接上从 0% 提升至 43.3%。 ## 7. 推理开销与定性 rollout 实验 最后，论文比较了成功率与推理延迟： - ContrastFlow 的延迟接近基础  π</em>(0.5) ； - TAG 和 PCD 更慢，其中 PCD 的延迟高出数倍； - 低额外开销来自批量执行原始与遮蔽预测，以及使用自定义 Triton kernel 提取注意力，同时保留其余前向过程中的 FlashAttention。 附录还提供了仿真和真实任务的成功、失败轨迹，直观展示基础策略抓错物体、前往旧位置或末端对齐失败，而 ContrastFlow 能跟随当前目标并完成精细对齐。 Q5: 有什么可以进一步探索的点？ 基于论文的方法和实验结果，后续可以从**注意力可靠性、引导机制、长时程任务、安全性、理论分析和评测范围**等方向继续探索。 ## 1. 从固定参数转向自适应引导 目前引导强度  ω  和遮蔽比例  rho  主要按模型与基准统一设置。更合理的做法是根据当前状态动态调整： - 注意力集中且多视角一致时，增强引导； - 注意力分散、频繁跳变或多个目标得分接近时，减弱引导； - 在流生成早期侧重全局目标对齐，后期精细调整动作； - 根据原始与遮蔽速度之差、动作不确定性或任务阶段在线选择参数。 这可以减少错误注意力或过度引导造成的动作震荡、过度修正和接触不稳定。 ## 2. 研究注意力错误时方法是否仍然可靠 ContrastFlow 默认高注意力区域就是动作相关证据，但论文的失败分析也表明，注意力并非始终位于正确目标上。后续可研究： - 注意力正确但语义不充分的情况，例如只关注物体局部而非抓取点或插入方向； - 多物体、遮挡、反射和相似干扰物下的错误定位； - 融合文本—视觉注意力、动作—视觉注意力、跨层信息和多相机一致性； - 为掩码增加置信度估计，在低置信度时回退到基础策略。 还可以进一步区分“目标定位正确”与“操作所需几何信息完整”，后者对插入和装配尤其重要。 ## 3. 改进负参考的构造方式 当前方法直接将高注意力视觉 token 的嵌入置零。这种输入可能与训练分布差异较大，因此速度变化不仅反映视觉证据被移除，也可能包含输入异常带来的扰动。可比较： - 软遮蔽或按注意力连续加权； - 使用背景特征、邻域特征或历史观测替换目标区域； - 遮蔽不同比例的边缘区域与核心区域； - 构造保留目标、改变背景的反向参考，以分离目标信息和场景先验； - 使用多组随机负参考并集成，降低单次遮蔽的偶然性。 关键问题是：如何构造**只削弱目标视觉证据、尽量不引入其他分布偏移**的反事实观测。 ## 4. 加强长时程任务与错误恢复能力 论文在 LIBERO-PRO Long 套件上的提升相对有限，尤其 Cosmos3 仅从 3.4% 提升至 3.8%。这表明局部视觉落地增强并不能完全解决长时程规划问题。后续可结合： - 显式子目标状态和任务进度记忆； - 抓取、放置、插入是否成功的阶段验证； - 失败后的重新抓取、重新定位和重试策略； - 跨重新规划步骤保持注意力与目标身份的一致性； - 将 ContrastFlow 与高层规划器或视觉语言推理模块结合。 值得区分失败究竟来自单步动作未落地，还是来自子目标切换、状态估计和恢复能力不足。 ## 5. 将视觉引导与安全、接触约束结合 放大速度差可能提高目标对齐能力，但也可能带来超调、碰撞或接触力过大的风险，尤其是在精细插接任务中。可探索： - 对引导后的速度或动作增量设置幅值约束； - 将末端工作空间、碰撞区域和关节限制纳入动作投影； - 根据接触阶段自动降低引导强度； - 融合力觉、触觉或本体感觉，形成多模态对比引导； - 分析视觉引导对动作平滑性、峰值接触力和恢复行为的影响。 这有助于判断该方法能否从“提高成功率”进一步走向“稳定、安全地部署”。 ## 6. 完善理论解释并确定适用边界 附录通过 Tweedie 公式解释了速度对比与分布重加权的关系，但该解释依赖理想条件均值场，实际策略只是其近似。后续可研究： - 学习误差、非高斯动作分布和有限步 Euler 积分下的理论性质； - 何时对比项会降低偏差，何时反而偏离目标； - 方差下降与噪声响应差异之间的充分条件； - 引导强度、遮蔽比例与最终动作分布之间的关系； - 多步引导是否可能导致分布过度集中或失去必要探索。 论文已证明均匀降低方差并不能提升成功率，因此还需要更细致地区分“有用的视觉引导收缩”和“单纯的随机性降低”。 ## 7. 降低额外计算并探索知识蒸馏 虽然真实机器人实验通过批量预测和复用前一次掩码降低了开销，但 ContrastFlow 原则上仍需要额外的遮蔽预测。可研究： - 缓存并复用视觉前缀、注意力键值和部分中间特征； - 只在关键流时间步或关键任务阶段进行引导； - 使用低秩或单步近似估计对比速度； - 将引导后的动作蒸馏回基础策略，使部署时无需双分支推理； - 比较“推理时引导”和“训练时视觉对比正则化”的性能与成本。 ## 8. 扩大真实世界评测与失败模式覆盖 真实实验仅覆盖四个精细任务，且部分基础策略成功率很低。后续应扩大至： - 更多机器人形态、相机配置和动作空间； - 非刚性物体、透明物体、动态目标和严重遮挡； - 光照、背景、相机位姿与目标外观的复合变化； - 多目标指令、语言歧义和人际交互场景； - 基础策略已具有较高成功率的任务，以检验是否仍有一致收益。 特别需要测试论文中超参数研究暂未覆盖的近零成功率任务，以明确：**ContrastFlow 能否创造基础策略不具备的技能，还是主要释放已有但未被可靠调用的能力。**现有结果更支持后者。 ## 9. 探索训练与测试时引导的协同 ContrastFlow 完全无需训练是其优势，但不代表训练阶段无法受益。后续可将遮蔽视觉输入、视觉对比速度或目标一致性作为辅助训练信号，使策略在原始前向过程中就更充分地利用视觉信息。测试时再保留较弱引导，可能同时降低推理成本和行为先验依赖。 总体而言，最值得优先探索的是：**置信度自适应引导、反事实遮蔽的改进、长时程恢复能力，以及接触安全约束**。这些方向分别对应当前方法在可靠性、负参考质量、复杂任务收益和真实部署方面的主要限制。 Q6: 总结一下论文的主要内容 ## 论文总结 这篇论文研究的是**通用机器人策略在分布变化下“看对了，却做错了”的问题**：策略的文本—视觉注意力通常已经能够定位当前任务相关物体，但生成的动作仍过度依赖训练场景中的行为先验。例如目标位置被交换后，机器人仍可能把物体送往目标的训练位置。 ### 1. 核心方法：ContrastFlow 论文提出一种**测试时动作引导方法**，无需额外训练，也不需要目标检测器、跟踪器或其他辅助模型。其流程为： - 在每次重新规划时，提取策略自身的文本—视觉注意力，并过滤与任务无关的注意力汇点； - 将注意力最高的前  rho  比例视觉 token 遮蔽，构造视觉证据受损的负参考观测； - 使用同一个冻结策略，在相同噪声动作块和流时间上分别预测原始速度与遮蔽速度： </p>
+<p>v=v<em>(θ)(A</em>(τ),τ,(I,L,q)),qquad v^(-)=v<em>(θ)(A</em>(τ),τ,(I^(-),L,q)).</p>
+<ul>
+<li>放大两次预测的差异，用引导后的速度完成流匹配积分：<br>v<em>(ContrastFlow) =v+ω(v-v^(-)),<br>其中  ω  为引导强度， ω=0  时恢复原始策略。 由于语言指令和机器人状态保持不变，该对比项主要增强动作对当前任务相关视觉证据的依赖。掩码还会随子目标更新，例如从接近阶段的待抓取物体转向搬运阶段的放置目标。与主要强化语言条件的 CFG 不同，ContrastFlow 强化视觉条件，因此二者可以互补。 ### 2. 仿真实验结果 论文在  π</em>(0.5)  和 Cosmos3 上验证方法，并与 ACG、CAG、TAG、PCD 等方法比较： - **RoboLab-120**： π<em>(0.5)  总体成功率由 **27.1% 提升至 33.7%**，Cosmos3 由 **36.8% 提升至 40.8%**；任务越复杂，提升通常越明显。 - **LIBERO-PRO**：在物体位置交换造成的分布外测试中， π</em>(0.5)  由 **26.9% 提升至 33.1%**，Cosmos3 由 **19.1% 提升至 23.9%**。 - 消融实验表明，随机 token 或最低注意力 token 的掩码几乎没有收益，说明提升来自对**任务相关视觉区域**的遮蔽，而非任意输入扰动。 ### 3. 真实机器人实验 在 xArm7 上完成四项精细操作： - 线缆插入：成功率由 **25.0% 提升至 75.0%**，目标移动到未见位置时由 **0% 提升至 70%**； - 适配器迁移与插接：由 **20.0% 提升至 62.5%**； - 离心管装载：由 **25.0% 提升至 60.0%**； - 滴定操作：由 **11.7% 提升至 50.0%**，停止液位精度也有所改善。 此外，方法还在 Qwen-GR00T、Cosmos3-Edge、Anchor-Align 和 MolmoAct2 上取得一致提升，覆盖 VLA、VLM+DiT 和世界动作模型三类架构。通过批量预测、复用前次掩码和自定义注意力提取内核，额外推理延迟较小。 ### 4. 机制分析 论文将性能提升归因于动作计划分布的两方面变化： - **偏差降低**：计划终点更靠近当前任务目标，平方偏差约降低 **9%**； - **方差降低**：不同噪声初始化产生的计划更加集中，夹爪终点方差约降低 **49%**。 干预实验显示，两种变化都能独立提高成功率；而单纯均匀收缩动作、降低方差反而会降低成功率。因此，收益并非简单来自减少随机性，而是来自**由视觉证据引导的定向修正与分布集中**。 ### 5. 主要贡献与边界 论文的主要贡献是揭示并利用了一个容易被忽视的现象：**策略自身注意力已经提供了可用的视觉落地信号，问题主要在于动作生成没有充分利用它。**ContrastFlow 将这种信号直接注入流速度场，在保持模型冻结的情况下改善分布外泛化和精细对齐。 其适用性仍依赖注意力定位质量和基础策略已有能力；对于长时程规划、错误恢复以及注意力本身错误的场景，仅靠局部视觉对比引导并不充分。整体而言，论文提供了一种简单、通用且低开销的途径，将通用机器人策略的“正确定位”更可靠地转化为“正确动作”。 Q7: 想要进一步了解论文 以上只是了解一篇论文的几个基本FAQ。如果你还想与Kimi进一步讨论该论文，请点击 <a target="_blank" rel="noopener" href="http://kimi.com/_prefill_chat?prefill_prompt=我们要讨论的论文是Improving%20Generalist%20Policies%20via%20Contrastive%20Flow%20at%20Test-Time，链接是https://arxiv.org/pdf/2612.27445，已有的FAQ链接是https://papers.cool/arxiv/kimi?paper=2612.27445。请以此为基础，继续回答我后面的问题。&amp;system_prompt=你是一个学术助手，后面的对话将围绕着以下论文内容进行，已经通过链接给出了论文的PDF和论文已有的FAQ。用户将继续向你咨询论文的相关问题，请你作出专业的回答，不要出现第一人称，当涉及到分点回答时，鼓励你以markdown格式输出。&amp;send_immediately=false"><strong>这里</strong></a> 为你跳转Kimi AI网页版，并启动一个与该论文相关的新会话。</li>
+</ul>
+</div></details>
+<p><strong>Authors</strong>: Dwip Dalal,Chahit Jain,Aditya Potnis,Paul Pamichev,Yanlin Chen,Svetlana Lazebnik,Unnat Jain</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.27445.pdf">https://arxiv.org/pdf/2612.27445.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.27445">https://arxiv.org/abs/2612.27445</a></p>
+<p><strong>Arxiv ID</strong>: 2612.27445</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.27445">https://papers.cool/arxiv/2612.27445</a></p>
+<p><strong>Published</strong>: 2026-12-29T04:56:33.158Z</p>
+<p><strong>Updated</strong>: 2026-12-29T04:56:33.158Z</p>
+<hr>
+<h3 id="3-Chronicle-A-Unified-Data-Post-Training-and-Evaluation-Framework-for-Real-Time-Dual-Brain-Voice-Agents"><a href="#3-Chronicle-A-Unified-Data-Post-Training-and-Evaluation-Framework-for-Real-Time-Dual-Brain-Voice-Agents" class="headerlink" title="3. Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents"></a>3. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.41890">Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents</a></h3><p>Abstract:We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For data construction, we build a live-execution closed-loop collection pipeline that decouples offline user behavior specifications encoding task constraints, knowledge boundaries, and dependency-gated nodes from an online agentic user simulator equipped with read-only environment perception, asynchronous timing decisions, and first-person appraisal to generate real-time spoken instructions in live sandboxes, while further exploring a node-free simulated back-brain for low-resource training. We also explore a multi-stage post-training pipeline spanning mixed SFT and online RL, combining Predicate Graph process rewards with Sibling Branching counterfactual replay to address sparse terminal credit assignment, node-criticality differentiation, and fatal delegation error attribution across heterogeneous harnesses. Post-trained models substantially outperform their base models and match frontier closed-source realtime voice models on WavAgentBench while preserving foundational spoken and full-duplex capabilities. Finally, we conduct systematic attribution analyses over trajectory synthesis paradigms, role pools, SFT data composition, harness protocols, and RL mechanisms, and open-source the complete framework, benchmark, data, and model weights.</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p>LLM Analysis Failed: Error: Kimi内容未就绪或抓取失败: 2612.41890 (HTTP 429)</p>
+</div></details>
+<p><strong>Authors</strong>: Yangzhuo Li,Yifu Chen,Shengpeng Ji,Shangyue Jia,Hongchen Pan,Changhao Pan,Jingyu Lu,Tianle Liang,Haorong Ying,Wenrui Liu,Fei Liu,Sitong Cheng,Liumeng Xue,Lin Li,Qingyang Hong</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.41890.pdf">https://arxiv.org/pdf/2612.41890.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.41890">https://arxiv.org/abs/2612.41890</a></p>
+<p><strong>Arxiv ID</strong>: 2612.41890</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.41890">https://papers.cool/arxiv/2612.41890</a></p>
+<p><strong>Published</strong>: 2026-12-29T04:56:33.146Z</p>
+<p><strong>Updated</strong>: 2026-12-29T04:56:33.146Z</p>
+<hr>
+<h3 id="4-Code2World2Action-Code-Guided-World-Action-Models"><a href="#4-Code2World2Action-Code-Guided-World-Action-Models" class="headerlink" title="4. Code2World2Action: Code-Guided World Action Models"></a>4. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.42338">Code2World2Action: Code-Guided World Action Models</a></h3><p>Abstract:World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot’s actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot’s embodiment and current scene. We instead follow a Code2World2Action pipeline, in which a coding agent solves the task in code and in a simulated world before the robot acts. This brings test-time reasoning and physics-based verification to the WAM. Our method, Coding-WAM, builds a physics twin of the current scene from a single RGB-D image. The agent translates the instruction into a program and revises it in the twin until the simulated robot completes the task. We render the successful rollout from the robot’s viewpoint as a twin video, which the WAM follows in closed loop using live observations. The twin video thus carries a plan tested in code to the WAM’s learned control, so the same policy handles unseen tasks and layouts without new human videos. Across seven unseen RoboTwin 2.0 tasks, the same WAM achieves a mean success rate of 61.6% with twin videos and 54.6% with human videos when fine-tuned on the same robot episodes. On a real robot, Coding-WAM places a previously unseen can at the specified target in 24 of 30 trials across novel layouts.</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p>LLM Analysis Failed: Error: Kimi内容未就绪或抓取失败: 2612.42338 (HTTP 429)</p>
+</div></details>
+<p><strong>Authors</strong>: Wenrui Bao,Xinxin Liu,Bin Ren,Yunhao Ge,Yuzhang Shang</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.42338.pdf">https://arxiv.org/pdf/2612.42338.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.42338">https://arxiv.org/abs/2612.42338</a></p>
+<p><strong>Arxiv ID</strong>: 2612.42338</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.42338">https://papers.cool/arxiv/2612.42338</a></p>
+<p><strong>Published</strong>: 2026-12-29T04:56:33.177Z</p>
+<p><strong>Updated</strong>: 2026-12-29T04:56:33.177Z</p>
+<hr>
+<h3 id="5-Unsupervised-Joint-Segmentation-and-Decipherment-of-Substitution-Ciphers"><a href="#5-Unsupervised-Joint-Segmentation-and-Decipherment-of-Substitution-Ciphers" class="headerlink" title="5. Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers"></a>5. <a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.38874">Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers</a></h3><p>Abstract:Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can stand for more than one letter, several cipher elements can stand for the same letters (homophones), and others stand for no letters at all (nulls and word breaks). Existing tools generally expect segmented ciphertext. We present an unsupervised method based on regularized expectation-maximization (EM) that infers the boundaries and the key jointly, using only the ciphertext and a general reference corpus in the candidate language. On seven unsegmented historical ciphers with known ground truth, our method on average outperforms the existing methods we test. When the ciphertext is segmented and each cipher element stands for just one letter, existing tools can still lead. On a previously undeciphered letter of Cosimo I de’ Medici without a known key, our method recovers passages of readable Italian that match historical accounts. We also release an open-source library and web interface.</p>
+<details class="toggle" ><summary class="toggle-button" style="">中文摘要</summary><div class="toggle-content"><p>翻译失败: Failed to request translation service</p>
+</div></details>
+<details class="toggle" ><summary class="toggle-button" style="">LLM Analysis</summary><div class="toggle-content"><p>LLM Analysis Failed: Error: Kimi内容未就绪或抓取失败: 2612.38874 (HTTP 429)</p>
+</div></details>
+<p><strong>Authors</strong>: Prabal Gupta</p>
+<p><strong>Categories</strong>: </p>
+<p><strong>PDF URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.38874.pdf">https://arxiv.org/pdf/2612.38874.pdf</a></p>
+<p><strong>Arxiv URL</strong>: <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.38874">https://arxiv.org/abs/2612.38874</a></p>
+<p><strong>Arxiv ID</strong>: 2612.38874</p>
+<p><strong>CoolPaper URL</strong>: <a target="_blank" rel="noopener" href="https://papers.cool/arxiv/2612.38874">https://papers.cool/arxiv/2612.38874</a></p>
+<p><strong>Published</strong>: 2026-12-29T04:56:33.170Z</p>
+<p><strong>Updated</strong>: 2026-12-29T04:56:33.170Z</p>
+<hr>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta">Author: </span><span class="post-copyright-info"><a href="https://wdndev.github.io">Firefly</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta">Link: </span><span class="post-copyright-info"><a href="https://wdndev.github.io/daily/hf/202612/2026-12-29/">https://wdndev.github.io/daily/hf/202612/2026-12-29/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta">Copyright Notice: </span><span class="post-copyright-info">All articles in this blog are licensed under <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> unless stating additionally.</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/AI/">AI</a><a class="post-meta__tags" href="/tags/HuggingFace/">HuggingFace</a><a class="post-meta__tags" href="/tags/Papers/">Papers</a></div><div class="post_share"><div class="social-share" data-image="/img/wdn_icon.png" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/sharejs/dist/js/social-share.min.js" defer></script></div></div><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>Related Articles</span></div><div class="relatedPosts-list"><div><a href="/daily/hf/202610/2026-10-01/" title="HuggingFace Papers 2026-10-01"><div class="cover" style="background: var(--default-bg-color)"></div><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2019-06-18</div><div class="title">HuggingFace Papers 2026-10-01</div></div></a></div><div><a href="/daily/hf/202610/2026-10-02/" title="HuggingFace Papers 2026-10-02"><div class="cover" style="background: var(--default-bg-color)"></div><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2019-06-18</div><div class="title">HuggingFace Papers 2026-10-02</div></div></a></div><div><a href="/daily/hf/202610/2026-10-03/" title="HuggingFace Papers 2026-10-03"><div class="cover" style="background: var(--default-bg-color)"></div><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2019-06-18</div><div class="title">HuggingFace Papers 2026-10-03</div></div></a></div></div></div></div><div class="aside-content" id="aside-content"><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>Catalog</span><span class="toc-percentage"></span></div><div class="toc-content is-expand"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#Latest-Papers"><span class="toc-text">Latest Papers</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-TerraWeld-Persistent-3D-Worlds-from-Imperfect-Generated-Views"><span class="toc-text">1. TerraWeld: Persistent 3D Worlds from Imperfect Generated Views</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-Improving-Generalist-Policies-via-Contrastive-Flow-at-Test-Time"><span class="toc-text">2. Improving Generalist Policies via Contrastive Flow at Test-Time</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-Chronicle-A-Unified-Data-Post-Training-and-Evaluation-Framework-for-Real-Time-Dual-Brain-Voice-Agents"><span class="toc-text">3. Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-Code2World2Action-Code-Guided-World-Action-Models"><span class="toc-text">4. Code2World2Action: Code-Guided World Action Models</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-Unsupervised-Joint-Segmentation-and-Decipherment-of-Substitution-Ciphers"><span class="toc-text">5. Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers</span></a></li></ol></li></ol></div></div></div></div></main><footer id="footer"><div id="footer-wrap"><div class="copyright">&copy;2023 - 2027 By Firefly</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="Read Mode"><i class="fas fa-book-open"></i></button><button id="translateLink" type="button" title="Switch Between Traditional Chinese And Simplified Chinese">簡</button><button id="darkmode" type="button" title="Switch Between Light And Dark Mode"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="Toggle between single-column and double-column"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside_config" type="button" title="Setting"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="Table Of Contents"><i class="fas fa-list-ul"></i></button><button id="go-up" type="button" title="Back To Top"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/tw_cn.js"></script><script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox/fancybox.umd.min.js"></script><div class="js-pjax"><script>if (!window.MathJax) {
+  window.MathJax = {
+    tex: {
+      inlineMath: [ ['$','$'], ["\\(","\\)"]],
+      tags: 'ams'
+    },
+    chtml: {
+      scale: 1.1
+    },
+    options: {
+      renderActions: {
+        findScript: [10, doc => {
+          for (const node of document.querySelectorAll('script[type^="math/tex"]')) {
+            const display = !!node.type.match(/; *mode=display/)
+            const math = new doc.options.MathItem(node.textContent, doc.inputJax[0], display)
+            const text = document.createTextNode('')
+            node.parentNode.replaceChild(text, node)
+            math.start = {node: text, delim: '', n: 0}
+            math.end = {node: text, delim: '', n: 0}
+            doc.math.push(math)
+          }
+        }, ''],
+        insertScript: [200, () => {
+          document.querySelectorAll('mjx-container').forEach(node => {
+            if (node.hasAttribute('display')) {
+              btf.wrap(node, 'div', { class: 'mathjax-overflow' })
+            } else {
+              btf.wrap(node, 'span', { class: 'mathjax-overflow' })
+            }
+          });
+        }, '', false]
+      }
+    }
+  }
+  
+  const script = document.createElement('script')
+  script.src = 'https://cdn.jsdelivr.net/npm/mathjax/es5/tex-mml-chtml.min.js'
+  script.id = 'MathJax-script'
+  script.async = true
+  document.head.appendChild(script)
+} else {
+  MathJax.startup.document.state(0)
+  MathJax.texReset()
+  MathJax.typesetPromise()
+}</script><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/katex/dist/katex.min.css"><script src="https://cdn.jsdelivr.net/npm/katex/dist/contrib/copy-tex.min.js"></script><script>(() => {
+  document.querySelectorAll('#article-container span.katex-display').forEach(item => {
+    btf.wrap(item, 'div', { class: 'katex-wrap'})
+  })
+})()</script></div><script async src="/js/title.js"></script><script defer="defer" id="ribbon" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/canvas-ribbon.min.js" size="150" alpha="0.6" zIndex="-1" mobile="false" data-click="true"></script><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+POWERMODE.shake = false;
+POWERMODE.mobile = false;
+document.body.addEventListener('input', POWERMODE);
+</script><script id="click-heart" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/click-heart.min.js" async="async" mobile="false"></script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">Search</span><span id="loading-status"></span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="is-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  Loading the Database</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="Search for Posts" type="text"/></div></div><hr/><div class="no-result" id="local-search-results"></div><div id="local-search-stats-wrap"></div></div></div><div id="search-mask"></div><script src="/js/search/local-search.js"></script></div></div><script src="/live2dw/lib/L2Dwidget.min.js?094cbace49a39548bed64abff5988b05"></script><script>L2Dwidget.init({"pluginRootPath":"live2dw/","pluginJsPath":"lib/","pluginModelPath":"assets/","tagMode":false,"debug":false,"model":{"jsonPath":"/live2dw/assets/wanko.model.json"},"display":{"position":"left","width":180,"height":360,"hOffset":0,"vOffset":-100},"mobile":{"show":true},"react":{"opacity":0.85},"log":false});</script></body></html>
